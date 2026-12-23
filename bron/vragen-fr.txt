@@ -1,0 +1,792 @@
+Combien de provinces compte la Belgique ?|10|9|11|12
+Quel est le chef-lieu de la Flandre-Occidentale ?|Bruges|Courtrai|Ostende|Roulers
+Quel est le chef-lieu de la Flandre-Orientale ?|Gand|Alost|Saint-Nicolas|Termonde
+Quel est le chef-lieu de la province de Limbourg ?|Hasselt|Genk|Tongres|Saint-Trond
+Quel est le chef-lieu du Brabant flamand ?|Louvain|Vilvorde|Hal|Aarschot
+Quel est le chef-lieu du Hainaut ?|Mons|Charleroi|Tournai|La Louvière
+Quel est le chef-lieu de la province de Luxembourg ?|Arlon|Bastogne|Marche-en-Famenne|Neufchâteau
+Quel est le chef-lieu du Brabant wallon ?|Wavre|Nivelles|Ottignies|Braine-l'Alleud
+Quelle est la plus petite province de Belgique en superficie ?|Brabant wallon|Brabant flamand|Limbourg|Anvers
+Quelle est la plus grande province de Belgique en superficie ?|Luxembourg|Liège|Hainaut|Namur
+Combien de langues officielles compte la Belgique ?|3|2|4|1
+Combien de régions compte la Belgique ?|3|2|4|5
+Avec combien de pays la Belgique partage-t-elle une frontière terrestre ?|4|3|5|6
+Qui est roi des Belges depuis 2013 ?|Philippe|Albert II|Baudouin|Léopold III
+Qui est l'héritier du trône de Belgique ?|Princesse Élisabeth|Prince Gabriel|Princesse Éléonore|Prince Emmanuel
+Qui fut le premier roi des Belges ?|Léopold Ier|Léopold II|Albert Ier|Guillaume Ier
+En quelle année la Belgique est-elle devenue indépendante ?|1830|1815|1839|1848
+À quelle date tombe la fête nationale belge ?|21 juillet|11 juillet|15 novembre|1er mai
+De quelle communauté le 11 juillet est-il la fête ?|Communauté flamande|Communauté française|Communauté germanophone|Région bruxelloise
+Quelles sont les couleurs du drapeau belge, de gauche à droite ?|Noir, jaune, rouge|Rouge, jaune, noir|Jaune, noir, rouge|Noir, rouge, jaune
+Quel animal est le symbole de la Wallonie ?|Coq|Lion|Aigle|Sanglier
+Quel roi des Belges est mort en 1993 ?|Baudouin|Albert Ier|Léopold III|Albert II
+Quelle reine des Belges est morte dans un accident de voiture en 1935 ?|Astrid|Élisabeth|Fabiola|Paola
+Quel roi était le propriétaire personnel de l'État indépendant du Congo ?|Léopold II|Léopold Ier|Albert Ier|Baudouin
+En quelle année le Congo est-il devenu indépendant ?|1960|1958|1962|1965
+Pour quelle exposition universelle l'Atomium a-t-il été construit ?|Expo 58|Expo 35|Expo 67|Expo 10
+Comment s'appelle la célèbre statuette bruxelloise d'un petit garçon qui fait pipi ?|Manneken-Pis|Jeanneke-Pis|Zinneke-Pis|Brusselke
+Quel est le point culminant de la Belgique ?|Signal de Botrange|Mont Kemmel|Baraque de Fraiture|Mont Rigi
+Quelle est la longueur approximative de la côte belge ?|67 km|34 km|120 km|210 km
+Quelle mer borde la côte belge ?|Mer du Nord|Mer Baltique|Mer d'Irlande|Mer Celtique
+Quel fleuve traverse Anvers ?|Escaut|Meuse|Lys|Dendre
+Quel fleuve traverse Liège et Namur ?|Meuse|Escaut|Ourthe|Dyle
+Quelles deux rivières se rejoignent à Gand ?|Lys et Escaut|Meuse et Sambre|Dyle et Démer|Nèthe et Rupel
+Dans quelle ville est né l'empereur Charles Quint ?|Gand|Bruges|Malines|Bruxelles
+En quelle année eut lieu la bataille des Éperons d'or ?|1302|1214|1384|1477
+Près de quelle commune belge Napoléon a-t-il perdu sa dernière bataille ?|Waterloo|Ligny|Nivelles|Quatre-Bras
+Dans quelle ville le Last Post retentit-il chaque soir sous la porte de Menin ?|Ypres|Dixmude|Poperinge|Nieuport
+Quelle était la monnaie de la Belgique avant l'euro ?|Franc belge|Florin|Mark|Écu
+Quelle est la plus ancienne université de Belgique ?|KU Leuven|Université de Gand|ULB|Université d'Anvers
+Quelle organisation internationale a son siège à Bruxelles ?|OTAN|Nations unies|Organisation mondiale de la santé|OCDE
+Où siège le Parlement flamand ?|Bruxelles|Gand|Anvers|Malines
+Quel Belge devint en 2009 le premier président permanent du Conseil européen ?|Herman Van Rompuy|Guy Verhofstadt|Charles Michel|Yves Leterme
+Quelle langue parle-t-on officiellement à Eupen ?|Allemand|Français|Néerlandais|Luxembourgeois
+Dans quelle province se trouve la Communauté germanophone ?|Liège|Luxembourg|Namur|Limbourg
+Comment s'appelle le service public de radio-télévision en Flandre ?|VRT|RTBF|VTM|NPO
+Dans quelle région de Belgique cultive-t-on surtout des pommes et des poires ?|Hesbaye|Campine|Westhoek|Pajottenland
+Pour quoi la ville de Tirlemont est-elle surtout connue ?|Le sucre|La bière|Le genièvre|La dentelle
+Pour quoi la ville de Hasselt est-elle connue ?|Le genièvre|Le sucre|La dentelle|La moutarde
+De quelle ville vient la tarte au maton ?|Grammont|Lierre|Diest|Tirlemont
+Comment s'appelle le bonbon gantois violet en forme de cône ?|Cuberdon|Babelutte|Mokatine|Lukken
+De quelle ville le waterzooi est-il un plat typique ?|Gand|Bruges|Liège|Namur
+Comment les néerlandophones de Belgique appellent-ils le chicon ?|Witloof|Andijvie|Prei|Raap
+Quelle douceur Jean Neuhaus aurait-il inventée à Bruxelles en 1912 ?|La praline|Le spéculoos|La gaufre|La truffe
+Quelle abbaye brasse la bière trappiste Westvleteren ?|Abbaye Saint-Sixte|Abbaye d'Orval|Abbaye de Westmalle|Abbaye de Chimay
+Dans quelle commune se trouve Pairi Daiza ?|Brugelette|Mons|Ath|Tournai
+Dans quelle section de commune se trouve Bobbejaanland ?|Lichtaart|Adinkerke|Wavre|Ypres
+Dans quelle ville se trouve la Maison de Rubens ?|Anvers|Gand|Bruxelles|Malines
+Dans quelle ville se trouve L'Agneau mystique ?|Gand|Bruges|Anvers|Louvain
+Qui a peint L'Agneau mystique ?|Les frères Van Eyck|Rubens et Van Dyck|Pieter et Jan Bruegel|Hans Memling et Gérard David
+Qui a peint Le Repas de noce ?|Pieter Bruegel l'Ancien|Pierre Paul Rubens|Jan van Eyck|James Ensor
+Quel surréaliste belge a peint une pipe avec « Ceci n'est pas une pipe » ?|René Magritte|Paul Delvaux|James Ensor|Salvador Dalí
+Quel Belge a inventé le saxophone ?|Adolphe Sax|Zénobe Gramme|Léo Baekeland|Georges Lemaître
+Quel prêtre et scientifique belge a le premier imaginé la théorie du Big Bang ?|Georges Lemaître|Adolphe Quetelet|Christian de Duve|François Englert
+Quel chimiste né à Gand a inventé la bakélite ?|Léo Baekeland|Ernest Solvay|Zénobe Gramme|Adolphe Sax
+Qui a écrit Le Lion de Flandre ?|Henri Conscience|Guido Gezelle|Hugo Claus|Willem Elsschot
+Qui a écrit Le Chagrin des Belges ?|Hugo Claus|Tom Lanoye|Louis Paul Boon|Stijn Streuvels
+Quel écrivain belge a créé le commissaire Maigret ?|Georges Simenon|Hergé|Amélie Nothomb|Jean Ray
+Quel célèbre détective d'Agatha Christie est belge ?|Hercule Poirot|Sherlock Holmes|Jules Maigret|Miss Marple
+Qui a dessiné Tintin ?|Hergé|Willy Vandersteen|Peyo|Morris
+Comment s'appelle le chien de Tintin ?|Milou|Rantanplan|Pluto|Bessy
+Qui a créé Bob et Bobette ?|Willy Vandersteen|Hergé|Marc Sleen|Jef Nys
+Qui a dessiné Néron ?|Marc Sleen|Jef Nys|Bob De Moor|Merho
+Qui a créé Jommeke (Gil et Jo) ?|Jef Nys|Marc Sleen|Merho|Willy Vandersteen
+Qui a créé Les Kiekeboe ?|Merho|Jef Nys|Marc Sleen|Hec Leemans
+Qui a créé Les Schtroumpfs ?|Peyo|Hergé|Franquin|Morris
+Qui a créé Lucky Luke ?|Morris|Peyo|Hergé|Franquin
+Quel chanteur belge a eu un succès mondial avec Alors on danse ?|Stromae|Arno|Jacques Brel|Salvatore Adamo
+Quel chanteur belge a chanté Ne me quitte pas ?|Jacques Brel|Salvatore Adamo|Arno|Stromae
+Quelle chanteuse belge a gagné le Concours Eurovision en 1986 ?|Sandra Kim|Lara Fabian|Axelle Red|Natalia
+Dans quelle commune a lieu Tomorrowland ?|Boom|Werchter|Dour|Kiewit
+Dans quelle commune a lieu Rock Werchter ?|Rotselaar|Boom|Hasselt|Dour
+Quel réalisateur belge a fait le film Close ?|Lukas Dhont|Felix Van Groeningen|Michaël R. Roskam|Adil El Arbi
+Quel acteur belge jouait le rôle principal dans Bullhead (Rundskop) ?|Matthias Schoenaerts|Jeroen Perceval|Kevin Janssens|Koen De Bouw
+Quel est le surnom de l'équipe nationale belge de football ?|Diables Rouges|Lions Rouges|Flammes Rouges|Diables Noirs
+Quel est le surnom de l'équipe nationale belge de hockey masculine ?|Red Lions|Red Panthers|Red Devils|Red Dragons
+Quel est le surnom de l'équipe belge de football féminine ?|Red Flames|Red Panthers|Belgian Cats|Red Lions
+Dans quel sport jouent les Belgian Cats ?|Basket-ball|Volley-ball|Hockey|Handball
+Quel club de football belge compte le plus de titres de champion ?|RSC Anderlecht|Club Bruges|Standard de Liège|KRC Genk
+Quel coureur cycliste belge était surnommé « le Cannibale » ?|Eddy Merckx|Rik Van Looy|Roger De Vlaeminck|Tom Boonen
+Combien de fois Eddy Merckx a-t-il gagné le Tour de France ?|5|4|6|3
+Quelle course cycliste est surnommée « Vlaanderens Mooiste » ?|Tour des Flandres|Gand-Wevelgem|Omloop Het Nieuwsblad|À travers les Flandres
+Quel Belge a gagné aux JO de Paris 2024 à la fois le contre-la-montre et la course en ligne ?|Remco Evenepoel|Wout van Aert|Jasper Philipsen|Tim Wellens
+Quelle athlète belge a gagné trois fois l'or olympique à l'heptathlon ?|Nafissatou Thiam|Kim Gevaert|Tia Hellebaut|Noor Vidts
+Quelle joueuse de tennis belge a gagné sept titres du Grand Chelem en simple ?|Justine Henin|Kim Clijsters|Elise Mertens|Yanina Wickmayer
+Dans quelle ville belge est né le champion de F1 Max Verstappen ?|Hasselt|Genk|Maaseik|Anvers
+Sur quel circuit se court le Grand Prix de Belgique de Formule 1 ?|Spa-Francorchamps|Zolder|Nivelles|Chimay
+Combien de joueurs par équipe sont sur le terrain au football ?|11|10|12|9
+Combien de joueurs par équipe sont sur le terrain au volley-ball ?|6|5|7|8
+Combien de joueurs par équipe sont sur le terrain au basket-ball ?|5|6|4|7
+Combien de minutes dure un match de football sans prolongations ?|90|80|100|120
+Quel pays est devenu champion du monde de football en 2022 ?|Argentine|France|Croatie|Brésil
+Quel pays a été le plus souvent champion du monde de football ?|Brésil|Allemagne|Italie|Argentine
+Où auront lieu les Jeux olympiques d'été de 2028 ?|Los Angeles|Brisbane|Paris|Rome
+Sur quelle surface se joue Roland-Garros ?|Terre battue|Gazon|Dur|Moquette
+Quelle est la longueur d'un marathon ?|42,195 km|40 km|42 km|45,5 km
+Quel maillot porte le meilleur grimpeur du Tour de France ?|Maillot à pois|Maillot vert|Maillot blanc|Maillot jaune
+Combien de trous compte un parcours de golf standard ?|18|9|12|21
+Dans quel sport utilise-t-on un volant ?|Badminton|Squash|Padel|Tennis de table
+Quel est le score maximum avec trois fléchettes aux darts ?|180|150|170|200
+Quel est le break maximum standard au snooker ?|147|155|140|180
+Combien d'anneaux compte le logo olympique ?|5|4|6|7
+Tous les combien les Jeux olympiques d'été sont-ils organisés ?|Tous les 4 ans|Tous les 2 ans|Tous les 3 ans|Tous les 5 ans
+Combien de points rapporte un touchdown au football américain, sans transformation ?|6|7|3|5
+Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth
+Quelle est la capitale du Canada ?|Ottawa|Toronto|Vancouver|Montréal
+Quelle est la capitale de la Turquie ?|Ankara|Istanbul|Izmir|Antalya
+Quelle est la capitale de la Suisse ?|Berne|Zurich|Genève|Bâle
+Quelle est la capitale du Brésil ?|Brasília|Rio de Janeiro|São Paulo|Salvador
+Quelle est la capitale de la Nouvelle-Zélande ?|Wellington|Auckland|Christchurch|Queenstown
+Quelle est la capitale du Maroc ?|Rabat|Casablanca|Marrakech|Fès
+Quelle est la capitale du Vietnam ?|Hanoï|Hô Chi Minh-Ville|Da Nang|Hué
+Quelle est la capitale de la Pologne ?|Varsovie|Cracovie|Gdańsk|Poznań
+Quelle est la capitale de l'Écosse ?|Édimbourg|Glasgow|Aberdeen|Dundee
+Quelle est la capitale du Nigeria ?|Abuja|Lagos|Kano|Ibadan
+Quelle est la capitale du Kenya ?|Nairobi|Mombasa|Kampala|Addis-Abeba
+Quelle est la capitale de la Colombie ?|Bogota|Medellín|Cali|Caracas
+Quelle est la capitale de la Norvège ?|Oslo|Bergen|Stockholm|Copenhague
+Quelle est la capitale de l'Islande ?|Reykjavik|Oslo|Helsinki|Nuuk
+Quelle est la capitale de la Croatie ?|Zagreb|Split|Dubrovnik|Belgrade
+Quelle est la capitale du Pakistan ?|Islamabad|Karachi|Lahore|Peshawar
+Quel est le plus petit pays du monde ?|Vatican|Monaco|Saint-Marin|Liechtenstein
+Quel est le plus grand pays du monde en superficie ?|Russie|Canada|Chine|États-Unis
+Quel pays compte le plus d'habitants ?|Inde|Chine|États-Unis|Indonésie
+Quel pays de l'UE compte le plus d'habitants ?|Allemagne|France|Italie|Espagne
+Combien d'États membres compte l'Union européenne ?|27|28|25|30
+Lequel de ces pays n'est pas membre de l'Union européenne ?|Norvège|Suède|Finlande|Danemark
+Quel fleuve est généralement considéré comme le plus long du monde ?|Nil|Amazone|Yangtsé|Mississippi
+Quel est le plus long fleuve d'Europe ?|Volga|Danube|Rhin|Dniepr
+Quel fleuve traverse Vienne et Budapest ?|Danube|Rhin|Elbe|Vltava
+Quel fleuve traverse Paris ?|Seine|Loire|Rhône|Marne
+Quel fleuve traverse Londres ?|Tamise|Severn|Trent|Mersey
+Quelle est la plus haute montagne du monde ?|Mont Everest|K2|Kangchenjunga|Mont Blanc
+Quelle est la plus haute montagne d'Afrique ?|Kilimandjaro|Mont Kenya|Toubkal|Ruwenzori
+Quelle chaîne de montagnes se trouve entre l'Espagne et la France ?|Pyrénées|Alpes|Apennins|Carpates
+Quel est le plus grand océan du monde ?|Océan Pacifique|Océan Atlantique|Océan Indien|Océan Arctique
+Quel est le plus grand désert chaud du monde ?|Sahara|Gobi|Kalahari|Désert d'Arabie
+Dans quelle mer flotte-t-on parce qu'elle est si salée ?|Mer Morte|Mer Rouge|Mer Caspienne|Mer Noire
+Quel détroit sépare l'Europe de l'Afrique ?|Détroit de Gibraltar|Bosphore|Pas de Calais|Détroit de Messine
+Quelle ville se trouve sur deux continents ?|Istanbul|Le Caire|Moscou|Athènes
+Quelles chutes se trouvent à la frontière des États-Unis et du Canada ?|Chutes du Niagara|Chutes Victoria|Chutes d'Iguaçu|Salto Angel
+Dans quel pays se trouve le Machu Picchu ?|Pérou|Mexique|Chili|Bolivie
+Dans quel pays se trouve le Taj Mahal ?|Inde|Pakistan|Iran|Bangladesh
+Dans quel pays se trouve la cité rupestre de Pétra ?|Jordanie|Égypte|Israël|Syrie
+Dans quelle ville se trouve la Sagrada Família ?|Barcelone|Madrid|Séville|Valence
+Dans quelle ville se trouve le Colisée ?|Rome|Athènes|Naples|Vérone
+Dans quelle ville se trouve l'Acropole ?|Athènes|Rome|Istanbul|Thessalonique
+Dans quel pays se trouve la Transylvanie ?|Roumanie|Hongrie|Bulgarie|Moldavie
+Sur quelle île se trouve Palerme ?|Sicile|Sardaigne|Corse|Malte
+Quel pays a la forme d'une botte ?|Italie|Grèce|Portugal|Chili
+Quel pays d'Amérique du Sud est très long et étroit ?|Chili|Argentine|Pérou|Équateur
+Combien d'États comptent les États-Unis ?|50|48|51|52
+Quel État américain est le plus grand en superficie ?|Alaska|Texas|Californie|Montana
+Quel pays a la plus longue côte du monde ?|Canada|Russie|Australie|Norvège
+Combien de fuseaux horaires compte la Russie ?|11|9|7|13
+Quelle langue parle-t-on au Brésil ?|Portugais|Espagnol|Français|Italien
+Quelle est la monnaie du Japon ?|Yen|Yuan|Won|Ringgit
+Quelle est la monnaie du Royaume-Uni ?|Livre sterling|Euro|Dollar|Couronne
+Quelle est la monnaie de la Suisse ?|Franc suisse|Euro|Couronne|Mark
+Quelle est la monnaie de la Pologne ?|Zloty|Forint|Couronne|Leu
+Quel est le symbole chimique de l'or ?|Au|Ag|Go|Gd
+Quel élément a pour symbole Fe ?|Fer|Fluor|Fermium|Plomb
+Quel élément a pour symbole Pb ?|Plomb|Platine|Phosphore|Palladium
+Quel élément a pour symbole O ?|Oxygène|Or|Osmium|Ozone
+Quelle est la formule chimique du sel de cuisine ?|NaCl|KCl|NaOH|HCl
+Quelle est la formule du dioxyde de carbone ?|CO2|CO|C2O|O2C
+Quel gaz est le plus abondant dans l'air ?|Azote|Oxygène|Dioxyde de carbone|Argon
+Quel gaz les plantes absorbent-elles pour la photosynthèse ?|Dioxyde de carbone|Oxygène|Azote|Hélium
+Quel métal est liquide à température ambiante ?|Mercure|Plomb|Étain|Aluminium
+Quel est le matériau naturel le plus dur ?|Diamant|Granit|Acier|Quartz
+Quel est le pH de l'eau pure ?|7|0|14|1
+À combien de degrés Celsius correspond le zéro absolu ?|-273,15|-100|-459,67|-373,15
+À combien de degrés Celsius l'eau bout-elle au niveau de la mer ?|100|90|110|120
+Combien de planètes compte notre système solaire ?|8|9|7|10
+Quelle est la plus grande planète de notre système solaire ?|Jupiter|Saturne|Neptune|Uranus
+Quelle planète est la plus proche du Soleil ?|Mercure|Vénus|Mars|Terre
+Quelle planète est appelée la planète rouge ?|Mars|Vénus|Jupiter|Mercure
+Quelle planète a les anneaux les plus connus ?|Saturne|Jupiter|Uranus|Neptune
+Combien de temps la lumière du Soleil met-elle environ pour atteindre la Terre ?|8 minutes|8 secondes|1 heure|1 jour
+À quelle vitesse va la lumière environ ?|300 000 km par seconde|30 000 km par seconde|3 000 km par seconde|3 millions de km par seconde
+Qui a conçu la théorie de la relativité ?|Albert Einstein|Isaac Newton|Niels Bohr|Stephen Hawking
+Qui a formulé la loi de la gravitation ?|Isaac Newton|Galilée|Albert Einstein|Johannes Kepler
+Qui a découvert la pénicilline ?|Alexander Fleming|Louis Pasteur|Marie Curie|Robert Koch
+Qui a été la première personne à recevoir deux prix Nobel ?|Marie Curie|Albert Einstein|Linus Pauling|Niels Bohr
+Combien d'os compte un être humain adulte ?|206|186|226|256
+Quel est l'os le plus long du corps humain ?|Fémur|Tibia|Humérus|Péroné
+Quel est le plus grand organe du corps humain ?|Peau|Foie|Poumons|Cerveau
+Combien de cavités compte le cœur humain ?|4|2|3|6
+Quel organe produit l'insuline ?|Pancréas|Foie|Reins|Estomac
+Combien de chromosomes un être humain a-t-il normalement ?|46|23|44|48
+Quel groupe sanguin est le donneur universel ?|O négatif|AB positif|A négatif|B positif
+Combien de dents a un adulte, dents de sagesse comprises ?|32|28|30|36
+Que mesure-t-on en hertz ?|La fréquence|La force|La puissance|La pression
+Que mesure-t-on en watts ?|La puissance|L'énergie|La tension|L'intensité du courant
+Que mesure un baromètre ?|La pression atmosphérique|La température|L'humidité de l'air|La vitesse du vent
+Quelle couleur obtient-on en mélangeant de la peinture bleue et jaune ?|Vert|Violet|Orange|Brun
+Quel est l'animal terrestre le plus rapide ?|Guépard|Lion|Gazelle|Cheval
+Quel est le plus grand animal du monde ?|Baleine bleue|Éléphant d'Afrique|Cachalot|Requin-baleine
+Lequel de ces animaux est un mammifère ?|Dauphin|Requin|Manchot|Crocodile
+Combien de cœurs a une pieuvre ?|3|1|2|8
+Quel oiseau peut voler en arrière ?|Colibri|Hirondelle|Faucon|Pic
+Comment appelle-t-on le petit du kangourou ?|Joey|Veau|Lionceau|Chiot
+Quel mammifère peut vraiment voler ?|Chauve-souris|Écureuil volant|Phalanger volant|Galéopithèque
+Que mange surtout le panda géant ?|Du bambou|De l'eucalyptus|Du poisson|Des baies
+Combien de pattes a un insecte ?|6|8|4|10
+Combien de pattes a une araignée ?|8|6|10|12
+Quel oiseau est le symbole le plus connu de la paix ?|Colombe|Cygne|Aigle|Cigogne
+En quelle année a commencé la Première Guerre mondiale ?|1914|1912|1916|1918
+En quelle année la Seconde Guerre mondiale s'est-elle terminée en Europe ?|1945|1944|1946|1943
+En quelle année le mur de Berlin est-il tombé ?|1989|1991|1987|1990
+En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?|1969|1965|1972|1959
+Qui fut le premier homme sur la Lune ?|Neil Armstrong|Buzz Aldrin|Youri Gagarine|Michael Collins
+En quelle année Christophe Colomb a-t-il atteint l'Amérique ?|1492|1498|1453|1519
+En quelle année a commencé la Révolution française ?|1789|1776|1799|1815
+Quel navire a coulé en 1912 après avoir heurté un iceberg ?|Titanic|Lusitania|Britannic|Bismarck
+Quel dirigeant romain a été assassiné en 44 avant J.-C. ?|Jules César|Auguste|Néron|Caligula
+Quelle reine de France a été guillotinée en 1793 ?|Marie-Antoinette|Catherine de Médicis|Joséphine|Anne d'Autriche
+Qui a publié ses 95 thèses en 1517 ?|Martin Luther|Jean Calvin|Érasme|Zwingli
+Quelle tombe Howard Carter a-t-il découverte en 1922 ?|Celle de Toutânkhamon|Celle de Ramsès II|Celle de Cléopâtre|Celle de Khéops
+Laquelle des sept merveilles du monde antique existe encore ?|Pyramide de Gizeh|Phare d'Alexandrie|Colosse de Rhodes|Jardins suspendus de Babylone
+Qui fut la première femme Première ministre du Royaume-Uni ?|Margaret Thatcher|Theresa May|Liz Truss|La reine Victoria
+Quel président américain a été assassiné à Dallas en 1963 ?|John F. Kennedy|Abraham Lincoln|Richard Nixon|Lyndon B. Johnson
+Qui fut le premier président des États-Unis ?|George Washington|Abraham Lincoln|Thomas Jefferson|John Adams
+De quel pays Nelson Mandela est-il devenu président ?|Afrique du Sud|Zimbabwe|Kenya|Namibie
+En quelle année a eu lieu la catastrophe nucléaire de Tchernobyl ?|1986|1979|1991|1984
+Qui dirigeait l'Union soviétique lors de la chute du mur de Berlin ?|Mikhaïl Gorbatchev|Boris Eltsine|Léonid Brejnev|Vladimir Poutine
+Qui a écrit le journal connu sous le nom de L'Annexe ?|Anne Frank|Etty Hillesum|Sophie Scholl|Corrie ten Boom
+En quelle année les pièces et billets en euros ont-ils été mis en circulation ?|2002|1999|2001|2000
+Qui a peint La Joconde ?|Léonard de Vinci|Michel-Ange|Raphaël|Botticelli
+Qui a peint La Nuit étoilée ?|Vincent van Gogh|Claude Monet|Paul Gauguin|Edvard Munch
+Qui a peint Le Cri ?|Edvard Munch|Vincent van Gogh|Gustav Klimt|Egon Schiele
+Qui a sculpté Le Penseur ?|Auguste Rodin|Michel-Ange|Constantin Brâncuși|Donatello
+Qui a composé La Lettre à Élise ?|Beethoven|Mozart|Bach|Chopin
+Qui a composé Les Quatre Saisons ?|Antonio Vivaldi|Jean-Sébastien Bach|Joseph Haydn|Georg Friedrich Haendel
+Quel groupe a chanté Bohemian Rhapsody ?|Queen|The Rolling Stones|Led Zeppelin|The Beatles
+Avec quelle chanson ABBA a-t-il gagné l'Eurovision en 1974 ?|Waterloo|Dancing Queen|Mamma Mia|Fernando
+De quel groupe John Lennon était-il membre ?|The Beatles|The Rolling Stones|The Who|The Kinks
+Qui est surnommé « The King of Pop » ?|Michael Jackson|Elvis Presley|Prince|Justin Timberlake
+Qui a écrit Roméo et Juliette ?|William Shakespeare|Charles Dickens|Goethe|Molière
+Qui a écrit les livres Harry Potter ?|J.K. Rowling|J.R.R. Tolkien|Roald Dahl|C.S. Lewis
+Comment s'appelle l'école de sorcellerie dans la version française de Harry Potter ?|Poudlard|Serpentard|Gryffondor|Poufsouffle
+Qui a écrit Le Petit Prince ?|Antoine de Saint-Exupéry|Victor Hugo|Albert Camus|Jules Verne
+Quel écrivain a créé Sherlock Holmes ?|Arthur Conan Doyle|Agatha Christie|Edgar Allan Poe|Charles Dickens
+Quel instrument a généralement 88 touches ?|Piano|Orgue|Accordéon|Clavecin
+Combien de cordes a une guitare standard ?|6|5|7|4
+Quelle langue compte le plus de locuteurs natifs ?|Chinois (mandarin)|Anglais|Espagnol|Hindi
+Quel est l'ingrédient principal du guacamole ?|Avocat|Pois chiches|Tomate|Aubergine
+De quel pays vient la feta ?|Grèce|Italie|Turquie|France
+De quel pays vient la paella ?|Espagne|Italie|Portugal|Mexique
+De quel pays vient le sushi ?|Japon|Chine|Corée|Thaïlande
+De quel pays vient le parmesan ?|Italie|France|Suisse|Espagne
+De quelle plante vient la tequila ?|Agave|Cactus|Canne à sucre|Maïs
+Combien font 7 fois 8 ?|56|54|64|48
+Quelle est la racine carrée de 144 ?|12|14|11|16
+Quel est le chiffre romain pour 50 ?|L|C|D|V
+Combien de zéros compte un milliard ?|9|6|12|10
+Combien de secondes y a-t-il dans une heure ?|3600|360|6000|1800
+Combien de minutes compte une journée ?|1440|1240|1600|1200
+Combien d'heures y a-t-il dans une semaine ?|168|144|172|160
+Combien de jours compte une année bissextile ?|366|365|364|367
+Combien de côtés a un octogone ?|8|6|10|7
+Combien de degrés mesure un angle droit ?|90|180|45|60
+Combien de cartes compte un jeu sans les jokers ?|52|54|48|56
+Comment écrit-on le nombre 5 en binaire ?|101|110|111|100
+Que signifie l'abréviation www ?|World Wide Web|World Wide Wireless|Web World Wide|Wide World Web
+Avec qui Paul Allen a-t-il fondé Microsoft ?|Bill Gates|Steve Jobs|Larry Page|Steve Wozniak
+En quelle année Facebook a-t-il été fondé ?|2004|2001|2007|2010
+Que signifie TVA ?|Taxe sur la valeur ajoutée|Total de la valeur acquise|Taxe sur les ventes annuelles|Tarif de la valeur administrative
+Combien de couleurs compte un arc-en-ciel selon la classification classique ?|7|5|6|8
+Qui fut la première femme Première ministre de Belgique ?|Sophie Wilmès|Annemie Turtelboom|Laurette Onkelinx|Joëlle Milquet
+Quelle ville belge était Capitale européenne de la culture en 2015 ?|Mons|Gand|Louvain|Liège
+Dans quelle ville se trouve le Château des Comtes (Gravensteen) ?|Gand|Bruges|Louvain|Malines
+Dans quelle ville se trouve la tour Saint-Rombaut ?|Malines|Lierre|Louvain|Alost
+Dans quelle ville se trouve la tour Zimmer ?|Lierre|Malines|Turnhout|Herentals
+Dans quelle ville se trouve la célèbre Halle aux draps reconstruite après la Première Guerre mondiale ?|Ypres|Courtrai|Dixmude|Bruges
+Qui a écrit le livre Fromage (Kaas) ?|Willem Elsschot|Hugo Claus|Gerard Walschap|Felix Timmermans
+Qui a écrit Pallieter ?|Felix Timmermans|Ernest Claes|Stijn Streuvels|Willem Elsschot
+Quel poète a écrit Het schrijverke ?|Guido Gezelle|Paul van Ostaijen|Karel van de Woestijne|Herman de Coninck
+Quelle chanteuse belge a eu du succès avec Balance ton quoi ?|Angèle|Lara Fabian|Axelle Red|Typh Barrow
+Quel groupe a chanté Mia, souvent élue meilleure chanson flamande de tous les temps ?|Gorki|dEUS|Clouseau|K's Choice
+Quel groupe belge a sorti Suds & Soda ?|dEUS|Gorki|Triggerfinger|Hooverphonic
+Quel groupe belge a eu un succès mondial avec Not an Addict ?|K's Choice|Hooverphonic|Soulwax|Milow
+Quels frères forment le noyau de Clouseau ?|Koen et Kris Wauters|Bart et Stijn Peeters|Wim et Kris Soutaer|Sam et Ian Gooris
+Dans quelle série télé flamande le café Den Bonten Os est-il le lieu habituel ?|FC De Kampioenen|Thuis|Familie|Wittekerke
+Quel feuilleton flamand est diffusé sur Eén depuis 1995 ?|Thuis|Familie|Wittekerke|Skilz
+Qui présente De Slimste Mens ter Wereld ?|Erik Van Looy|Bart De Pauw|Tom Waes|Gert Verhulst
+Qui était le capitaine des Diables Rouges à la Coupe du monde 2018 ?|Eden Hazard|Vincent Kompany|Kevin De Bruyne|Jan Vertonghen
+Quelle place les Diables Rouges ont-ils obtenue à la Coupe du monde 2018 ?|Troisième|Deuxième|Quatrième|Quart de finale
+Dans quel club anglais Kevin De Bruyne a-t-il joué de 2015 à 2025 ?|Manchester City|Chelsea|Liverpool|Arsenal
+Quel gardien belge joue depuis des années au Real Madrid ?|Thibaut Courtois|Simon Mignolet|Koen Casteels|Jean-Marie Pfaff
+Quel est le surnom de l'équipe belge de volley-ball masculine ?|Red Dragons|Yellow Tigers|Red Lions|Red Devils
+Comment s'appelle la plus haute division du football belge ?|Jupiler Pro League|Challenger Pro League|Eredivisie|Lotto League
+Combien de joueurs compte une équipe de rugby (rugby à XV) sur le terrain ?|15|13|11|12
+Combien de joueurs par équipe sont sur le terrain au hockey ?|11|10|9|12
+Combien de joueurs par équipe sont sur le terrain au handball ?|7|6|8|5
+Quel pays a organisé la Coupe du monde de football 2022 ?|Qatar|Russie|Arabie saoudite|Émirats arabes unis
+Quels trois pays organisent ensemble la Coupe du monde de football 2026 ?|États-Unis, Canada et Mexique|États-Unis, Brésil et Argentine|Espagne, Portugal et Maroc|Canada, Mexique et Colombie
+Dans quel sport « love » signifie-t-il un score de zéro ?|Tennis|Golf|Cricket|Badminton
+Comment s'appelle le tournoi du Grand Chelem sur gazon à Londres ?|Wimbledon|US Open|Queen's|Open d'Australie
+Quelle est la longueur d'une piscine olympique ?|50 mètres|25 mètres|100 mètres|33 mètres
+Quel nageur a gagné huit médailles d'or aux Jeux de 2008 ?|Michael Phelps|Mark Spitz|Ian Thorpe|Ryan Lochte
+Qui détient le record du monde du 100 mètres, en 9,58 secondes ?|Usain Bolt|Carl Lewis|Tyson Gay|Asafa Powell
+Dans quel sport peut-on faire un birdie ?|Golf|Badminton|Cricket|Polo
+Quelle classique cycliste est surnommée « l'Enfer du Nord » ?|Paris-Roubaix|Tour des Flandres|Liège-Bastogne-Liège|Milan-San Remo
+De quelle couleur est le maillot du leader du Tour d'Italie ?|Rose|Jaune|Rouge|Vert
+Quelle est la capitale du Chili ?|Santiago|Valparaíso|Lima|La Paz
+Quelle est la capitale de l'Équateur ?|Quito|Guayaquil|Bogota|Lima
+Quelle est la capitale de Cuba ?|La Havane|Santiago de Cuba|San Juan|Kingston
+Quelle est la capitale de l'Éthiopie ?|Addis-Abeba|Asmara|Nairobi|Khartoum
+Quelle est la capitale du Ghana ?|Accra|Kumasi|Lomé|Abuja
+Quelle est la capitale du Sénégal ?|Dakar|Bamako|Abidjan|Conakry
+Quelle est la capitale de la Tanzanie ?|Dodoma|Dar es Salaam|Zanzibar|Arusha
+Quelle est la capitale de l'Iran ?|Téhéran|Ispahan|Bagdad|Mashhad
+Quelle est la capitale de l'Arabie saoudite ?|Riyad|Djeddah|La Mecque|Médine
+Quelle est la capitale de l'Inde ?|New Delhi|Mumbai|Calcutta|Bangalore
+Quelle est la capitale des Philippines ?|Manille|Cebu|Davao|Jakarta
+Quelle est la capitale de la Corée du Sud ?|Séoul|Busan|Incheon|Pyongyang
+Quelle est la capitale de la Mongolie ?|Oulan-Bator|Astana|Bichkek|Tachkent
+Quelle est la capitale du Kazakhstan ?|Astana|Almaty|Tachkent|Bichkek
+Quelle est la capitale de l'Ukraine ?|Kyiv|Lviv|Odessa|Kharkiv
+Quelle est la capitale de la Hongrie ?|Budapest|Debrecen|Vienne|Bratislava
+Quelle est la capitale de la Slovaquie ?|Bratislava|Košice|Ljubljana|Prague
+Quelle est la capitale de la Slovénie ?|Ljubljana|Maribor|Zagreb|Bratislava
+Quelle est la capitale de la Serbie ?|Belgrade|Novi Sad|Sarajevo|Zagreb
+Quelle est la capitale de la Bulgarie ?|Sofia|Plovdiv|Varna|Bucarest
+Quelle est la capitale de la Roumanie ?|Bucarest|Cluj-Napoca|Sofia|Budapest
+Quelle est la capitale du Portugal ?|Lisbonne|Porto|Faro|Coimbra
+Quelle est la capitale de l'Irlande ?|Dublin|Cork|Belfast|Galway
+Quelle est la capitale de la Finlande ?|Helsinki|Turku|Tampere|Oulu
+Quelle est la capitale du Danemark ?|Copenhague|Aarhus|Odense|Malmö
+Quelle est la capitale de l'Estonie ?|Tallinn|Riga|Vilnius|Tartu
+Quelle est la capitale de la Lituanie ?|Vilnius|Kaunas|Riga|Tallinn
+Quelle est la capitale de Malte ?|La Valette|Mdina|Sliema|Gozo
+Quelle est la capitale de l'Albanie ?|Tirana|Durrës|Skopje|Podgorica
+Quelle est la capitale de la Jamaïque ?|Kingston|Montego Bay|La Havane|Nassau
+Quelle est la capitale du Rwanda ?|Kigali|Kampala|Bujumbura|Goma
+Quelle est la capitale de la République démocratique du Congo ?|Kinshasa|Lubumbashi|Kisangani|Brazzaville
+Quelle mer se trouve entre l'Italie et les Balkans ?|Mer Adriatique|Mer Égée|Mer Tyrrhénienne|Mer Ionienne
+Quel est le plus grand lac d'Afrique ?|Lac Victoria|Lac Tanganyika|Lac Malawi|Lac Tchad
+Quelle est la plus grande île du monde ?|Groenland|Nouvelle-Guinée|Bornéo|Madagascar
+À quel royaume appartient le Groenland ?|Danemark|Norvège|Islande|Canada
+Quel pays est composé d'une île du Nord et d'une île du Sud ?|Nouvelle-Zélande|Japon|Philippines|Islande
+Dans quel pays se trouve le mont Fuji ?|Japon|Chine|Corée du Sud|Indonésie
+Dans quelle chaîne de montagnes se trouve le Mont Blanc ?|Alpes|Pyrénées|Vosges|Apennins
+Quel volcan a enseveli Pompéi en l'an 79 ?|Vésuve|Etna|Stromboli|Vulcano
+Quelle ville est surnommée « The Big Apple » ?|New York|Chicago|Los Angeles|Boston
+Dans quelle ville se trouve la statue du Christ Rédempteur ?|Rio de Janeiro|São Paulo|Lisbonne|Buenos Aires
+Dans quelle ville se trouve la porte de Brandebourg ?|Berlin|Munich|Hambourg|Vienne
+Dans quelle ville espagnole se trouve le musée Guggenheim en titane de Frank Gehry ?|Bilbao|Madrid|Barcelone|Valence
+Dans quel pays se trouve le temple d'Angkor Vat ?|Cambodge|Thaïlande|Vietnam|Laos
+Dans quel pays se trouve la cité maya de Chichén Itzá ?|Mexique|Guatemala|Pérou|Honduras
+Quel désert du Chili est l'un des endroits les plus secs de la Terre ?|Atacama|Gobi|Namib|Mojave
+Quel pays compte le plus de pyramides ?|Soudan|Égypte|Mexique|Pérou
+Quel est l'endroit le plus profond des océans ?|Fosse des Mariannes|Fosse de Porto Rico|Fosse de Java|Fosse des Tonga
+Quel élément a pour symbole Ag ?|Argent|Or|Argon|Aluminium
+Quel élément a pour symbole Na ?|Sodium|Néon|Nickel|Azote
+Quel élément a pour symbole K ?|Potassium|Cuivre|Carbone|Krypton
+Quel est l'élément le plus léger ?|Hydrogène|Hélium|Lithium|Oxygène
+Quel élément a le numéro atomique 6 ?|Carbone|Azote|Oxygène|Bore
+Quel est le composant principal du gaz naturel ?|Méthane|Propane|Butane|Éthane
+Quelle est la formule de l'ozone ?|O3|O2|CO|H2O2
+Qui a établi le tableau périodique des éléments ?|Dmitri Mendeleïev|Antoine Lavoisier|John Dalton|Ernest Rutherford
+Qui a conçu la théorie de l'évolution par sélection naturelle ?|Charles Darwin|Gregor Mendel|Jean-Baptiste Lamarck|Louis Pasteur
+Qui a obtenu le brevet du téléphone en 1876 ?|Alexander Graham Bell|Thomas Edison|Nikola Tesla|Guglielmo Marconi
+Quelle est l'étoile la plus proche après le Soleil ?|Proxima du Centaure|Sirius|Bételgeuse|Étoile polaire
+Comment s'appelle notre galaxie ?|Voie lactée|Andromède|Orion|Nuage de Magellan
+Quelle est la planète la plus chaude de notre système solaire ?|Vénus|Mercure|Mars|Jupiter
+Combien de lunes a Mars ?|2|0|1|4
+Quelle est la plus grande lune de Saturne ?|Titan|Europe|Io|Ganymède
+En quelle année Pluton est-elle officiellement devenue une planète naine ?|2006|1999|2010|2015
+Quelle est l'unité de la résistance électrique ?|Ohm|Volt|Ampère|Watt
+Quelle est l'unité de la force ?|Newton|Joule|Pascal|Watt
+Que mesure un sismographe ?|Les tremblements de terre|La pression atmosphérique|La vitesse du vent|Le rayonnement
+Quelle vitamine la peau fabrique-t-elle sous l'effet du soleil ?|Vitamine D|Vitamine C|Vitamine A|Vitamine B12
+Quel organe filtre le sang et produit l'urine ?|Reins|Foie|Rate|Pancréas
+Combien de litres de sang un adulte a-t-il environ ?|5|2|8|10
+Où se trouve le plus petit os du corps humain ?|Dans l'oreille|Dans l'orteil|Dans le nez|Dans le doigt
+Quelle partie de la cellule contient le plus d'ADN ?|Noyau|Paroi cellulaire|Mitochondrie|Cytoplasme
+Comment appelle-t-on un nombre divisible uniquement par 1 et par lui-même ?|Nombre premier|Carré|Fraction|Nombre pair
+Quel est le plus grand animal terrestre ?|Éléphant d'Afrique|Rhinocéros|Hippopotame|Girafe
+Comment appelle-t-on un groupe de lions ?|Troupe|Troupeau|Meute|Banc
+De quelle couleur est la peau d'un ours polaire ?|Noire|Blanche|Rose|Grise
+En combien de parties se divise l'estomac d'une vache ?|4|1|2|3
+Quel oiseau pond le plus gros œuf ?|Autruche|Émeu|Albatros|Casoar
+Comment appelle-t-on une jeune grenouille qui vit encore dans l'eau ?|Têtard|Larve|Nymphe|Chenille
+Combien d'yeux a une abeille ?|5|2|4|6
+Quel mammifère pond des œufs ?|Ornithorynque|Hérisson|Tatou|Fourmilier
+Quel est le plus grand poisson du monde ?|Requin-baleine|Grand requin blanc|Raie manta géante|Poisson-lune
+En quelle année la Première Guerre mondiale s'est-elle terminée ?|1918|1917|1919|1916
+En quelle année la Seconde Guerre mondiale a-t-elle commencé avec l'invasion de la Pologne ?|1939|1938|1940|1941
+À quelle date a eu lieu le Débarquement (D-Day) ?|6 juin 1944|6 juin 1945|1er septembre 1939|8 mai 1945
+Qui fut le premier empereur de l'Empire romain ?|Auguste|Jules César|Néron|Constantin
+Quel roi macédonien a conquis un empire jusqu'en Inde ?|Alexandre le Grand|Philippe II|Darius|Hannibal
+En quelle année Charlemagne a-t-il été couronné empereur ?|800|768|814|1000
+Qui a écrit le Manifeste du Parti communiste avec Friedrich Engels ?|Karl Marx|Vladimir Lénine|Léon Trotski|Rosa Luxemburg
+Quel pays a offert la statue de la Liberté aux États-Unis ?|France|Royaume-Uni|Espagne|Pays-Bas
+En quelle année les Nations unies ont-elles été fondées ?|1945|1919|1950|1948
+En quelle année la CEE a-t-elle été fondée par le traité de Rome ?|1957|1951|1965|1973
+Qui fut le premier homme dans l'espace ?|Youri Gagarine|Neil Armstrong|John Glenn|Valentina Terechkova
+Quelle reine d'Égypte a eu une relation avec Jules César et Marc Antoine ?|Cléopâtre|Néfertiti|Hatchepsout|Néfertari
+Qui fut le dernier tsar de Russie ?|Nicolas II|Alexandre III|Pierre le Grand|Ivan le Terrible
+Qui a été élu en 2008 premier président noir des États-Unis ?|Barack Obama|Joe Biden|Colin Powell|Jesse Jackson
+En quelle année ont eu lieu les attentats du 11 septembre ?|2001|2000|2002|2003
+En quelle année Apple a-t-il présenté le premier iPhone ?|2007|2005|2008|2010
+Quel pays a lancé Spoutnik, le premier satellite ?|Union soviétique|États-Unis|Chine|Allemagne
+Qui a peint le plafond de la chapelle Sixtine ?|Michel-Ange|Léonard de Vinci|Raphaël|Caravage
+Dans quel musée se trouve La Joconde ?|Louvre|Prado|Offices|British Museum
+Qui a écrit Don Quichotte ?|Miguel de Cervantes|Federico García Lorca|Gabriel García Márquez|Dante Alighieri
+Qui a écrit le roman 1984 ?|George Orwell|Aldous Huxley|Ray Bradbury|H.G. Wells
+Qui a écrit Le Hobbit ?|J.R.R. Tolkien|C.S. Lewis|J.K. Rowling|Roald Dahl
+Qui a écrit Guerre et Paix ?|Léon Tolstoï|Fiodor Dostoïevski|Anton Tchekhov|Alexandre Pouchkine
+Qui a composé La Flûte enchantée ?|Wolfgang Amadeus Mozart|Ludwig van Beethoven|Richard Wagner|Giuseppe Verdi
+Qui a composé le Boléro ?|Maurice Ravel|Claude Debussy|Erik Satie|Camille Saint-Saëns
+Quelle chanteuse est surnommée « The Queen of Pop » ?|Madonna|Beyoncé|Lady Gaga|Britney Spears
+Quelle chanteuse britannique a chanté Rolling in the Deep ?|Adele|Amy Winehouse|Dua Lipa|Ellie Goulding
+Quel groupe de rock a sorti Smoke on the Water ?|Deep Purple|Led Zeppelin|Black Sabbath|AC/DC
+Qui a réalisé Jurassic Park ?|Steven Spielberg|James Cameron|George Lucas|Ridley Scott
+Comment s'appelle la reine aux pouvoirs de glace dans le film La Reine des neiges ?|Elsa|Anna|Ariel|Belle
+Quel acteur jouait Jack dans le film Titanic ?|Leonardo DiCaprio|Brad Pitt|Matt Damon|Johnny Depp
+Dans quelle ville la Palme d'or du cinéma est-elle décernée ?|Cannes|Venise|Berlin|Paris
+Dans quel pays imaginaire se déroule surtout Game of Thrones ?|Westeros|Narnia|Terre du Milieu|Panem
+Quel héros gaulois de BD devient fort grâce à une potion magique ?|Astérix|Lucky Luke|Tintin|Spirou
+Avec quoi fait-on le saké ?|Riz|Orge|Pommes de terre|Blé
+Quel est l'ingrédient principal du houmous ?|Pois chiches|Lentilles|Aubergine|Haricots
+Avec quel fruit fait-on le calvados ?|Pomme|Poire|Prune|Raisin
+Quel pays produit le plus de café au monde ?|Brésil|Colombie|Vietnam|Éthiopie
+Quelle est l'épice la plus chère du monde ?|Safran|Vanille|Cardamome|Cannelle
+Avec quoi fait-on le tofu ?|Soja|Riz|Pois chiches|Blé
+Combien font 15 pour cent de 200 ?|30|15|20|35
+Combien font 13 fois 13 ?|169|156|179|139
+Quel nombre suit dans la suite 1, 1, 2, 3, 5, 8, ... ?|13|11|12|15
+Combien de degrés vaut la somme des angles d'un triangle ?|180|360|90|270
+Quelle année est MMXXV ?|2025|2015|2035|2005
+Combien de mètres carrés fait un hectare ?|10 000|1 000|100 000|100
+Combien font 2 à la puissance dix ?|1024|1000|2048|512
+Combien de semaines compte une année environ ?|52|48|50|56
+Que signifie le sigle OTAN ?|Organisation du traité de l'Atlantique Nord|Organisation des territoires alliés du Nord|Office transatlantique des nations|Organisation de traité anti-nucléaire
+Que signifie le sigle USB ?|Universal Serial Bus|United Storage Box|Universal System Board|Unified Serial Backup
+En quelle année Google a-t-il été fondé ?|1998|1995|2001|2004
+À quelle date tombe la Journée internationale des droits des femmes ?|8 mars|1er mai|14 février|25 novembre
+À quelle date tombe la Saint-Valentin ?|14 février|14 mars|1er février|21 mars
+Quel signe du zodiaque correspond au 1er janvier ?|Capricorne|Verseau|Sagittaire|Poissons
+Quel artiste belge a chanté Papaoutai ?|Stromae|Angèle|Arno|Typh Barrow
+Combien de lignes compte une portée musicale ?|5|4|6|7
+Quel compositeur est devenu sourd mais a continué à composer ?|Ludwig van Beethoven|Wolfgang Amadeus Mozart|Jean-Sébastien Bach|Antonio Vivaldi
+De quel pays vient le groupe U2 ?|Irlande|Angleterre|Écosse|États-Unis
+De quel pays vient ABBA ?|Suède|Norvège|Danemark|Finlande
+Quel groupe britannique a sorti Wonderwall ?|Oasis|Blur|Radiohead|Coldplay
+Qui a chanté Like a Rolling Stone ?|Bob Dylan|Bruce Springsteen|Neil Young|Leonard Cohen
+Quel rappeur s'appelle en réalité Marshall Mathers ?|Eminem|50 Cent|Jay-Z|Dr. Dre
+Qui a chanté Purple Rain ?|Prince|Michael Jackson|David Bowie|Stevie Wonder
+Quel chanteur britannique avait l'alter ego Ziggy Stardust ?|David Bowie|Elton John|Freddie Mercury|Mick Jagger
+Qui était le chanteur principal de Queen ?|Freddie Mercury|Brian May|Roger Taylor|John Deacon
+Quel album de Michael Jackson est l'album le plus vendu de tous les temps ?|Thriller|Bad|Off the Wall|Dangerous
+Combien de cordes a un violon ?|4|5|6|3
+À quelle famille d'instruments appartient le saxophone ?|Bois|Cuivres|Percussions|Cordes
+Quel mot italien signifie « fort » en musique ?|Forte|Piano|Allegro|Adagio
+Quel compositeur autrichien a écrit la valse Le Beau Danube bleu ?|Johann Strauss II|Franz Schubert|Joseph Haydn|Gustav Mahler
+Quel compositeur polonais est connu pour ses nocturnes pour piano ?|Frédéric Chopin|Franz Liszt|Robert Schumann|Sergueï Rachmaninov
+Quel compositeur italien a écrit l'opéra La traviata ?|Giuseppe Verdi|Giacomo Puccini|Gioachino Rossini|Antonio Vivaldi
+Dans quelle symphonie de Beethoven se trouve l'Ode à la joie ?|La neuvième|La cinquième|La troisième|La septième
+Quel est l'hymne national de la Belgique ?|La Brabançonne|La Marseillaise|Het Wilhelmus|De Vlaamse Leeuw
+Quel est le chant officiel de la Flandre ?|De Vlaamse Leeuw|La Brabançonne|Vlaanderen boven|Mia
+Qui a chanté Vlaanderen boven ?|Raymond van het Groenewoud|Will Tura|Bart Peeters|Wim De Craene
+Quel chanteur est surnommé « l'empereur de la chanson flamande » ?|Will Tura|Johan Verminnen|Bart Kaëll|Willy Sommers
+Quel groupe belge a eu du succès avec Mad About You ?|Hooverphonic|dEUS|Zap Mama|Vaya Con Dios
+Qui était la chanteuse de Vaya Con Dios ?|Dani Klein|Natalia|Sandra Kim|Axelle Red
+Quel groupe dance belge a eu un succès mondial avec Pump Up the Jam ?|Technotronic|2 Unlimited|Lords of Acid|Soulwax
+Dans quel pays est né le reggae ?|Jamaïque|Cuba|Brésil|Trinité-et-Tobago
+De quel pays vient le tango ?|Argentine|Espagne|Brésil|Cuba
+Dans quelle ville américaine est né le jazz ?|La Nouvelle-Orléans|Chicago|New York|Memphis
+Qui est surnommé « The King of Rock and Roll » ?|Elvis Presley|Chuck Berry|Little Richard|Johnny Cash
+Combien de membres comptaient les Beatles ?|4|3|5|6
+Quel groupe a sorti Hotel California ?|Eagles|Fleetwood Mac|The Doors|Queen
+De quelle chanteuse les fans s'appellent-ils les « Swifties » ?|Taylor Swift|Ariana Grande|Billie Eilish|Katy Perry
+Quel DJ suédois a fait le tube Wake Me Up ?|Avicii|Swedish House Mafia|Alesso|Axwell
+Qui a chanté Shape of You ?|Ed Sheeran|Sam Smith|Lewis Capaldi|Harry Styles
+Quelle chanteuse française a chanté Non, je ne regrette rien ?|Édith Piaf|Dalida|Mireille Mathieu|Barbara
+Quel chanteur belge a chanté Tombe la neige ?|Salvatore Adamo|Jacques Brel|Arno|Frédéric François
+Qui a composé Casse-Noisette ?|Piotr Ilitch Tchaïkovski|Igor Stravinsky|Sergueï Prokofiev|Nikolaï Rimski-Korsakov
+Combien de musiciens jouent dans un quatuor à cordes ?|4|3|5|8
+Quel festival a lieu au Kiewit à Hasselt ?|Pukkelpop|Rock Werchter|Graspop|Dour Festival
+Dans quelle commune a lieu le Graspop Metal Meeting ?|Dessel|Werchter|Boom|Hasselt
+Quel concours de musique porte le nom d'une reine des Belges ?|Concours Reine Élisabeth|Concours Reine Astrid|Prix Reine Fabiola|Prix Reine Paola
+Quelle vitamine trouve-t-on en grande quantité dans les oranges ?|Vitamine C|Vitamine D|Vitamine B12|Vitamine K
+Quel minéral abonde dans le lait et est bon pour les os ?|Calcium|Fer|Potassium|Magnésium
+Avec quelle céréale brasse-t-on le plus souvent la bière ?|Orge|Riz|Maïs|Avoine
+Quelle herbe est l'ingrédient principal du pesto alla genovese ?|Basilic|Persil|Coriandre|Menthe
+Quel est, avec l'huile, l'ingrédient principal de la mayonnaise ?|Jaune d'œuf|Crème|Beurre|Yaourt
+De quel pays vient le kimchi ?|Corée|Japon|Chine|Vietnam
+De quel pays viennent le pad thaï et le tom yum ?|Thaïlande|Vietnam|Indonésie|Malaisie
+De quel pays vient le goulasch ?|Hongrie|Pologne|Autriche|Tchéquie
+Qu'est-ce que le wasabi ?|Raifort japonais|Algue|Soja fermenté|Gingembre
+Dans quelle graisse cuit-on traditionnellement les frites belges ?|Graisse de bœuf (blanc de bœuf)|Huile d'olive|Beurre|Huile de coco
+Quel ragoût flamand est préparé avec de la bière ?|Carbonade flamande|Waterzooi|Stoemp|Vol-au-vent
+Qu'est-ce que le stoemp ?|Purée de pommes de terre aux légumes|Boulette sauce tomate|Soupe de moules|Riz au lait
+Comment s'appellent les boulettes liégeoises en sauce aigre-douce ?|Boulets à la liégeoise|Vol-au-vent|Carbonades|Chicons au gratin
+Avec quels fruits fait-on surtout le sirop de Liège ?|Pommes et poires|Cerises|Prunes|Fraises
+Que contient un vol-au-vent classique ?|Poulet et boulettes en sauce crème|Poisson sauce tomate|Bœuf à la bière|Crevettes et tomate
+Quelles crevettes utilise-t-on pour une tomate-crevettes ?|Crevettes grises|Crevettes tigrées|Gambas|Écrevisses
+Quelle gaufre est rectangulaire, légère et se mange avec du sucre impalpable ?|Gaufre de Bruxelles|Gaufre de Liège|Lukken|Galette
+Quel sucre contient la gaufre de Liège et caramélise à la cuisson ?|Sucre perlé|Cassonade|Miel|Sirop de candi
+Dans quelle section de commune de Flandre-Orientale Lotus Bakeries est-elle établie ?|Lembeke|Wetteren|Lokeren|Zele
+Quel style de bière naît d'une fermentation spontanée dans la vallée de la Senne ?|Lambic|Triple|Bière blanche|Stout
+Avec quoi aromatise-t-on la bière blanche comme la Hoegaarden ?|Coriandre et écorce d'orange|Cannelle et clou de girofle|Menthe et citronnelle|Vanille et gingembre
+Quel fromage belge est connu pour son odeur forte ?|Herve|Passendale|Maredsous|Brugge Oud
+Combien de kilocalories fournit environ un gramme de graisse ?|9|4|7|12
+Combien de kilocalories fournit environ un gramme de glucides ?|4|9|2|7
+Quel nutriment est le principal matériau de construction des muscles ?|Protéines|Glucides|Lipides|Fibres
+Que contient le pain complet en bien plus grande quantité que le pain blanc ?|Des fibres|Du sucre|Du sel|De la graisse
+Quelle carence en vitamine donnait autrefois le scorbut aux marins ?|Vitamine C|Vitamine A|Vitamine D|Vitamine B1
+Quel sucre se trouve naturellement dans le lait ?|Lactose|Fructose|Saccharose|Maltose
+Quel sucre se trouve surtout dans les fruits ?|Fructose|Lactose|Maltose|Galactose
+Avec quel légume fait-on la choucroute ?|Chou blanc|Chou rouge|Choux de Bruxelles|Chou-fleur
+Quel légume belge est cultivé dans l'obscurité ?|Chicon|Poireau|Choux de Bruxelles|Chou rouge
+D'après quelle ville les choux de Bruxelles sont-ils nommés en anglais et en français ?|Bruxelles|Gand|Anvers|Malines
+Quel est l'ingrédient principal du chocolat ?|Fèves de cacao|Grains de café|Caroube|Vanille
+Quel pays produit le plus de cacao au monde ?|Côte d'Ivoire|Ghana|Brésil|Équateur
+Comment s'appelle le plat de riz italien cuit en remuant avec du bouillon ?|Risotto|Paella|Pilaf|Biryani
+De quel pays viennent les pastéis de nata ?|Portugal|Espagne|Brésil|Italie
+Qu'est-ce que le tahini ?|Pâte de sésame|Purée de pois chiches|Sauce au yaourt|Sauce piquante
+Quel pays est le plus grand producteur d'huile d'olive ?|Espagne|Italie|Grèce|Tunisie
+Quel fruit à coque est la base de la pâte d'amande (massepain) ?|Amande|Noisette|Noix|Pistache
+Quel fruit à coque trouve-t-on dans le Nutella ?|Noisette|Amande|Cacahuète|Noix de cajou
+Quel film a remporté le tout premier Oscar du meilleur film ?|Les Ailes (Wings)|L'Aurore (Sunrise)|Le Chanteur de jazz|Metropolis
+Combien d'Oscars le film Titanic a-t-il remportés ?|11|9|12|14
+Qui a réalisé Pulp Fiction ?|Quentin Tarantino|Martin Scorsese|Guy Ritchie|Joel Coen
+Qui a réalisé Le Parrain ?|Francis Ford Coppola|Martin Scorsese|Brian De Palma|Sergio Leone
+Quel acteur jouait Vito Corleone dans Le Parrain de 1972 ?|Marlon Brando|Al Pacino|Robert De Niro|James Caan
+Comment s'appelle le magicien qui aide Frodon dans Le Seigneur des anneaux ?|Gandalf|Saroumane|Dumbledore|Merlin
+Qui a réalisé la trilogie du Seigneur des anneaux ?|Peter Jackson|Steven Spielberg|Ridley Scott|Christopher Nolan
+Dans quel pays la trilogie du Seigneur des anneaux a-t-elle été tournée ?|Nouvelle-Zélande|Irlande|Islande|Canada
+Qui joue Jack Sparrow dans Pirates des Caraïbes ?|Johnny Depp|Orlando Bloom|Brad Pitt|Javier Bardem
+Quel film a rapporté le plus d'argent au monde ?|Avatar|Avengers: Endgame|Titanic|Star Wars : Le Réveil de la Force
+Qui est le père de Luke Skywalker ?|Dark Vador|Obi-Wan Kenobi|Han Solo|Yoda
+Quel petit maître Jedi vert parle avec des phrases inversées ?|Yoda|Grogu|Jabba|Chewbacca
+Quel acteur a joué James Bond dans le plus grand nombre de films officiels ?|Roger Moore|Sean Connery|Daniel Craig|Pierce Brosnan
+Quel est le matricule d'agent de James Bond ?|007|001|009|070
+Qui jouait James Bond dans Casino Royale de 2006 ?|Daniel Craig|Pierce Brosnan|Timothy Dalton|Roger Moore
+Dans quel film Disney le lionceau Simba est-il le héros ?|Le Roi lion|Le Livre de la jungle|Bambi|Tarzan
+Quel fut en 1937 le premier long métrage d'animation de Disney ?|Blanche-Neige et les Sept Nains|Pinocchio|Bambi|Cendrillon
+Quel studio a réalisé Toy Story ?|Pixar|DreamWorks|Studio Ghibli|Illumination
+Comment s'appelle le cow-boy de Toy Story ?|Woody|Buzz|Rex|Andy
+Quel studio japonais a réalisé Le Voyage de Chihiro ?|Studio Ghibli|Toei Animation|Pixar|Madhouse
+Quel réalisateur a fait à la fois Titanic et Avatar ?|James Cameron|Steven Spielberg|Peter Jackson|Ridley Scott
+Qui a réalisé Inception et Oppenheimer ?|Christopher Nolan|Denis Villeneuve|David Fincher|Ridley Scott
+Quel acteur jouait le rôle principal dans Oppenheimer en 2023 ?|Cillian Murphy|Matt Damon|Robert Downey Jr.|Tom Hardy
+Sur quelle poupée porte le film de 2023 avec Margot Robbie ?|Barbie|Bratz|Polly Pocket|Sindy
+Quelle star du cinéma muet incarnait le personnage du vagabond Charlot ?|Charlie Chaplin|Buster Keaton|Harold Lloyd|Stan Laurel
+Quel acteur belge est surnommé « The Muscles from Brussels » ?|Jean-Claude Van Damme|Matthias Schoenaerts|Benoît Poelvoorde|Jérémie Renier
+Quels frères belges ont gagné deux fois la Palme d'or à Cannes ?|Jean-Pierre et Luc Dardenne|Adil El Arbi et Bilall Fallah|Koen et Kris Wauters|Jan et Raf Bucquoy
+Quels réalisateurs belges ont fait Bad Boys for Life ?|Adil El Arbi et Bilall Fallah|Jean-Pierre et Luc Dardenne|Lukas Dhont et Felix Van Groeningen|Michaël R. Roskam et Fien Troch
+Quel film flamand de Felix Van Groeningen a été nommé aux Oscars en 2014 ?|Alabama Monroe (The Broken Circle Breakdown)|Belgica|La Merditude des choses|Bullhead
+Dans quelle ville belge les World Soundtrack Awards sont-ils remis chaque année ?|Gand|Anvers|Bruxelles|Ostende
+Dans quelle ville le Lion d'or du cinéma est-il décerné ?|Venise|Cannes|Berlin|Rome
+Quel prix est décerné au festival du film de Berlin ?|Ours d'or|Lion d'or|Palme d'or|Coquille d'or
+Quel film commence par « Il y a bien longtemps, dans une galaxie lointaine, très lointaine… » ?|Star Wars|Star Trek|Dune|Les Gardiens de la Galaxie
+Quel acteur jouait Forrest Gump ?|Tom Hanks|Tom Cruise|Kevin Costner|Robin Williams
+Comment s'appelle le film de requin de Steven Spielberg de 1975 ?|Les Dents de la mer|En eaux troubles|Peur bleue|Open Water
+Quelle actrice jouait Hermione Granger dans les films Harry Potter ?|Emma Watson|Emma Stone|Keira Knightley|Natalie Portman
+Quel super-héros porte un bouclier et un costume étoilé à rayures ?|Captain America|Iron Man|Thor|Superman
+Quel super-héros est Bruce Wayne dans la vie de tous les jours ?|Batman|Superman|Spider-Man|Iron Man
+Quel super-héros est Peter Parker dans la vie de tous les jours ?|Spider-Man|Batman|Ant-Man|Daredevil
+Pour quel film Leonardo DiCaprio a-t-il gagné son premier Oscar ?|The Revenant|Titanic|Le Loup de Wall Street|Inception
+Quelle comédie musicale de 2016 avec Ryan Gosling et Emma Stone se déroule à Los Angeles ?|La La Land|The Greatest Showman|Chicago|Moulin Rouge !
+Comment s'appelle le clown du film d'horreur Ça ?|Grippe-Sou (Pennywise)|Le Joker|Chucky|Freddy Krueger
+Quel film français avec Omar Sy a connu un énorme succès en 2011 ?|Intouchables|Amélie Poulain|Bienvenue chez les Ch'tis|Les Choristes
+Dans quel quartier de Paris se déroule le film Amélie Poulain de 2001 ?|Montmartre|Le Marais|Saint-Germain-des-Prés|Belleville
+Au bord de quelle rivière se trouve La Roche-en-Ardenne ?|Ourthe|Semois|Lesse|Amblève
+Dans quelle province se trouve La Roche-en-Ardenne ?|Luxembourg|Liège|Namur|Hainaut
+Quelle ruine domine La Roche-en-Ardenne ?|Un château féodal|Une abbaye|Une citadelle|Un temple romain
+Lors de quelle bataille La Roche-en-Ardenne fut-elle presque entièrement détruite en 1944-1945 ?|Bataille des Ardennes|Bataille de la Somme|Bataille d'Arnhem|Bataille de Normandie
+Quelle charcuterie est un produit régional célèbre des Ardennes ?|Jambon d'Ardenne|Jambon de Parme|Jambon serrano|Jambon Ganda
+Quel animal est le symbole des Ardennes ?|Sanglier|Cerf|Loup|Ours brun
+Dans quelle ville ardennaise le général McAuliffe, encerclé en 1944, répondit-il « Nuts! » ?|Bastogne|La Roche-en-Ardenne|Malmedy|Houffalize
+Comment s'appelle le grand mémorial américain près de Bastogne ?|Mardasson|Porte de Menin|Atomium|Lion de Waterloo
+Quel croisé a donné son nom au château de Bouillon ?|Godefroid de Bouillon|Charlemagne|Richard Cœur de Lion|Baudouin de Flandre
+Au bord de quelle rivière se trouve Bouillon ?|Semois|Ourthe|Meuse|Lesse
+Quelle ville ardennaise se dit « la plus petite ville du monde » ?|Durbuy|Bouillon|La Roche-en-Ardenne|Stavelot
+Dans quelle ville au bord de la Meuse est né Adolphe Sax ?|Dinant|Namur|Liège|Huy
+Quel rocher, lié à la légende d'un cheval, se dresse près de Dinant ?|Rocher Bayard|Lorelei|Rocher de Gibraltar|Rocher du Diable
+Quelle rivière traverse les célèbres grottes de Han ?|Lesse|Ourthe|Semois|Amblève
+Pour quoi la ville ardennaise de Spa est-elle surtout connue ?|L'eau minérale et les bains thermaux|La dentelle|Le sucre|La porcelaine
+Quelle rivière forme la célèbre cascade de Coo ?|Amblève|Ourthe|Lesse|Vesdre
+Quel parc d'attractions se trouve près de la cascade de Coo ?|Plopsa Coo|Walibi|Bobbejaanland|Pairi Daiza
+Dans quel village ardennais brasse-t-on la bière La Chouffe ?|Achouffe|Orval|Rochefort|Chimay
+Quel personnage figure sur l'étiquette de La Chouffe ?|Un lutin|Un sanglier|Un moine|Une sorcière
+Dans quelle abbaye de Gaume brasse-t-on une bière trappiste ?|Orval|Westmalle|Saint-Sixte|Achel
+Dans quelle ville ardennaise brasse-t-on une trappiste à l'abbaye Saint-Remy ?|Rochefort|Dinant|Spa|Bastogne
+Quel village ardennais est connu comme village du livre ?|Redu|Durbuy|Achouffe|Coo
+Dans quelle commune ardennaise se trouve l'Euro Space Center ?|Libin|Spa|Bastogne|Durbuy
+Comment s'appelle la région de tourbières autour du point culminant de la Belgique ?|Hautes Fagnes|Campine|Westhoek|Gaume
+Quel est le point culminant de la province de Luxembourg ?|Baraque de Fraiture|Signal de Botrange|Mont Kemmel|Baraque Michel
+Dans quelle ville le carnaval des Blancs Moussis a-t-il lieu ?|Stavelot|Malmedy|Binche|Alost
+Comment s'appelle le carnaval de Malmedy ?|Cwarmê|Laetare|Gilles|Zinneke
+Dans quelle commune ardennaise les sorcières (macralles) jouent-elles un rôle central dans le folklore ?|Vielsalm|Durbuy|Spa|Dinant
+Quelle race de cheval de trait robuste vient des Ardennes ?|Ardennais|Percheron|Haflinger|Frison
+Dans quels trois pays s'étendent les Ardennes ?|Belgique, Luxembourg et France|Belgique, Allemagne et Pays-Bas|Belgique, France et Suisse|Belgique, Luxembourg et Allemagne
+Dans quelle ville l'Ourthe se jette-t-elle dans la Meuse ?|Liège|Namur|Dinant|Huy
+Pour quel sport les touristes viennent-ils souvent sur l'Ourthe et la Lesse ?|Le kayak|Le surf|L'aviron|La voile
+Quelle ville ardennaise au bord de la Meuse a une citadelle et une église au clocher bulbeux ?|Dinant|Huy|Namur|Bouillon
+Quelles grottes près de Remouchamps sont connues pour leur longue promenade en barque sous terre ?|Grottes de Remouchamps|Grottes de Han|Grottes de Hotton|Grotte de Lascaux
+Comment s'appelle la jeune fille de la légende dont le fantôme hante le château de La Roche ?|Berthe|Mathilde|Ermesinde|Marguerite
+À quelle période peut-on assister au spectacle gratuit du fantôme de Berthe à La Roche ?|En été|Vers Noël|Vers Pâques|Au carnaval
+Selon la légende, un petit chevalier gagna le tournoi pour Berthe. Qui était vraiment ce chevalier ?|La comtesse Alix de Salm déguisée|Le comte de Montaigu|Le père de Berthe|Godefroid de Bouillon
+Quelle poterie fabriquait-on à La Roche, connue pour sa couleur bleu de cobalt ?|Le grès au sel|La faïence de Delft|La porcelaine|La terre cuite
+Jusqu'en quelle année le grès bleu de La Roche a-t-il été fabriqué ?|2009|1945|1976|2020
+Quel char britannique se dresse comme monument de la libération à La Roche ?|Achilles|Churchill|Cromwell|Centurion
+Quel char américain se dresse aussi comme monument à La Roche ?|Sherman|Patton|Abrams|Stuart
+À quelle date La Roche fut-elle libérée pendant la bataille des Ardennes ?|11 janvier 1945|16 décembre 1944|8 mai 1945|6 juin 1944
+Quelle division britannique a aidé à libérer La Roche en janvier 1945 ?|51st Highland Division|1st Airborne Division|Guards Armoured Division|7th Armoured Division
+Quel pourcentage de La Roche a été détruit environ pendant la bataille des Ardennes ?|90 %|25 %|50 %|10 %
+Quel titre honorifique La Roche a-t-elle reçu après la Seconde Guerre mondiale ?|Ville martyre|Ville héroïque|Ville de la paix|Ville de la liberté
+Quel musée trouve-t-on à La Roche ?|Musée de la Bataille des Ardennes|Musée de la dentelle|Musée du sucre|Musée du genièvre
+Que trouve-t-on sur le plateau qui domine La Roche ?|Un parc à gibier|Une centrale nucléaire|Un tremplin de saut à ski|Un aéroport
+Quel comte de Luxembourg autorisa La Roche en 1331 à construire des remparts ?|Jean l'Aveugle|Charles le Téméraire|Philippe le Bon|Godefroid de Bouillon
+Quel roi de France fit renforcer le château de La Roche à la fin du XVIIe siècle ?|Louis XIV|Napoléon|Louis XVI|François Ier
+Quel empereur autrichien fit démanteler le château de La Roche ?|Joseph II|Charles VI|François-Joseph|Léopold Ier
+À quel comté La Roche passa-t-elle après les comtes de Namur ?|Luxembourg|Flandre|Hainaut|Looz
+À combien de mètres environ le château de La Roche domine-t-il l'Ourthe ?|40|10|150|300
+Selon la tradition, quel souverain aurait rendu la justice en 714 sur un siège de pierre près de La Roche ?|Pépin|Charlemagne|Clovis|Charles Martel
+Quel barrage se trouve sur la commune de La Roche ?|Barrage de Nisramont|Barrage de la Gileppe|Barrage d'Eupen|Barrage de Robertville
+Comment s'appelle la forteresse celtique au-dessus d'un méandre de l'Ourthe à Bérismenil ?|Le Cheslé|Le Mardasson|La Citadelle|Le Pouhon
+Quel village est une section de la commune de La Roche-en-Ardenne ?|Samrée|Durbuy|Houffalize|Hotton
+Combien d'habitants compte environ la commune de La Roche-en-Ardenne ?|4 000|15 000|1 000|40 000
+Quel surnom porte La Roche-en-Ardenne ?|La Perle de l'Ardenne|Le Toit de l'Ardenne|La Porte de l'Ardenne|La Couronne de l'Ardenne
+Quel village près de La Roche possède un lieu de baignade appelé « plage » au bord de l'Ourthe ?|Maboge|Ortho|Hives|Cielle
+Combien de temps dure environ la gestation d'une éléphante ?|22 mois|9 mois|12 mois|36 mois
+Quel marsupial australien dort jusqu'à 20 heures par jour ?|Koala|Kangourou|Wombat|Diable de Tasmanie
+Quel animal a le plus long cou ?|Girafe|Autruche|Lama|Chameau
+Combien de bosses a un dromadaire ?|1|2|0|3
+Quel oiseau est le plus rapide en piqué ?|Faucon pèlerin|Aigle royal|Martinet|Albatros
+Lequel de ces oiseaux ne peut pas voler ?|Manchot|Mouette|Pélican|Albatros
+Comment appelle-t-on un groupe de loups ?|Meute|Troupeau|Essaim|Banc
+Quel animal est connu pour sa capacité à changer de couleur ?|Caméléon|Iguane|Gecko|Salamandre
+Quelle baleine possède une longue défense torsadée ?|Narval|Béluga|Orque|Cachalot
+À quel groupe d'animaux appartient l'orque ?|Dauphins|Requins|Baleines à fanons|Phoques
+Combien de bras a une pieuvre ?|8|6|10|12
+Quel animal figure sur le logo du WWF ?|Panda géant|Ours polaire|Tigre|Éléphant
+Que devient une chenille une fois adulte ?|Papillon|Scarabée|Libellule|Sauterelle
+Comment s'appelle le petit du cheval ?|Poulain|Veau|Agneau|Porcelet
+Quel serpent est le plus long du monde ?|Python réticulé|Anaconda|Cobra royal|Mamba noir
+Quel animal a les plus grands yeux du règne animal ?|Calmar géant|Autruche|Grand-duc|Baleine bleue
+Quel animal peut perdre sa queue pour s'échapper ?|Lézard|Grenouille|Serpent|Tortue
+Où vivent les ours polaires à l'état sauvage ?|Autour du pôle Nord|Autour du pôle Sud|Dans l'Himalaya|Dans les Andes
+Où vivent surtout les manchots à l'état sauvage ?|Dans l'hémisphère sud|Autour du pôle Nord|Au Canada|En Norvège
+Quel animal figure sur le blason de la Flandre ?|Lion|Aigle|Coq|Sanglier
+Quelle race de chevaux belge est un lourd cheval de trait ?|Cheval de trait belge (brabançon)|Haflinger|Frison|Pur-sang arabe
+Quelle vache belge est connue pour sa double musculature ?|Blanc-bleu belge|Holstein|Limousine|Jersey
+Avec quels oiseaux pratique-t-on en Belgique un sport de concours de vitesse bien connu ?|Pigeons|Faucons|Canaris|Hirondelles
+Combien de pattes a un homard ?|10|8|6|12
+Quel mammifère peut vivre plus de 200 ans ?|Baleine boréale|Éléphant|Orque|Gorille
+Quel animal a le sang bleu ?|Pieuvre|Requin|Grenouille|Poule
+Lequel de ces animaux n'est pas un insecte ?|Araignée|Fourmi|Coccinelle|Moustique
+Quel oiseau pond ses œufs dans le nid d'autres oiseaux ?|Coucou|Merle|Pie|Moineau
+Quel est le plus grand félin ?|Tigre|Lion|Jaguar|Léopard
+Quel animal est appelé « le roi des animaux » ?|Lion|Tigre|Gorille|Éléphant
+Quel est le mammifère le plus lent du monde ?|Paresseux|Koala|Hérisson|Wombat
+Quel animal a la morsure la plus puissante jamais mesurée ?|Crocodile marin|Grand requin blanc|Lion|Hippopotame
+Quel oiseau a la plus grande envergure ?|Albatros hurleur|Condor des Andes|Pélican|Aigle royal
+Comment s'appelle le porc mâle ?|Verrat|Bélier|Bouc|Étalon
+Comment s'appelle la femelle du mouton ?|Brebis|Chèvre|Truie|Jument
+Comment s'appelle le cheval mâle ?|Étalon|Jument|Poulain|Poney
+Quel animal mange surtout des fourmis et des termites avec sa longue langue ?|Fourmilier|Hérisson|Blaireau|Taupe
+Quel animal construit des barrages dans les rivières ?|Castor|Loutre|Rat musqué|Vison
+Lequel de ces animaux hiberne ?|Hérisson|Renard|Chevreuil|Lièvre
+Quel est le plus grand hibou d'Europe ?|Grand-duc|Effraie|Chouette hulotte|Chevêche
+Quel oiseau creuse des trous dans les troncs d'arbres avec son bec ?|Pic|Merle|Moineau|Étourneau
+Quel oiseau apporte les bébés dans les contes ?|Cigogne|Grue|Héron|Cygne
+Avec quoi un poisson respire-t-il ?|Des branchies|Des poumons|Sa peau|Un évent
+Jusqu'à quel âge une tortue géante peut-elle vivre ?|Plus de 150 ans|Environ 30 ans|Environ 50 ans|Environ 80 ans
+Lequel de ces animaux est un amphibien ?|Grenouille|Lézard|Crocodile|Tortue
+Lequel de ces animaux est un reptile ?|Crocodile|Salamandre|Grenouille|Crapaud
+Quel oiseau peut rester des mois en l'air, même pour dormir ?|Martinet noir|Hirondelle de fenêtre|Mouette|Cigogne
+Quel animal a une corne sur le nez ?|Rhinocéros|Hippopotame|Tapir|Bison
+De quelle couleur sont les poussins de flamant ?|Gris|Rose|Rouge|Orange
+D'où les flamants tirent-ils leur couleur rose ?|De leur nourriture|Du soleil|De leur sang|De l'eau salée
+Quel est le plus grand singe du monde ?|Gorille|Orang-outan|Chimpanzé|Babouin
+Quel grand singe est génétiquement le plus proche de l'homme ?|Chimpanzé|Gorille|Orang-outan|Gibbon
+Dans quel pays les kangourous vivent-ils à l'état sauvage ?|Australie|Afrique du Sud|Brésil|Inde
+Sur quelle île les lémuriens vivent-ils à l'état sauvage ?|Madagascar|Bornéo|Sri Lanka|Cuba
+Combien de bras a généralement une étoile de mer ?|5|4|6|8
+Comment appelle-t-on un grand groupe de poissons qui nagent ensemble ?|Banc|Troupeau|Meute|Essaim
+Comment s'appelle la femelle qui pond les œufs dans une colonie d'abeilles ?|Reine|Ouvrière|Faux-bourdon|Soldat
+Comment s'appelle l'abeille mâle ?|Faux-bourdon|Ouvrière|Reine|Bourdon
+Quel papillon migre sur des milliers de kilomètres du Canada au Mexique ?|Monarque|Piéride du chou|Vulcain|Paon-du-jour
+Quel insecte élève-t-on pour produire la soie ?|Ver à soie|Abeille|Fourmi|Sauterelle
+Quel animal dort la tête en bas ?|Chauve-souris|Hibou|Singe|Écureuil
+Comment les chauves-souris s'orientent-elles dans le noir ?|Par écholocation|Avec des yeux infrarouges|Avec leurs moustaches|Par magnétisme
+Quel poisson remonte la rivière où il est né pour pondre ?|Saumon|Hareng|Cabillaud|Thon
+Quel animal peut tourner la tête d'environ 270 degrés ?|Hibou|Perroquet|Girafe|Caméléon
+Quelle race de chien belge est souvent utilisée par la police et l'armée ?|Berger malinois|Berger allemand|Labrador|Border collie
+Quelle petite race de chien porte le nom de la capitale belge ?|Griffon bruxellois|Bichon maltais|Chihuahua|Shih tzu
+Quel chien de chasse aux longues oreilles tombantes vient à l'origine des Ardennes belges ?|Chien de Saint-Hubert|Beagle|Basset|Dalmatien
+Quel prédateur sauvage s'est réinstallé en Flandre en 2018 ?|Loup|Lynx|Ours brun|Chacal doré
+Que contient la bosse d'un chameau ?|De la graisse|De l'eau|De l'air|Des muscles
+Quel animal produit le son le plus fort de tous les animaux ?|Cachalot|Singe hurleur|Lion|Éléphant
+À quoi le taureau réagit-il lors d'une corrida ?|Au mouvement de la cape|À la couleur rouge|À la musique|À l'odeur de la cape
+Quel mammifère marin a des défenses et une grosse moustache ?|Morse|Phoque|Otarie|Lamantin
+Quel arbre porte des glands ?|Chêne|Hêtre|Châtaignier|Tilleul
+De quel arbre viennent les faînes ?|Hêtre|Chêne|Noisetier|Bouleau
+Quel arbre est connu pour son écorce blanche ?|Bouleau|Chêne|Hêtre|Pin
+La feuille de quel arbre figure sur le drapeau du Canada ?|Érable|Chêne|Châtaignier|Tilleul
+Quel arbre aux feuilles en éventail est appelé un fossile vivant ?|Ginkgo|Saule|Orme|Platane
+Quelle est l'espèce d'arbre la plus haute du monde ?|Séquoia à feuilles d'if|Baobab|Eucalyptus|Douglas
+Quel arbre africain stocke de l'eau dans son tronc énorme ?|Baobab|Acacia|Palétuvier|Cèdre
+Quel arbre figure sur le drapeau du Liban ?|Cèdre|Pin|Olivier|Palmier
+Comment s'appelle le processus par lequel les plantes fabriquent des sucres grâce à la lumière ?|Photosynthèse|Fermentation|Osmose|Évaporation
+Quelle substance donne aux feuilles leur couleur verte ?|Chlorophylle|Carotène|Mélanine|Hémoglobine
+Pourquoi les feuilles changent-elles de couleur en automne ?|La chlorophylle verte se décompose|Les feuilles gèlent|À cause de la pluie|À cause des insectes
+Quel conifère perd ses aiguilles en automne ?|Mélèze|Épicéa|Pin sylvestre|If
+Comment détermine-t-on l'âge d'un arbre abattu ?|En comptant les cernes|En mesurant sa hauteur|En comptant les branches|En pesant l'écorce
+Quel type d'arbre sert le plus souvent de sapin de Noël dans les salons belges ?|Sapin|Chêne|Bouleau|Saule
+Avec quel arbre fabrique-t-on le liège ?|Chêne-liège|Hêtre|Bouleau|Olivier
+De quel arbre vient la sève du sirop d'érable ?|Érable à sucre|Bouleau|Pin|Saule
+De l'écorce de quel arbre vient la substance à la base de l'aspirine ?|Saule|Chêne|Quinquina|Châtaignier
+Quelle plante fait partie des plantes à la croissance la plus rapide au monde ?|Bambou|Lierre|Cactus|Fougère
+Quelle plante attrape les insectes avec des pièges qui se referment ?|Dionée attrape-mouche|Lierre|Ortie|Pissenlit
+Quelle plante a des poils urticants qui démangent ?|Ortie|Pissenlit|Trèfle|Plantain
+Quelle fleur est le symbole du souvenir de la Première Guerre mondiale ?|Coquelicot|Tulipe|Rose|Pâquerette
+Quelle fleur suit le soleil quand la plante est jeune ?|Tournesol|Tulipe|Lys|Crocus
+Comment le pissenlit disperse-t-il ses graines ?|Grâce au vent|Par les oiseaux|Par l'eau|Par les fourmis
+Quelle fleur dépose-t-on traditionnellement sur les tombes à la Toussaint en Belgique ?|Chrysanthème|Tulipe|Rose|Tournesol
+Quelle plante a la plus grande fleur individuelle du monde ?|Rafflésie|Tournesol|Lotus|Pivoine
+Quelle plante stocke l'eau dans sa tige et pousse dans les déserts ?|Cactus|Fougère|Mousse|Lierre
+Quelle plante n'a pas de fleurs et se reproduit par des spores ?|Fougère|Rose|Tulipe|Herbe
+Quel champignon vénéneux a un chapeau rouge à points blancs ?|Amanite tue-mouches|Girolle|Cèpe|Champignon de Paris
+Quel arbre domine dans la forêt de Soignes ?|Hêtre|Chêne|Pin|Bouleau
+Grâce à quelles fleurs le Hallerbos se colore-t-il en bleu au printemps ?|Jacinthes des bois|Myosotis|Violettes|Bleuets
+Avec quelle plante fabrique-t-on le lin ?|Lin|Coton|Chanvre|Jute
+Quelle rivière flamande était appelée « la rivière d'or » grâce au rouissage du lin ?|Lys|Escaut|Dendre|Yser
+Lequel de ces fruits est botaniquement une baie ?|Banane|Fraise|Framboise|Cerise
+Qu'est-ce que la tomate d'un point de vue botanique ?|Un fruit|Un légume|Un tubercule|Une racine
+Avec quelle plante fabrique-t-on le sucre en Belgique ?|Betterave sucrière|Canne à sucre|Maïs|Pomme de terre
+Comment s'appelle la couche qui épaissit un arbre chaque année ?|Cerne annuel|Couche de liège|Anneau d'écorce|Moelle
+Combien de jours compte une semaine ?|7|5|6|8
+Quelle couleur obtient-on en mélangeant du rouge et du blanc ?|Rose|Violet|Orange|Brun
+Combien de pattes a un chien ?|4|2|6|8
+Quel animal fait « meuh » ?|Vache|Mouton|Cochon|Chèvre
+Comment s'appelle le chien qui parle de Gert (Samson & Gert) ?|Samson|Bobbie|Pluto|Boef
+De quelle couleur sont les Schtroumpfs ?|Bleu|Vert|Jaune|Rouge
+Comment s'appelle le bonhomme de neige dans La Reine des neiges ?|Olaf|Sven|Kristoff|Hans
+Quel genre de poisson est Nemo ?|Poisson-clown|Requin|Poisson rouge|Espadon
+Comment s'appelle la souris la plus célèbre de Disney ?|Mickey|Jerry|Speedy|Stuart
+Combien font 5 + 7 ?|12|11|13|10
+Combien font 9 - 4 ?|5|4|6|3
+Combien font 3 x 4 ?|12|7|10|14
+Combien de minutes y a-t-il dans une heure ?|60|100|30|24
+Combien de mois compte une année ?|12|10|11|13
+En quelle saison les feuilles tombent-elles des arbres ?|Automne|Printemps|Été|Hiver
+Quel est le contraire de chaud ?|Froid|Mouillé|Sec|Doux
+Sur quelle planète habitons-nous ?|La Terre|Mars|Vénus|Jupiter
+Que voit-on la nuit dans le ciel qui semble changer de forme ?|La Lune|Le Soleil|Un arc-en-ciel|Un nuage
+De quelle couleur est une banane mûre ?|Jaune|Verte|Rouge|Bleue
+Quel légume le lapin grignote-t-il le plus souvent dans les dessins animés ?|Carotte|Poireau|Épinard|Chou-fleur
+Que pond une poule ?|Des œufs|Du lait|De la laine|Du miel
+Que nous donnent les moutons ?|De la laine|Des œufs|Du miel|De la soie
+Quel animal a une trompe ?|Éléphant|Girafe|Hippopotame|Rhinocéros
+Quel animal lent porte sa maison sur son dos ?|Escargot|Fourmi|Chenille|Souris
+Qui apporte des cadeaux en Belgique le 6 décembre ?|Saint Nicolas|Le père Noël|Le lapin de Pâques|La petite souris
+Qui apporte les œufs de Pâques selon la tradition belge ?|Les cloches de Pâques|Le père Noël|Saint Nicolas|La petite souris
+Combien de couleurs a le drapeau belge ?|3|2|4|5
+Quelle est la capitale de la Belgique ?|Bruxelles|Anvers|Gand|Liège
+Quel nombre vient après 19 ?|20|18|21|29
+Combien de roues a un vélo ?|2|3|4|1
+Quelle forme a 3 coins ?|Triangle|Carré|Cercle|Rectangle
+Quelle forme n'a pas de coins ?|Cercle|Triangle|Carré|Étoile
+Avec quelle partie du corps sent-on les odeurs ?|Le nez|Les oreilles|La bouche|Les yeux
+Combien de doigts as-tu en tout sur tes deux mains ?|10|8|12|5
+Quel animal saute très haut et porte son petit dans une poche ?|Kangourou|Lapin|Grenouille|Koala
+Que devient un têtard quand il grandit ?|Une grenouille|Un poisson|Une salamandre|Un escargot
+Lequel de ces animaux est le plus grand ?|Éléphant|Cheval|Chat|Souris
+Que devient la glace quand elle fond ?|De l'eau|Du lait|Du sable|De l'air
+Quel super-héros lance des toiles d'araignée ?|Spider-Man|Batman|Superman|Hulk
+Quel ours adore le miel et est l'ami de Porcinet ?|Winnie l'ourson|Paddington|Baloo|Rupert
+De quelle couleur est le bonnet du lutin Plop ?|Rouge|Bleu|Vert|Jaune
+Quelle petite fille des contes rencontre le loup dans la forêt ?|Le Petit Chaperon rouge|Blanche-Neige|Cendrillon|La Belle au bois dormant
+Qui a perdu une pantoufle de verre au bal ?|Cendrillon|Blanche-Neige|Le Petit Chaperon rouge|La Belle au bois dormant
+Combien de nains vivent avec Blanche-Neige ?|7|5|6|8
+Que fait un pompier ?|Il éteint les incendies|Il apporte le courrier|Il fait le pain|Il coupe les cheveux
+Lequel de ces moyens de transport vole ?|Avion|Train|Bateau|Bus
+Quel instrument de musique a des touches noires et blanches ?|Piano|Guitare|Tambour|Flûte
+Quelle couleur obtient-on en mélangeant du bleu et du rouge ?|Violet|Vert|Orange|Brun
