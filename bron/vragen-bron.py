@@ -576,10 +576,6 @@ Cinema|Welke musicalfilm uit 2016 met Ryan Gosling en Emma Stone speelt zich af 
 Cinema|Hoe heet de clown in de horrorfilm It?|Pennywise|Joker|Chucky|Freddy Krueger
 Cinema|Welke Franse film met Omar Sy werd in 2011 een enorm succes?|Intouchables|Amélie|Bienvenue chez les Ch'tis|Les Choristes
 Cinema|In welke Parijse wijk speelt de film Amélie uit 2001 zich af?|Montmartre|Le Marais|Saint-Germain-des-Prés|Belleville
-La Roche|Aan welke rivier ligt La Roche-en-Ardenne?|Ourthe|Semois|Lesse|Amblève
-La Roche|In welke provincie ligt La Roche-en-Ardenne?|Luxemburg|Luik|Namen|Henegouwen
-La Roche|Welke ruïne torent boven La Roche-en-Ardenne uit?|Een middeleeuwse burcht|Een abdij|Een citadel|Een Romeinse tempel
-La Roche|Tijdens welke veldslag werd La Roche-en-Ardenne in 1944-1945 bijna volledig verwoest?|Slag om de Ardennen|Slag aan de Somme|Slag om Arnhem|Slag om Normandië
 Ardennen|Welke vleeswaar is een bekend streekproduct uit de Ardennen?|Ardense ham|Parmaham|Serranoham|Ganda ham
 Ardennen|Welk dier is het symbool van de Ardennen?|Everzwijn|Hert|Wolf|Bruine beer
 Ardennen|In welke Ardense stad werd General McAuliffe in 1944 omsingeld en antwoordde hij 'Nuts!'?|Bastenaken|La Roche-en-Ardenne|Malmedy|Houffalize
@@ -610,31 +606,6 @@ Ardennen|Bij welke stad mondt de Ourthe uit in de Maas?|Luik|Namen|Dinant|Hoei
 Ardennen|Met welke sport op de Ourthe en de Lesse trekken toeristen vaak de Ardennen in?|Kajakken|Surfen|Roeien|Zeilen
 Ardennen|Welke Ardense stad heeft een citadel en een kerk met een uivormige toren aan de Maas?|Dinant|Hoei|Namen|Bouillon
 Ardennen|Welke grotten bij Remouchamps staan bekend om de lange boottocht onder de grond?|Grotten van Remouchamps|Grotten van Han|Grotten van Hotton|Grotten van Lascaux
-La Roche|Hoe heet het meisje uit de legende dat als spook rondwaart in de burcht van La Roche?|Berthe|Mathilde|Ermesinde|Marguerite
-La Roche|In welke periode kan je het gratis spookspektakel van Berthe in La Roche bijwonen?|In de zomer|Rond Kerstmis|Rond Pasen|Met carnaval
-La Roche|Volgens de legende won een kleine ridder het toernooi om Berthe. Wie was die ridder echt?|Gravin Alix de Salm in vermomming|De graaf van Montaigu|De vader van Berthe|Godfried van Bouillon
-La Roche|Welk aardewerk werd in La Roche gemaakt, bekend om zijn kobaltblauwe kleur?|Zoutgeglazuurd steengoed|Delfts blauw|Porselein|Terracotta
-La Roche|Tot welk jaar werd het blauwe steengoed van La Roche gemaakt?|2009|1945|1976|2020
-La Roche|Welke Britse tank staat als bevrijdingsmonument in La Roche?|Achilles|Churchill|Cromwell|Centurion
-La Roche|Welke Amerikaanse tank staat ook als monument in La Roche?|Sherman|Patton|Abrams|Stuart
-La Roche|Op welke datum werd La Roche bevrijd tijdens de Slag om de Ardennen?|11 januari 1945|16 december 1944|8 mei 1945|6 juni 1944
-La Roche|Welke Britse divisie hielp La Roche in januari 1945 bevrijden?|51st Highland Division|1st Airborne Division|Guards Armoured Division|7th Armoured Division
-La Roche|Hoeveel procent van La Roche werd tijdens de Slag om de Ardennen ongeveer verwoest?|90%|25%|50%|10%
-La Roche|Welke eretitel kreeg La Roche na de Tweede Wereldoorlog?|Martelaarsstad|Heldenstad|Vredesstad|Vrijheidsstad
-La Roche|Welk museum vind je in La Roche?|Museum van de Slag om de Ardennen|Kantmuseum|Suikermuseum|Jenevermuseum
-La Roche|Wat vind je op het plateau boven La Roche?|Een wildpark|Een kerncentrale|Een skispringschans|Een luchthaven
-La Roche|Welke graaf van Luxemburg gaf La Roche in 1331 de toelating om stadsmuren te bouwen?|Jan de Blinde|Karel de Stoute|Filips de Goede|Godfried van Bouillon
-La Roche|Welke Franse koning liet de burcht van La Roche eind 17e eeuw versterken?|Lodewijk XIV|Napoleon|Lodewijk XVI|Frans I
-La Roche|Welke Oostenrijkse keizer liet de burcht van La Roche ontmantelen?|Jozef II|Karel VI|Frans Jozef|Leopold I
-La Roche|Bij welk graafschap kwam La Roche na de graven van Namen terecht?|Luxemburg|Vlaanderen|Henegouwen|Loon
-La Roche|Hoeveel meter ongeveer ligt de burcht van La Roche boven de Ourthe?|40|10|150|300
-La Roche|Welke vorst zou volgens de overlevering in 714 recht hebben gesproken op een stenen zetel bij La Roche?|Pepijn|Karel de Grote|Clovis|Karel Martel
-La Roche|Welke stuwdam ligt in de gemeente La Roche?|Stuwdam van Nisramont|Stuwdam van de Gileppe|Stuwdam van Eupen|Stuwdam van Robertville
-La Roche|Hoe heet de Keltische vesting boven een meander van de Ourthe bij Bérismenil?|Le Cheslé|Le Mardasson|La Citadelle|Le Pouhon
-La Roche|Welk dorp is een deelgemeente van La Roche-en-Ardenne?|Samrée|Durbuy|Houffalize|Hotton
-La Roche|Hoeveel inwoners telt de gemeente La Roche-en-Ardenne ongeveer?|4.000|15.000|1.000|40.000
-La Roche|Welke bijnaam draagt La Roche-en-Ardenne?|Parel van de Ardennen|Dak van de Ardennen|Poort van de Ardennen|Kroon van de Ardennen
-La Roche|Welk dorp bij La Roche heeft een zwemplek die 'strand' wordt genoemd, aan de Ourthe?|Maboge|Ortho|Hives|Cielle
 Dieren|Hoe lang is een olifant ongeveer drachtig?|22 maanden|9 maanden|12 maanden|36 maanden
 Dieren|Welk Australisch buideldier slaapt tot 20 uur per dag?|Koala|Kangoeroe|Wombat|Buidelduivel
 Dieren|Welk dier heeft de langste nek?|Giraf|Struisvogel|Lama|Kameel
