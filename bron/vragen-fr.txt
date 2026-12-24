@@ -575,10 +575,6 @@ Quelle comédie musicale de 2016 avec Ryan Gosling et Emma Stone se déroule à 
 Comment s'appelle le clown du film d'horreur Ça ?|Grippe-Sou (Pennywise)|Le Joker|Chucky|Freddy Krueger
 Quel film français avec Omar Sy a connu un énorme succès en 2011 ?|Intouchables|Amélie Poulain|Bienvenue chez les Ch'tis|Les Choristes
 Dans quel quartier de Paris se déroule le film Amélie Poulain de 2001 ?|Montmartre|Le Marais|Saint-Germain-des-Prés|Belleville
-Au bord de quelle rivière se trouve La Roche-en-Ardenne ?|Ourthe|Semois|Lesse|Amblève
-Dans quelle province se trouve La Roche-en-Ardenne ?|Luxembourg|Liège|Namur|Hainaut
-Quelle ruine domine La Roche-en-Ardenne ?|Un château féodal|Une abbaye|Une citadelle|Un temple romain
-Lors de quelle bataille La Roche-en-Ardenne fut-elle presque entièrement détruite en 1944-1945 ?|Bataille des Ardennes|Bataille de la Somme|Bataille d'Arnhem|Bataille de Normandie
 Quelle charcuterie est un produit régional célèbre des Ardennes ?|Jambon d'Ardenne|Jambon de Parme|Jambon serrano|Jambon Ganda
 Quel animal est le symbole des Ardennes ?|Sanglier|Cerf|Loup|Ours brun
 Dans quelle ville ardennaise le général McAuliffe, encerclé en 1944, répondit-il « Nuts! » ?|Bastogne|La Roche-en-Ardenne|Malmedy|Houffalize
@@ -609,31 +605,6 @@ Dans quelle ville l'Ourthe se jette-t-elle dans la Meuse ?|Liège|Namur|Dinant|H
 Pour quel sport les touristes viennent-ils souvent sur l'Ourthe et la Lesse ?|Le kayak|Le surf|L'aviron|La voile
 Quelle ville ardennaise au bord de la Meuse a une citadelle et une église au clocher bulbeux ?|Dinant|Huy|Namur|Bouillon
 Quelles grottes près de Remouchamps sont connues pour leur longue promenade en barque sous terre ?|Grottes de Remouchamps|Grottes de Han|Grottes de Hotton|Grotte de Lascaux
-Comment s'appelle la jeune fille de la légende dont le fantôme hante le château de La Roche ?|Berthe|Mathilde|Ermesinde|Marguerite
-À quelle période peut-on assister au spectacle gratuit du fantôme de Berthe à La Roche ?|En été|Vers Noël|Vers Pâques|Au carnaval
-Selon la légende, un petit chevalier gagna le tournoi pour Berthe. Qui était vraiment ce chevalier ?|La comtesse Alix de Salm déguisée|Le comte de Montaigu|Le père de Berthe|Godefroid de Bouillon
-Quelle poterie fabriquait-on à La Roche, connue pour sa couleur bleu de cobalt ?|Le grès au sel|La faïence de Delft|La porcelaine|La terre cuite
-Jusqu'en quelle année le grès bleu de La Roche a-t-il été fabriqué ?|2009|1945|1976|2020
-Quel char britannique se dresse comme monument de la libération à La Roche ?|Achilles|Churchill|Cromwell|Centurion
-Quel char américain se dresse aussi comme monument à La Roche ?|Sherman|Patton|Abrams|Stuart
-À quelle date La Roche fut-elle libérée pendant la bataille des Ardennes ?|11 janvier 1945|16 décembre 1944|8 mai 1945|6 juin 1944
-Quelle division britannique a aidé à libérer La Roche en janvier 1945 ?|51st Highland Division|1st Airborne Division|Guards Armoured Division|7th Armoured Division
-Quel pourcentage de La Roche a été détruit environ pendant la bataille des Ardennes ?|90 %|25 %|50 %|10 %
-Quel titre honorifique La Roche a-t-elle reçu après la Seconde Guerre mondiale ?|Ville martyre|Ville héroïque|Ville de la paix|Ville de la liberté
-Quel musée trouve-t-on à La Roche ?|Musée de la Bataille des Ardennes|Musée de la dentelle|Musée du sucre|Musée du genièvre
-Que trouve-t-on sur le plateau qui domine La Roche ?|Un parc à gibier|Une centrale nucléaire|Un tremplin de saut à ski|Un aéroport
-Quel comte de Luxembourg autorisa La Roche en 1331 à construire des remparts ?|Jean l'Aveugle|Charles le Téméraire|Philippe le Bon|Godefroid de Bouillon
-Quel roi de France fit renforcer le château de La Roche à la fin du XVIIe siècle ?|Louis XIV|Napoléon|Louis XVI|François Ier
-Quel empereur autrichien fit démanteler le château de La Roche ?|Joseph II|Charles VI|François-Joseph|Léopold Ier
-À quel comté La Roche passa-t-elle après les comtes de Namur ?|Luxembourg|Flandre|Hainaut|Looz
-À combien de mètres environ le château de La Roche domine-t-il l'Ourthe ?|40|10|150|300
-Selon la tradition, quel souverain aurait rendu la justice en 714 sur un siège de pierre près de La Roche ?|Pépin|Charlemagne|Clovis|Charles Martel
-Quel barrage se trouve sur la commune de La Roche ?|Barrage de Nisramont|Barrage de la Gileppe|Barrage d'Eupen|Barrage de Robertville
-Comment s'appelle la forteresse celtique au-dessus d'un méandre de l'Ourthe à Bérismenil ?|Le Cheslé|Le Mardasson|La Citadelle|Le Pouhon
-Quel village est une section de la commune de La Roche-en-Ardenne ?|Samrée|Durbuy|Houffalize|Hotton
-Combien d'habitants compte environ la commune de La Roche-en-Ardenne ?|4 000|15 000|1 000|40 000
-Quel surnom porte La Roche-en-Ardenne ?|La Perle de l'Ardenne|Le Toit de l'Ardenne|La Porte de l'Ardenne|La Couronne de l'Ardenne
-Quel village près de La Roche possède un lieu de baignade appelé « plage » au bord de l'Ourthe ?|Maboge|Ortho|Hives|Cielle
 Combien de temps dure environ la gestation d'une éléphante ?|22 mois|9 mois|12 mois|36 mois
 Quel marsupial australien dort jusqu'à 20 heures par jour ?|Koala|Kangourou|Wombat|Diable de Tasmanie
 Quel animal a le plus long cou ?|Girafe|Autruche|Lama|Chameau
