@@ -576,36 +576,6 @@ Cinema|Welke musicalfilm uit 2016 met Ryan Gosling en Emma Stone speelt zich af 
 Cinema|Hoe heet de clown in de horrorfilm It?|Pennywise|Joker|Chucky|Freddy Krueger
 Cinema|Welke Franse film met Omar Sy werd in 2011 een enorm succes?|Intouchables|Amélie|Bienvenue chez les Ch'tis|Les Choristes
 Cinema|In welke Parijse wijk speelt de film Amélie uit 2001 zich af?|Montmartre|Le Marais|Saint-Germain-des-Prés|Belleville
-Ardennen|Welke vleeswaar is een bekend streekproduct uit de Ardennen?|Ardense ham|Parmaham|Serranoham|Ganda ham
-Ardennen|Welk dier is het symbool van de Ardennen?|Everzwijn|Hert|Wolf|Bruine beer
-Ardennen|In welke Ardense stad werd General McAuliffe in 1944 omsingeld en antwoordde hij 'Nuts!'?|Bastenaken|La Roche-en-Ardenne|Malmedy|Houffalize
-Ardennen|Hoe heet het grote Amerikaanse oorlogsmonument bij Bastenaken?|Mardasson|Menenpoort|Atomium|Leeuw van Waterloo
-Ardennen|Welke kruisvaarder gaf zijn naam aan het kasteel van Bouillon?|Godfried van Bouillon|Karel de Grote|Richard Leeuwenhart|Boudewijn van Vlaanderen
-Ardennen|Aan welke rivier ligt Bouillon?|Semois|Ourthe|Maas|Lesse
-Ardennen|Welke Ardense stad noemt zichzelf 'de kleinste stad ter wereld'?|Durbuy|Bouillon|La Roche-en-Ardenne|Stavelot
-Ardennen|In welke stad aan de Maas werd Adolphe Sax geboren?|Dinant|Namen|Luik|Hoei
-Ardennen|Welke rots met een bekende legende over een paard staat bij Dinant?|Rocher Bayard|Lorelei|Rots van Gibraltar|Duivelsrots
-Ardennen|Welke rivier stroomt door de beroemde grotten van Han?|Lesse|Ourthe|Semois|Amblève
-Ardennen|Waarvoor is de Ardense stad Spa vooral bekend?|Mineraalwater en kuurbaden|Kant|Suiker|Porselein
-Ardennen|Welke rivier vormt de bekende waterval van Coo?|Amblève|Ourthe|Lesse|Vesder
-Ardennen|Welk pretpark ligt bij de waterval van Coo?|Plopsa Coo|Walibi|Bobbejaanland|Pairi Daiza
-Ardennen|In welk Ardens dorp wordt het bier La Chouffe gebrouwen?|Achouffe|Orval|Rochefort|Chimay
-Ardennen|Welk figuurtje staat op het etiket van La Chouffe?|Een kabouter|Een everzwijn|Een monnik|Een heks
-Ardennen|In welke abdij in de Gaume wordt een trappistenbier gebrouwen?|Orval|Westmalle|Sint-Sixtus|Achel
-Ardennen|In welke Ardense stad wordt een trappist gebrouwen in de abdij Saint-Remy?|Rochefort|Dinant|Spa|Bastenaken
-Ardennen|Welk Ardens dorp staat bekend als boekendorp?|Redu|Durbuy|Achouffe|Coo
-Ardennen|In welke Ardense gemeente ligt het Euro Space Center?|Libin|Spa|Bastenaken|Durbuy
-Ardennen|Hoe heet het hoogveengebied rond het hoogste punt van België?|Hoge Venen|Kempen|Westhoek|Gaume
-Ardennen|Wat is het hoogste punt van de provincie Luxemburg?|Baraque de Fraiture|Signal de Botrange|Kemmelberg|Baraque Michel
-Ardennen|In welke stad wordt de carnavalsstoet met de Blancs Moussis gehouden?|Stavelot|Malmedy|Binche|Aalst
-Ardennen|Hoe heet het carnaval van Malmedy?|Cwarmê|Laetare|Gilles|Zinneke
-Ardennen|In welke Ardense gemeente spelen de heksen (macralles) een hoofdrol in de folklore?|Vielsalm|Durbuy|Spa|Dinant
-Ardennen|Welk sterk trekpaardenras komt uit de Ardennen?|Ardenner|Percheron|Haflinger|Fries paard
-Ardennen|In welke drie landen liggen de Ardennen?|België, Luxemburg en Frankrijk|België, Duitsland en Nederland|België, Frankrijk en Zwitserland|België, Luxemburg en Duitsland
-Ardennen|Bij welke stad mondt de Ourthe uit in de Maas?|Luik|Namen|Dinant|Hoei
-Ardennen|Met welke sport op de Ourthe en de Lesse trekken toeristen vaak de Ardennen in?|Kajakken|Surfen|Roeien|Zeilen
-Ardennen|Welke Ardense stad heeft een citadel en een kerk met een uivormige toren aan de Maas?|Dinant|Hoei|Namen|Bouillon
-Ardennen|Welke grotten bij Remouchamps staan bekend om de lange boottocht onder de grond?|Grotten van Remouchamps|Grotten van Han|Grotten van Hotton|Grotten van Lascaux
 Dieren|Hoe lang is een olifant ongeveer drachtig?|22 maanden|9 maanden|12 maanden|36 maanden
 Dieren|Welk Australisch buideldier slaapt tot 20 uur per dag?|Koala|Kangoeroe|Wombat|Buidelduivel
 Dieren|Welk dier heeft de langste nek?|Giraf|Struisvogel|Lama|Kameel
