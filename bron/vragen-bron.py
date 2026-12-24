@@ -743,54 +743,6 @@ Bomen & planten|Welke van deze vruchten is botanisch gezien een bes?|Banaan|Aard
 Bomen & planten|Wat is een tomaat botanisch gezien?|Een vrucht|Een groente|Een knol|Een wortel
 Bomen & planten|Van welke plant wordt suiker gemaakt in België?|Suikerbiet|Suikerriet|Maïs|Aardappel
 Bomen & planten|Hoe heet het laagje dat een boom elk jaar dikker maakt?|Jaarring|Kurklaag|Bastring|Merg
-Kinderen|Hoeveel dagen heeft een week?|7|5|6|8
-Kinderen|Welke kleur krijg je als je rood en wit mengt?|Roze|Paars|Oranje|Bruin
-Kinderen|Hoeveel poten heeft een hond?|4|2|6|8
-Kinderen|Welk dier zegt 'boe'?|Koe|Schaap|Varken|Geit
-Kinderen|Hoe heet de pratende hond van Gert?|Samson|Bobbie|Pluto|Boef
-Kinderen|Welke kleur hebben de Smurfen?|Blauw|Groen|Geel|Rood
-Kinderen|Hoe heet de sneeuwman in Frozen?|Olaf|Sven|Kristoff|Hans
-Kinderen|Wat voor vis is Nemo?|Clownvis|Haai|Goudvis|Zwaardvis
-Kinderen|Hoe heet de bekendste muis van Disney?|Mickey|Jerry|Speedy|Stuart
-Kinderen|Hoeveel is 5 + 7?|12|11|13|10
-Kinderen|Hoeveel is 9 - 4?|5|4|6|3
-Kinderen|Hoeveel is 3 x 4?|12|7|10|14
-Kinderen|Hoeveel minuten zitten er in een uur?|60|100|30|24
-Kinderen|Hoeveel maanden heeft een jaar?|12|10|11|13
-Kinderen|In welk seizoen vallen de bladeren van de bomen?|Herfst|Lente|Zomer|Winter
-Kinderen|Wat is het tegenovergestelde van warm?|Koud|Nat|Droog|Zacht
-Kinderen|Op welke planeet wonen wij?|Aarde|Mars|Venus|Jupiter
-Kinderen|Wat zie je 's nachts aan de hemel dat van vorm lijkt te veranderen?|De maan|De zon|Een regenboog|Een wolk
-Kinderen|Welke kleur heeft een rijpe banaan?|Geel|Groen|Rood|Blauw
-Kinderen|Welke groente knabbelt een konijn in tekenfilms meestal op?|Wortel|Prei|Spinazie|Bloemkool
-Kinderen|Wat legt een kip?|Eieren|Melk|Wol|Honing
-Kinderen|Wat geven schapen ons?|Wol|Eieren|Honing|Zijde
-Kinderen|Welk dier heeft een slurf?|Olifant|Giraf|Nijlpaard|Neushoorn
-Kinderen|Welk traag dier draagt zijn huisje op zijn rug?|Slak|Mier|Rups|Muis
-Kinderen|Wie brengt in België op 6 december cadeautjes?|Sinterklaas|De Kerstman|De paashaas|De tandenfee
-Kinderen|Wie brengt in België volgens de traditie de paaseieren?|De paasklokken|De Kerstman|Sinterklaas|De tandenfee
-Kinderen|Hoeveel kleuren heeft de Belgische vlag?|3|2|4|5
-Kinderen|Wat is de hoofdstad van België?|Brussel|Antwerpen|Gent|Luik
-Kinderen|Welk getal komt na 19?|20|18|21|29
-Kinderen|Hoeveel wielen heeft een fiets?|2|3|4|1
-Kinderen|Welke vorm heeft 3 hoeken?|Driehoek|Vierkant|Cirkel|Rechthoek
-Kinderen|Welke vorm heeft geen hoeken?|Cirkel|Driehoek|Vierkant|Ster
-Kinderen|Met welk lichaamsdeel ruik je?|Neus|Oren|Mond|Ogen
-Kinderen|Hoeveel vingers heb je samen aan twee handen?|10|8|12|5
-Kinderen|Welk dier springt heel hoog en draagt zijn jong in een buidel?|Kangoeroe|Konijn|Kikker|Koala
-Kinderen|Wat wordt een kikkervisje als het groot is?|Kikker|Vis|Salamander|Slak
-Kinderen|Welk van deze dieren is het grootst?|Olifant|Paard|Kat|Muis
-Kinderen|Wat wordt ijs als het smelt?|Water|Melk|Zand|Lucht
-Kinderen|Welke superheld schiet spinnenwebben?|Spider-Man|Batman|Superman|Hulk
-Kinderen|Welke beer houdt van honing en is bevriend met Knorretje?|Winnie de Poeh|Paddington|Baloe|Rupert
-Kinderen|Welke kleur heeft de muts van Kabouter Plop?|Rood|Blauw|Groen|Geel
-Kinderen|Welk sprookjesmeisje komt de wolf tegen in het bos?|Roodkapje|Sneeuwwitje|Assepoester|Doornroosje
-Kinderen|Wie verloor een glazen muiltje op het bal?|Assepoester|Sneeuwwitje|Roodkapje|Doornroosje
-Kinderen|Hoeveel dwergen wonen er bij Sneeuwwitje?|7|5|6|8
-Kinderen|Wat doet een brandweerman?|Branden blussen|Brieven brengen|Brood bakken|Haren knippen
-Kinderen|Welk van deze vervoermiddelen vliegt?|Vliegtuig|Trein|Boot|Bus
-Kinderen|Welk muziekinstrument heeft zwarte en witte toetsen?|Piano|Gitaar|Trommel|Fluit
-Kinderen|Welke kleur krijg je als je blauw en rood mengt?|Paars|Groen|Oranje|Bruin
 """
 rows=[l.split('|') for l in Q.strip().split('\n')]
 for r in rows: assert len(r)==6, r
