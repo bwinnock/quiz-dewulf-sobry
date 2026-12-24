@@ -1,0 +1,469 @@
+ao|Van welk land is deze vlag?|Angola|Kameroen|Zuid-Soedan|Sao Tomé en Principe|De quel pays est ce drapeau ?|Angola|Cameroun|Soudan du Sud|Sao Tomé-et-Principe
+al|Van welk land is deze vlag?|Albanië|Montenegro|Kroatië|Kosovo|De quel pays est ce drapeau ?|Albanie|Monténégro|Croatie|Kosovo
+ad|Van welk land is deze vlag?|Andorra|Portugal|Griekenland|Spanje|De quel pays est ce drapeau ?|Andorre|Portugal|Grèce|Espagne
+ae|Van welk land is deze vlag?|Verenigde Arabische Emiraten|Koeweit|Qatar|Irak|De quel pays est ce drapeau ?|Émirats arabes unis|Koweït|Qatar|Irak
+ar|Van welk land is deze vlag?|Argentinië|Chili|Colombia|Guyana|De quel pays est ce drapeau ?|Argentine|Chili|Colombie|Guyana
+ag|Van welk land is deze vlag?|Antigua en Barbuda|Saint Vincent en de Grenadines|Haïti|Grenada|De quel pays est ce drapeau ?|Antigua-et-Barbuda|Saint-Vincent-et-les-Grenadines|Haïti|Grenade
+au|Van welk land is deze vlag?|Australië|Tuvalu|Marshalleilanden|Samoa|De quel pays est ce drapeau ?|Australie|Tuvalu|Îles Marshall|Samoa
+az|Van welk land is deze vlag?|Azerbeidzjan|Oman|Bahrein|Jordanië|De quel pays est ce drapeau ?|Azerbaïdjan|Oman|Bahreïn|Jordanie
+bi|Van welk land is deze vlag?|Burundi|Mauritius|Mozambique|Kenia|De quel pays est ce drapeau ?|Burundi|Île Maurice|Mozambique|Kenya
+bf|Van welk land is deze vlag?|Burkina Faso|Guinee|Togo|Ghana|De quel pays est ce drapeau ?|Burkina Faso|Guinée|Togo|Ghana
+bh|Van welk land is deze vlag?|Bahrein|Verenigde Arabische Emiraten|Palestina|Saoedi-Arabië|De quel pays est ce drapeau ?|Bahreïn|Émirats arabes unis|Palestine|Arabie saoudite
+bs|Van welk land is deze vlag?|Bahama's|Saint Lucia|Barbados|Saint Vincent en de Grenadines|De quel pays est ce drapeau ?|Bahamas|Sainte-Lucie|Barbade|Saint-Vincent-et-les-Grenadines
+ba|Van welk land is deze vlag?|Bosnië en Herzegovina|Kosovo|Kroatië|Roemenië|De quel pays est ce drapeau ?|Bosnie-Herzégovine|Kosovo|Croatie|Roumanie
+by|Van welk land is deze vlag?|Wit-Rusland|Rusland|Moldavië|Oekraïne|De quel pays est ce drapeau ?|Biélorussie|Russie|Moldavie|Ukraine
+bz|Van welk land is deze vlag?|Belize|Honduras|Panama|Guatemala|De quel pays est ce drapeau ?|Belize|Honduras|Panama|Guatemala
+bo|Van welk land is deze vlag?|Bolivia|Brazilië|Paraguay|Suriname|De quel pays est ce drapeau ?|Bolivie|Brésil|Paraguay|Surinam
+br|Van welk land is deze vlag?|Brazilië|Chili|Peru|Uruguay|De quel pays est ce drapeau ?|Brésil|Chili|Pérou|Uruguay
+bb|Van welk land is deze vlag?|Barbados|Saint Vincent en de Grenadines|Haïti|Saint Kitts en Nevis|De quel pays est ce drapeau ?|Barbade|Saint-Vincent-et-les-Grenadines|Haïti|Saint-Christophe-et-Niévès
+bn|Van welk land is deze vlag?|Brunei|Singapore|Thailand|Myanmar|De quel pays est ce drapeau ?|Brunei|Singapour|Thaïlande|Myanmar
+bt|Van welk land is deze vlag?|Bhutan|Maldiven|Nepal|India|De quel pays est ce drapeau ?|Bhoutan|Maldives|Népal|Inde
+bw|Van welk land is deze vlag?|Botswana|Lesotho|Namibië|Zuid-Afrika|De quel pays est ce drapeau ?|Botswana|Lesotho|Namibie|Afrique du Sud
+cf|Van welk land is deze vlag?|Centraal-Afrikaanse Republiek|Sao Tomé en Principe|Congo-Brazzaville|Angola|De quel pays est ce drapeau ?|République centrafricaine|Sao Tomé-et-Principe|Congo-Brazzaville|Angola
+ca|Van welk land is deze vlag?|Canada|Verenigde Staten|Mexico|Brazilië|De quel pays est ce drapeau ?|Canada|États-Unis|Mexique|Brésil
+cn|Van welk land is deze vlag?|China|Noord-Korea|Zuid-Korea|Taiwan|De quel pays est ce drapeau ?|Chine|Corée du Nord|Corée du Sud|Taïwan
+cm|Van welk land is deze vlag?|Kameroen|Equatoriaal-Guinea|Zuid-Soedan|Congo-Kinshasa|De quel pays est ce drapeau ?|Cameroun|Guinée équatoriale|Soudan du Sud|Congo-Kinshasa
+cd|Van welk land is deze vlag?|Congo-Kinshasa|Gabon|Centraal-Afrikaanse Republiek|Zuid-Soedan|De quel pays est ce drapeau ?|Congo-Kinshasa|Gabon|République centrafricaine|Soudan du Sud
+cg|Van welk land is deze vlag?|Congo-Brazzaville|Centraal-Afrikaanse Republiek|Angola|Gabon|De quel pays est ce drapeau ?|Congo-Brazzaville|République centrafricaine|Angola|Gabon
+km|Van welk land is deze vlag?|Comoren|Djibouti|Malawi|Madagaskar|De quel pays est ce drapeau ?|Comores|Djibouti|Malawi|Madagascar
+cv|Van welk land is deze vlag?|Kaapverdië|Sierra Leone|Burkina Faso|Mauritanië|De quel pays est ce drapeau ?|Cap-Vert|Sierra Leone|Burkina Faso|Mauritanie
+cr|Van welk land is deze vlag?|Costa Rica|Honduras|El Salvador|Panama|De quel pays est ce drapeau ?|Costa Rica|Honduras|Salvador|Panama
+cu|Van welk land is deze vlag?|Cuba|Saint Kitts en Nevis|Bahama's|Grenada|De quel pays est ce drapeau ?|Cuba|Saint-Christophe-et-Niévès|Bahamas|Grenade
+cy|Van welk land is deze vlag?|Cyprus|Italië|Spanje|San Marino|De quel pays est ce drapeau ?|Chypre|Italie|Espagne|Saint-Marin
+dj|Van welk land is deze vlag?|Djibouti|Zambia|Oeganda|Mauritius|De quel pays est ce drapeau ?|Djibouti|Zambie|Ouganda|Île Maurice
+dm|Van welk land is deze vlag?|Dominica|Cuba|Saint Vincent en de Grenadines|Bahama's|De quel pays est ce drapeau ?|Dominique|Cuba|Saint-Vincent-et-les-Grenadines|Bahamas
+do|Van welk land is deze vlag?|Dominicaanse Republiek|Haïti|Barbados|Cuba|De quel pays est ce drapeau ?|République dominicaine|Haïti|Barbade|Cuba
+dz|Van welk land is deze vlag?|Algerije|Marokko|Soedan|Egypte|De quel pays est ce drapeau ?|Algérie|Maroc|Soudan|Égypte
+ec|Van welk land is deze vlag?|Ecuador|Paraguay|Brazilië|Venezuela|De quel pays est ce drapeau ?|Équateur|Paraguay|Brésil|Venezuela
+eg|Van welk land is deze vlag?|Egypte|Marokko|Libië|Soedan|De quel pays est ce drapeau ?|Égypte|Maroc|Libye|Soudan
+er|Van welk land is deze vlag?|Eritrea|Somalië|Zimbabwe|Mauritius|De quel pays est ce drapeau ?|Érythrée|Somalie|Zimbabwe|Île Maurice
+es|Van welk land is deze vlag?|Spanje|San Marino|Malta|Griekenland|De quel pays est ce drapeau ?|Espagne|Saint-Marin|Malte|Grèce
+et|Van welk land is deze vlag?|Ethiopië|Rwanda|Malawi|Kenia|De quel pays est ce drapeau ?|Éthiopie|Rwanda|Malawi|Kenya
+fj|Van welk land is deze vlag?|Fiji|Vanuatu|Salomonseilanden|Papoea-Nieuw-Guinea|De quel pays est ce drapeau ?|Fidji|Vanuatu|Îles Salomon|Papouasie-Nouvelle-Guinée
+fm|Van welk land is deze vlag?|Micronesia|Palau|Kiribati|Nauru|De quel pays est ce drapeau ?|Micronésie|Palaos (Palau)|Kiribati|Nauru
+gb|Van welk land is deze vlag?|Verenigd Koninkrijk|Letland|IJsland|Zweden|De quel pays est ce drapeau ?|Royaume-Uni|Lettonie|Islande|Suède
+ge|Van welk land is deze vlag?|Georgië|Oman|Israël|Turkije|De quel pays est ce drapeau ?|Géorgie|Oman|Israël|Turquie
+gh|Van welk land is deze vlag?|Ghana|Mauritanië|Sierra Leone|Liberia|De quel pays est ce drapeau ?|Ghana|Mauritanie|Sierra Leone|Liberia
+gm|Van welk land is deze vlag?|Gambia|Mali|Kaapverdië|Guinee|De quel pays est ce drapeau ?|Gambie|Mali|Cap-Vert|Guinée
+gw|Van welk land is deze vlag?|Guinee-Bissau|Gambia|Senegal|Ivoorkust|De quel pays est ce drapeau ?|Guinée-Bissau|Gambie|Sénégal|Côte d'Ivoire
+gq|Van welk land is deze vlag?|Equatoriaal-Guinea|Congo-Kinshasa|Centraal-Afrikaanse Republiek|Zuid-Soedan|De quel pays est ce drapeau ?|Guinée équatoriale|Congo-Kinshasa|République centrafricaine|Soudan du Sud
+gd|Van welk land is deze vlag?|Grenada|Barbados|Jamaica|Cuba|De quel pays est ce drapeau ?|Grenade|Barbade|Jamaïque|Cuba
+gt|Van welk land is deze vlag?|Guatemala|Belize|Panama|Nicaragua|De quel pays est ce drapeau ?|Guatemala|Belize|Panama|Nicaragua
+gy|Van welk land is deze vlag?|Guyana|Ecuador|Brazilië|Colombia|De quel pays est ce drapeau ?|Guyana|Équateur|Brésil|Colombie
+hn|Van welk land is deze vlag?|Honduras|Costa Rica|El Salvador|Panama|De quel pays est ce drapeau ?|Honduras|Costa Rica|Salvador|Panama
+hr|Van welk land is deze vlag?|Kroatië|Albanië|Montenegro|Bulgarije|De quel pays est ce drapeau ?|Croatie|Albanie|Monténégro|Bulgarie
+ht|Van welk land is deze vlag?|Haïti|Dominica|Antigua en Barbuda|Saint Lucia|De quel pays est ce drapeau ?|Haïti|Dominique|Antigua-et-Barbuda|Sainte-Lucie
+in|Van welk land is deze vlag?|India|Iran|Maldiven|Sri Lanka|De quel pays est ce drapeau ?|Inde|Iran|Maldives|Sri Lanka
+ir|Van welk land is deze vlag?|Iran|Maldiven|Sri Lanka|Nepal|De quel pays est ce drapeau ?|Iran|Maldives|Sri Lanka|Népal
+iq|Van welk land is deze vlag?|Irak|Georgië|Bahrein|Israël|De quel pays est ce drapeau ?|Irak|Géorgie|Bahreïn|Israël
+il|Van welk land is deze vlag?|Israël|Georgië|Libanon|Oman|De quel pays est ce drapeau ?|Israël|Géorgie|Liban|Oman
+jo|Van welk land is deze vlag?|Jordanië|Palestina|Saoedi-Arabië|Georgië|De quel pays est ce drapeau ?|Jordanie|Palestine|Arabie saoudite|Géorgie
+kz|Van welk land is deze vlag?|Kazachstan|Oezbekistan|Turkmenistan|Kirgizië|De quel pays est ce drapeau ?|Kazakhstan|Ouzbékistan|Turkménistan|Kirghizistan
+ke|Van welk land is deze vlag?|Kenia|Zimbabwe|Mozambique|Eritrea|De quel pays est ce drapeau ?|Kenya|Zimbabwe|Mozambique|Érythrée
+kg|Van welk land is deze vlag?|Kirgizië|Turkmenistan|Tadzjikistan|Kazachstan|De quel pays est ce drapeau ?|Kirghizistan|Turkménistan|Tadjikistan|Kazakhstan
+kh|Van welk land is deze vlag?|Cambodja|Indonesië|Oost-Timor|Myanmar|De quel pays est ce drapeau ?|Cambodge|Indonésie|Timor oriental|Myanmar
+ki|Van welk land is deze vlag?|Kiribati|Nauru|Palau|Marshalleilanden|De quel pays est ce drapeau ?|Kiribati|Nauru|Palaos (Palau)|Îles Marshall
+kn|Van welk land is deze vlag?|Saint Kitts en Nevis|Dominicaanse Republiek|Barbados|Antigua en Barbuda|De quel pays est ce drapeau ?|Saint-Christophe-et-Niévès|République dominicaine|Barbade|Antigua-et-Barbuda
+kr|Van welk land is deze vlag?|Zuid-Korea|China|Mongolië|Japan|De quel pays est ce drapeau ?|Corée du Sud|Chine|Mongolie|Japon
+xk|Van welk land is deze vlag?|Kosovo|Roemenië|Albanië|Noord-Macedonië|De quel pays est ce drapeau ?|Kosovo|Roumanie|Albanie|Macédoine du Nord
+kw|Van welk land is deze vlag?|Koeweit|Jemen|Palestina|Irak|De quel pays est ce drapeau ?|Koweït|Yémen|Palestine|Irak
+lb|Van welk land is deze vlag?|Libanon|Jemen|Irak|Turkije|De quel pays est ce drapeau ?|Liban|Yémen|Irak|Turquie
+lr|Van welk land is deze vlag?|Liberia|Togo|Nigeria|Senegal|De quel pays est ce drapeau ?|Liberia|Togo|Nigéria|Sénégal
+ly|Van welk land is deze vlag?|Libië|Soedan|Egypte|Marokko|De quel pays est ce drapeau ?|Libye|Soudan|Égypte|Maroc
+lc|Van welk land is deze vlag?|Saint Lucia|Dominicaanse Republiek|Dominica|Saint Kitts en Nevis|De quel pays est ce drapeau ?|Sainte-Lucie|République dominicaine|Dominique|Saint-Christophe-et-Niévès
+li|Van welk land is deze vlag?|Liechtenstein|Luxemburg|Nederland|Zwitserland|De quel pays est ce drapeau ?|Liechtenstein|Luxembourg|Pays-Bas|Suisse
+lk|Van welk land is deze vlag?|Sri Lanka|Pakistan|Bhutan|Iran|De quel pays est ce drapeau ?|Sri Lanka|Pakistan|Bhoutan|Iran
+ls|Van welk land is deze vlag?|Lesotho|Zuid-Afrika|Eswatini|Namibië|De quel pays est ce drapeau ?|Lesotho|Afrique du Sud|Eswatini|Namibie
+lv|Van welk land is deze vlag?|Letland|Ierland|Litouwen|Zweden|De quel pays est ce drapeau ?|Lettonie|Irlande|Lituanie|Suède
+ma|Van welk land is deze vlag?|Marokko|Algerije|Soedan|Tunesië|De quel pays est ce drapeau ?|Maroc|Algérie|Soudan|Tunisie
+md|Van welk land is deze vlag?|Moldavië|Oekraïne|Wit-Rusland|Rusland|De quel pays est ce drapeau ?|Moldavie|Ukraine|Biélorussie|Russie
+mv|Van welk land is deze vlag?|Maldiven|Nepal|Iran|Bangladesh|De quel pays est ce drapeau ?|Maldives|Népal|Iran|Bangladesh
+mx|Van welk land is deze vlag?|Mexico|Verenigde Staten|Canada|Haïti|De quel pays est ce drapeau ?|Mexique|États-Unis|Canada|Haïti
+mh|Van welk land is deze vlag?|Marshalleilanden|Kiribati|Micronesia|Palau|De quel pays est ce drapeau ?|Îles Marshall|Kiribati|Micronésie|Palaos (Palau)
+mk|Van welk land is deze vlag?|Noord-Macedonië|Kroatië|Bulgarije|Bosnië en Herzegovina|De quel pays est ce drapeau ?|Macédoine du Nord|Croatie|Bulgarie|Bosnie-Herzégovine
+mt|Van welk land is deze vlag?|Malta|Portugal|San Marino|Andorra|De quel pays est ce drapeau ?|Malte|Portugal|Saint-Marin|Andorre
+mm|Van welk land is deze vlag?|Myanmar|Singapore|Oost-Timor|Cambodja|De quel pays est ce drapeau ?|Myanmar|Singapour|Timor oriental|Cambodge
+me|Van welk land is deze vlag?|Montenegro|Servië|Noord-Macedonië|Roemenië|De quel pays est ce drapeau ?|Monténégro|Serbie|Macédoine du Nord|Roumanie
+mn|Van welk land is deze vlag?|Mongolië|Japan|Zuid-Korea|China|De quel pays est ce drapeau ?|Mongolie|Japon|Corée du Sud|Chine
+mz|Van welk land is deze vlag?|Mozambique|Somalië|Burundi|Mauritius|De quel pays est ce drapeau ?|Mozambique|Somalie|Burundi|Île Maurice
+mr|Van welk land is deze vlag?|Mauritanië|Guinee-Bissau|Kaapverdië|Togo|De quel pays est ce drapeau ?|Mauritanie|Guinée-Bissau|Cap-Vert|Togo
+mu|Van welk land is deze vlag?|Mauritius|Mozambique|Madagaskar|Zambia|De quel pays est ce drapeau ?|Île Maurice|Mozambique|Madagascar|Zambie
+mw|Van welk land is deze vlag?|Malawi|Madagaskar|Comoren|Burundi|De quel pays est ce drapeau ?|Malawi|Madagascar|Comores|Burundi
+my|Van welk land is deze vlag?|Maleisië|Brunei|Vietnam|Myanmar|De quel pays est ce drapeau ?|Malaisie|Brunei|Viêt Nam|Myanmar
+na|Van welk land is deze vlag?|Namibië|Zuid-Afrika|Botswana|Eswatini|De quel pays est ce drapeau ?|Namibie|Afrique du Sud|Botswana|Eswatini
+ne|Van welk land is deze vlag?|Niger|Liberia|Burkina Faso|Guinee|De quel pays est ce drapeau ?|Niger|Liberia|Burkina Faso|Guinée
+ni|Van welk land is deze vlag?|Nicaragua|El Salvador|Belize|Costa Rica|De quel pays est ce drapeau ?|Nicaragua|Salvador|Belize|Costa Rica
+np|Van welk land is deze vlag?|Nepal|Pakistan|India|Bangladesh|De quel pays est ce drapeau ?|Népal|Pakistan|Inde|Bangladesh
+nr|Van welk land is deze vlag?|Nauru|Kiribati|Micronesia|Marshalleilanden|De quel pays est ce drapeau ?|Nauru|Kiribati|Micronésie|Îles Marshall
+nz|Van welk land is deze vlag?|Nieuw-Zeeland|Nauru|Vanuatu|Papoea-Nieuw-Guinea|De quel pays est ce drapeau ?|Nouvelle-Zélande|Nauru|Vanuatu|Papouasie-Nouvelle-Guinée
+om|Van welk land is deze vlag?|Oman|Bahrein|Jordanië|Qatar|De quel pays est ce drapeau ?|Oman|Bahreïn|Jordanie|Qatar
+pk|Van welk land is deze vlag?|Pakistan|Bhutan|Iran|Maldiven|De quel pays est ce drapeau ?|Pakistan|Bhoutan|Iran|Maldives
+pa|Van welk land is deze vlag?|Panama|Costa Rica|Honduras|Belize|De quel pays est ce drapeau ?|Panama|Costa Rica|Honduras|Belize
+ph|Van welk land is deze vlag?|Filipijnen|Maleisië|Oost-Timor|Indonesië|De quel pays est ce drapeau ?|Philippines|Malaisie|Timor oriental|Indonésie
+pw|Van welk land is deze vlag?|Palau|Nauru|Kiribati|Micronesia|De quel pays est ce drapeau ?|Palaos (Palau)|Nauru|Kiribati|Micronésie
+pg|Van welk land is deze vlag?|Papoea-Nieuw-Guinea|Salomonseilanden|Fiji|Vanuatu|De quel pays est ce drapeau ?|Papouasie-Nouvelle-Guinée|Îles Salomon|Fidji|Vanuatu
+kp|Van welk land is deze vlag?|Noord-Korea|Zuid-Korea|Taiwan|Mongolië|De quel pays est ce drapeau ?|Corée du Nord|Corée du Sud|Taïwan|Mongolie
+pt|Van welk land is deze vlag?|Portugal|Spanje|Malta|Griekenland|De quel pays est ce drapeau ?|Portugal|Espagne|Malte|Grèce
+py|Van welk land is deze vlag?|Paraguay|Chili|Uruguay|Colombia|De quel pays est ce drapeau ?|Paraguay|Chili|Uruguay|Colombie
+ps|Van welk land is deze vlag?|Palestina|Qatar|Irak|Verenigde Arabische Emiraten|De quel pays est ce drapeau ?|Palestine|Qatar|Irak|Émirats arabes unis
+qa|Van welk land is deze vlag?|Qatar|Armenië|Irak|Turkije|De quel pays est ce drapeau ?|Qatar|Arménie|Irak|Turquie
+rw|Van welk land is deze vlag?|Rwanda|Somalië|Madagaskar|Seychellen|De quel pays est ce drapeau ?|Rwanda|Somalie|Madagascar|Seychelles
+sa|Van welk land is deze vlag?|Saoedi-Arabië|Jordanië|Koeweit|Israël|De quel pays est ce drapeau ?|Arabie saoudite|Jordanie|Koweït|Israël
+sd|Van welk land is deze vlag?|Soedan|Egypte|Marokko|Algerije|De quel pays est ce drapeau ?|Soudan|Égypte|Maroc|Algérie
+sn|Van welk land is deze vlag?|Senegal|Ghana|Liberia|Niger|De quel pays est ce drapeau ?|Sénégal|Ghana|Liberia|Niger
+sg|Van welk land is deze vlag?|Singapore|Brunei|Vietnam|Laos|De quel pays est ce drapeau ?|Singapour|Brunei|Viêt Nam|Laos
+sb|Van welk land is deze vlag?|Salomonseilanden|Papoea-Nieuw-Guinea|Fiji|Vanuatu|De quel pays est ce drapeau ?|Îles Salomon|Papouasie-Nouvelle-Guinée|Fidji|Vanuatu
+sv|Van welk land is deze vlag?|El Salvador|Belize|Panama|Nicaragua|De quel pays est ce drapeau ?|Salvador|Belize|Panama|Nicaragua
+sm|Van welk land is deze vlag?|San Marino|Griekenland|Cyprus|Andorra|De quel pays est ce drapeau ?|Saint-Marin|Grèce|Chypre|Andorre
+so|Van welk land is deze vlag?|Somalië|Tanzania|Rwanda|Seychellen|De quel pays est ce drapeau ?|Somalie|Tanzanie|Rwanda|Seychelles
+rs|Van welk land is deze vlag?|Servië|Kosovo|Albanië|Bulgarije|De quel pays est ce drapeau ?|Serbie|Kosovo|Albanie|Bulgarie
+ss|Van welk land is deze vlag?|Zuid-Soedan|Sao Tomé en Principe|Angola|Congo-Kinshasa|De quel pays est ce drapeau ?|Soudan du Sud|Sao Tomé-et-Principe|Angola|Congo-Kinshasa
+st|Van welk land is deze vlag?|Sao Tomé en Principe|Gabon|Equatoriaal-Guinea|Centraal-Afrikaanse Republiek|De quel pays est ce drapeau ?|Sao Tomé-et-Principe|Gabon|Guinée équatoriale|République centrafricaine
+sr|Van welk land is deze vlag?|Suriname|Colombia|Ecuador|Guyana|De quel pays est ce drapeau ?|Surinam|Colombie|Équateur|Guyana
+sk|Van welk land is deze vlag?|Slowakije|Hongarije|Oostenrijk|Tsjechië|De quel pays est ce drapeau ?|Slovaquie|Hongrie|Autriche|Tchéquie
+si|Van welk land is deze vlag?|Slovenië|Oostenrijk|Polen|Tsjechië|De quel pays est ce drapeau ?|Slovénie|Autriche|Pologne|Tchéquie
+sz|Van welk land is deze vlag?|Eswatini|Namibië|Zuid-Afrika|Botswana|De quel pays est ce drapeau ?|Eswatini|Namibie|Afrique du Sud|Botswana
+sc|Van welk land is deze vlag?|Seychellen|Kenia|Zambia|Tanzania|De quel pays est ce drapeau ?|Seychelles|Kenya|Zambie|Tanzanie
+tg|Van welk land is deze vlag?|Togo|Guinee|Guinee-Bissau|Liberia|De quel pays est ce drapeau ?|Togo|Guinée|Guinée-Bissau|Liberia
+tj|Van welk land is deze vlag?|Tadzjikistan|Oezbekistan|Kazachstan|Kirgizië|De quel pays est ce drapeau ?|Tadjikistan|Ouzbékistan|Kazakhstan|Kirghizistan
+tm|Van welk land is deze vlag?|Turkmenistan|Kirgizië|Oezbekistan|Kazachstan|De quel pays est ce drapeau ?|Turkménistan|Kirghizistan|Ouzbékistan|Kazakhstan
+tl|Van welk land is deze vlag?|Oost-Timor|Singapore|Vietnam|Maleisië|De quel pays est ce drapeau ?|Timor oriental|Singapour|Viêt Nam|Malaisie
+to|Van welk land is deze vlag?|Tonga|Samoa|Tuvalu|Papoea-Nieuw-Guinea|De quel pays est ce drapeau ?|Tonga|Samoa|Tuvalu|Papouasie-Nouvelle-Guinée
+tt|Van welk land is deze vlag?|Trinidad en Tobago|Barbados|Jamaica|Grenada|De quel pays est ce drapeau ?|Trinité-et-Tobago|Barbade|Jamaïque|Grenade
+tn|Van welk land is deze vlag?|Tunesië|Algerije|Soedan|Libië|De quel pays est ce drapeau ?|Tunisie|Algérie|Soudan|Libye
+tr|Van welk land is deze vlag?|Turkije|Palestina|Georgië|Jordanië|De quel pays est ce drapeau ?|Turquie|Palestine|Géorgie|Jordanie
+tv|Van welk land is deze vlag?|Tuvalu|Samoa|Tonga|Papoea-Nieuw-Guinea|De quel pays est ce drapeau ?|Tuvalu|Samoa|Tonga|Papouasie-Nouvelle-Guinée
+tw|Van welk land is deze vlag?|Taiwan|Japan|China|Noord-Korea|De quel pays est ce drapeau ?|Taïwan|Japon|Chine|Corée du Nord
+tz|Van welk land is deze vlag?|Tanzania|Mozambique|Eritrea|Oeganda|De quel pays est ce drapeau ?|Tanzanie|Mozambique|Érythrée|Ouganda
+ug|Van welk land is deze vlag?|Oeganda|Malawi|Mauritius|Ethiopië|De quel pays est ce drapeau ?|Ouganda|Malawi|Île Maurice|Éthiopie
+uy|Van welk land is deze vlag?|Uruguay|Chili|Paraguay|Colombia|De quel pays est ce drapeau ?|Uruguay|Chili|Paraguay|Colombie
+us|Van welk land is deze vlag?|Verenigde Staten|Mexico|Canada|Dominicaanse Republiek|De quel pays est ce drapeau ?|États-Unis|Mexique|Canada|République dominicaine
+uz|Van welk land is deze vlag?|Oezbekistan|Turkmenistan|Kirgizië|Kazachstan|De quel pays est ce drapeau ?|Ouzbékistan|Turkménistan|Kirghizistan|Kazakhstan
+va|Van welk land is deze vlag?|Vaticaanstad|Spanje|Malta|Portugal|De quel pays est ce drapeau ?|Vatican|Espagne|Malte|Portugal
+vc|Van welk land is deze vlag?|Saint Vincent en de Grenadines|Saint Lucia|Barbados|Saint Kitts en Nevis|De quel pays est ce drapeau ?|Saint-Vincent-et-les-Grenadines|Sainte-Lucie|Barbade|Saint-Christophe-et-Niévès
+ve|Van welk land is deze vlag?|Venezuela|Colombia|Bolivia|Chili|De quel pays est ce drapeau ?|Venezuela|Colombie|Bolivie|Chili
+vu|Van welk land is deze vlag?|Vanuatu|Papoea-Nieuw-Guinea|Fiji|Salomonseilanden|De quel pays est ce drapeau ?|Vanuatu|Papouasie-Nouvelle-Guinée|Fidji|Îles Salomon
+ws|Van welk land is deze vlag?|Samoa|Tuvalu|Tonga|Marshalleilanden|De quel pays est ce drapeau ?|Samoa|Tuvalu|Tonga|Îles Marshall
+za|Van welk land is deze vlag?|Zuid-Afrika|Namibië|Lesotho|Eswatini|De quel pays est ce drapeau ?|Afrique du Sud|Namibie|Lesotho|Eswatini
+zm|Van welk land is deze vlag?|Zambia|Zimbabwe|Mozambique|Djibouti|De quel pays est ce drapeau ?|Zambie|Zimbabwe|Mozambique|Djibouti
+zw|Van welk land is deze vlag?|Zimbabwe|Ethiopië|Djibouti|Madagaskar|De quel pays est ce drapeau ?|Zimbabwe|Éthiopie|Djibouti|Madagascar
+gl|Van welk eiland of gebied is deze vlag?|Groenland|Gibraltar|Amerikaans Samoa|Curaçao|De quel territoire est ce drapeau ?|Groenland|Gibraltar|Samoa américaines|Curaçao
+gi|Van welk eiland of gebied is deze vlag?|Gibraltar|Ålandeilanden|Caymaneilanden|Puerto Rico|De quel territoire est ce drapeau ?|Gibraltar|Ahvenanmaa|Îles Caïmans|Porto Rico
+bm|Van welk eiland of gebied is deze vlag?|Bermuda|Niue|Guam|Sint Maarten|De quel territoire est ce drapeau ?|Bermudes|Niue|Guam|Saint-Martin
+ky|Van welk eiland of gebied is deze vlag?|Caymaneilanden|Jersey|Aruba|Macao|De quel territoire est ce drapeau ?|Îles Caïmans|Jersey|Aruba|Macao
+aw|Van welk eiland of gebied is deze vlag?|Aruba|Sint Maarten|Amerikaanse Maagdeneilanden|Gibraltar|De quel territoire est ce drapeau ?|Aruba|Saint-Martin|Îles Vierges des États-Unis|Gibraltar
+cw|Van welk eiland of gebied is deze vlag?|Curaçao|Macao|Jersey|Sint Maarten|De quel territoire est ce drapeau ?|Curaçao|Macao|Jersey|Saint-Martin
+pr|Van welk eiland of gebied is deze vlag?|Puerto Rico|Ålandeilanden|Curaçao|Guernsey|De quel territoire est ce drapeau ?|Porto Rico|Ahvenanmaa|Curaçao|Guernesey
+hk|Van welk eiland of gebied is deze vlag?|Hongkong|Turks-en Caicoseilanden|Amerikaans Samoa|Bermuda|De quel territoire est ce drapeau ?|Hong Kong|Îles Turques-et-Caïques|Samoa américaines|Bermudes
+mo|Van welk eiland of gebied is deze vlag?|Macao|Ålandeilanden|Puerto Rico|Isle of Man|De quel territoire est ce drapeau ?|Macao|Ahvenanmaa|Porto Rico|Île de Man
+pf|Van welk eiland of gebied is deze vlag?|Frans-Polynesië|Guam|Isle of Man|Niue|De quel territoire est ce drapeau ?|Polynésie française|Guam|Île de Man|Niue
+gu|Van welk eiland of gebied is deze vlag?|Guam|Sint Maarten|Curaçao|Cookeilanden|De quel territoire est ce drapeau ?|Guam|Saint-Martin|Curaçao|Îles Cook
+im|Van welk eiland of gebied is deze vlag?|Isle of Man|Anguilla|Noordelijke Marianeneilanden|Niue|De quel territoire est ce drapeau ?|Île de Man|Anguilla|Îles Mariannes du Nord|Niue
+je|Van welk eiland of gebied is deze vlag?|Jersey|Groenland|Montserrat|Aruba|De quel territoire est ce drapeau ?|Jersey|Groenland|Montserrat|Aruba
+gg|Van welk eiland of gebied is deze vlag?|Guernsey|Amerikaanse Maagdeneilanden|Jersey|Anguilla|De quel territoire est ce drapeau ?|Guernesey|Îles Vierges des États-Unis|Jersey|Anguilla
+ax|Van welk eiland of gebied is deze vlag?|Ålandeilanden|Curaçao|Groenland|Turks-en Caicoseilanden|De quel territoire est ce drapeau ?|Ahvenanmaa|Curaçao|Groenland|Îles Turques-et-Caïques
+fk|Van welk eiland of gebied is deze vlag?|Falklandeilanden|Anguilla|Noordelijke Marianeneilanden|Caymaneilanden|De quel territoire est ce drapeau ?|Îles Malouines|Anguilla|Îles Mariannes du Nord|Îles Caïmans
+ck|Van welk eiland of gebied is deze vlag?|Cookeilanden|Britse Maagdeneilanden|Isle of Man|Gibraltar|De quel territoire est ce drapeau ?|Îles Cook|Îles Vierges britanniques|Île de Man|Gibraltar
+nu|Van welk eiland of gebied is deze vlag?|Niue|Gibraltar|Puerto Rico|Cookeilanden|De quel territoire est ce drapeau ?|Niue|Gibraltar|Porto Rico|Îles Cook
+ai|Van welk eiland of gebied is deze vlag?|Anguilla|Groenland|Cookeilanden|Amerikaans Samoa|De quel territoire est ce drapeau ?|Anguilla|Groenland|Îles Cook|Samoa américaines
+vg|Van welk eiland of gebied is deze vlag?|Britse Maagdeneilanden|Amerikaans Samoa|Puerto Rico|Cookeilanden|De quel territoire est ce drapeau ?|Îles Vierges britanniques|Samoa américaines|Porto Rico|Îles Cook
+vi|Van welk eiland of gebied is deze vlag?|Amerikaanse Maagdeneilanden|Ålandeilanden|Aruba|Niue|De quel territoire est ce drapeau ?|Îles Vierges des États-Unis|Ahvenanmaa|Aruba|Niue
+tc|Van welk eiland of gebied is deze vlag?|Turks-en Caicoseilanden|Puerto Rico|Aruba|Amerikaanse Maagdeneilanden|De quel territoire est ce drapeau ?|Îles Turques-et-Caïques|Porto Rico|Aruba|Îles Vierges des États-Unis
+ms|Van welk eiland of gebied is deze vlag?|Montserrat|Ålandeilanden|Groenland|Guernsey|De quel territoire est ce drapeau ?|Montserrat|Ahvenanmaa|Groenland|Guernesey
+as|Van welk eiland of gebied is deze vlag?|Amerikaans Samoa|Aruba|Britse Maagdeneilanden|Montserrat|De quel territoire est ce drapeau ?|Samoa américaines|Aruba|Îles Vierges britanniques|Montserrat
+sx|Van welk eiland of gebied is deze vlag?|Sint Maarten|Macao|Britse Maagdeneilanden|Hongkong|De quel territoire est ce drapeau ?|Saint-Martin|Macao|Îles Vierges britanniques|Hong Kong
+mp|Van welk eiland of gebied is deze vlag?|Noordelijke Marianeneilanden|Guernsey|Puerto Rico|Cookeilanden|De quel territoire est ce drapeau ?|Îles Mariannes du Nord|Guernesey|Porto Rico|Îles Cook
+es-ct|Van welk land of welke streek is deze vlag?|Catalonië|Wales|Baskenland|Engeland|De quel pays ou de quelle région est ce drapeau ?|Catalogne|Pays de Galles|Pays basque|Angleterre
+es-pv|Van welk land of welke streek is deze vlag?|Baskenland|Catalonië|Schotland|Wales|De quel pays ou de quelle région est ce drapeau ?|Pays basque|Catalogne|Écosse|Pays de Galles
+es-ga|Van welk land of welke streek is deze vlag?|Galicië|Baskenland|Engeland|Schotland|De quel pays ou de quelle région est ce drapeau ?|Galice|Pays basque|Angleterre|Écosse
+gb-sct|Van welk land of welke streek is deze vlag?|Schotland|Galicië|Baskenland|Engeland|De quel pays ou de quelle région est ce drapeau ?|Écosse|Galice|Pays basque|Angleterre
+gb-wls|Van welk land of welke streek is deze vlag?|Wales|Baskenland|Engeland|Galicië|De quel pays ou de quelle région est ce drapeau ?|Pays de Galles|Pays basque|Angleterre|Galice
+gb-eng|Van welk land of welke streek is deze vlag?|Engeland|Baskenland|Wales|Galicië|De quel pays ou de quelle région est ce drapeau ?|Angleterre|Pays basque|Pays de Galles|Galice
+ao|Wat is de hoofdstad van het land met deze vlag?|Luanda|Yaoundé|Juba|Brazzaville|Quelle est la capitale du pays dont voici le drapeau ?|Luanda|Yaoundé|Djouba|Brazzaville
+ad|Wat is de hoofdstad van het land met deze vlag?|Andorra la Vella|Rome|Nicosia|Athene|Quelle est la capitale du pays dont voici le drapeau ?|Andorre-la-Vieille|Rome|Nicosie|Athènes
+ae|Wat is de hoofdstad van het land met deze vlag?|Abu Dhabi|Beiroet|Jerevan|Manama|Quelle est la capitale du pays dont voici le drapeau ?|Abou Dhabi|Beyrouth|Erevan|Manama
+ar|Wat is de hoofdstad van het land met deze vlag?|Buenos Aires|Georgetown|Caracas|Lima|Quelle est la capitale du pays dont voici le drapeau ?|Buenos Aires|Georgetown|Caracas|Lima
+am|Wat is de hoofdstad van het land met deze vlag?|Jerevan|Muscat|Bagdad|Tbilisi|Quelle est la capitale du pays dont voici le drapeau ?|Erevan|Mascate|Bagdad|Tbilissi
+at|Wat is de hoofdstad van het land met deze vlag?|Wenen|Praag|Athene|Parijs|Quelle est la capitale du pays dont voici le drapeau ?|Vienne|Prague|Athènes|Paris
+az|Wat is de hoofdstad van het land met deze vlag?|Bakoe|Manama|Amman|Muscat|Quelle est la capitale du pays dont voici le drapeau ?|Bakou|Manama|Amman|Mascate
+be|Wat is de hoofdstad van het land met deze vlag?|Brussel|Vaduz|Berlijn|Parijs|Quelle est la capitale du pays dont voici le drapeau ?|Bruxelles|Vaduz|Berlin|Paris
+bj|Wat is de hoofdstad van het land met deze vlag?|Porto-Novo|Nouakchott|Banjul|Lomé|Quelle est la capitale du pays dont voici le drapeau ?|Porto-Novo|Nouakchott|Banjul|Lomé
+bf|Wat is de hoofdstad van het land met deze vlag?|Ouagadougou|Bamako|Lomé|Conakry|Quelle est la capitale du pays dont voici le drapeau ?|Ouagadougou|Bamako|Lomé|Conakry
+bd|Wat is de hoofdstad van het land met deze vlag?|Dhaka|Kathmandu|Thimphu|Malé|Quelle est la capitale du pays dont voici le drapeau ?|Dacca|Katmandou|Thimphou|Malé
+bh|Wat is de hoofdstad van het land met deze vlag?|Manama|Amman|Doha|Bagdad|Quelle est la capitale du pays dont voici le drapeau ?|Manama|Amman|Doha|Bagdad
+bs|Wat is de hoofdstad van het land met deze vlag?|Nassau|Bridgetown|Roseau|Castries|Quelle est la capitale du pays dont voici le drapeau ?|Nassau|Bridgetown|Roseau|Castries
+ba|Wat is de hoofdstad van het land met deze vlag?|Sarajevo|Pristina|Podgorica|Skopje|Quelle est la capitale du pays dont voici le drapeau ?|Sarajevo|Pristina|Podgorica|Skopje
+by|Wat is de hoofdstad van het land met deze vlag?|Minsk|Moskou|Chisinau|Londen|Quelle est la capitale du pays dont voici le drapeau ?|Minsk|Moscou|Chisinau|Londres
+bz|Wat is de hoofdstad van het land met deze vlag?|Belmopan|San José|Tegucigalpa|Managua|Quelle est la capitale du pays dont voici le drapeau ?|Belmopan|San José|Tegucigalpa|Managua
+bb|Wat is de hoofdstad van het land met deze vlag?|Bridgetown|Saint George's|Port of Spain|Roseau|Quelle est la capitale du pays dont voici le drapeau ?|Bridgetown|Saint-Georges|Port-d'Espagne|Roseau
+bn|Wat is de hoofdstad van het land met deze vlag?|Bandar Seri Begawan|Kuala Lumpur|Bangkok|Dili|Quelle est la capitale du pays dont voici le drapeau ?|Bandar Seri Begawan|Kuala Lumpur|Bangkok|Dili
+bt|Wat is de hoofdstad van het land met deze vlag?|Thimphu|Malé|Dhaka|Kathmandu|Quelle est la capitale du pays dont voici le drapeau ?|Thimphou|Malé|Dacca|Katmandou
+bw|Wat is de hoofdstad van het land met deze vlag?|Gaborone|Maseru|Windhoek|Bissau|Quelle est la capitale du pays dont voici le drapeau ?|Gaborone|Maseru|Windhoek|Bissau
+cf|Wat is de hoofdstad van het land met deze vlag?|Bangui|Yaoundé|Juba|Libreville|Quelle est la capitale du pays dont voici le drapeau ?|Bangui|Yaoundé|Djouba|Libreville
+cn|Wat is de hoofdstad van het land met deze vlag?|Peking|Pyongyang|Tokio|Taipei|Quelle est la capitale du pays dont voici le drapeau ?|Pékin|Pyongyang|Tokyo|Taipei
+ci|Wat is de hoofdstad van het land met deze vlag?|Yamoussoukro|Praia|Nouakchott|Monrovia|Quelle est la capitale du pays dont voici le drapeau ?|Yamoussoukro|Praia|Nouakchott|Monrovia
+cm|Wat is de hoofdstad van het land met deze vlag?|Yaoundé|Bangui|Juba|Brazzaville|Quelle est la capitale du pays dont voici le drapeau ?|Yaoundé|Bangui|Djouba|Brazzaville
+cg|Wat is de hoofdstad van het land met deze vlag?|Brazzaville|Luanda|Libreville|Bangui|Quelle est la capitale du pays dont voici le drapeau ?|Brazzaville|Luanda|Libreville|Bangui
+km|Wat is de hoofdstad van het land met deze vlag?|Moroni|Victoria|Lusaka|Mogadishu|Quelle est la capitale du pays dont voici le drapeau ?|Moroni|Victoria|Lusaka|Mogadiscio
+cv|Wat is de hoofdstad van het land met deze vlag?|Praia|Bissau|Niamey|Nouakchott|Quelle est la capitale du pays dont voici le drapeau ?|Praia|Bissau|Niamey|Nouakchott
+cr|Wat is de hoofdstad van het land met deze vlag?|San José|Tegucigalpa|Belmopan|Managua|Quelle est la capitale du pays dont voici le drapeau ?|San José|Tegucigalpa|Belmopan|Managua
+cy|Wat is de hoofdstad van het land met deze vlag?|Nicosia|Andorra la Vella|Rome|Athene|Quelle est la capitale du pays dont voici le drapeau ?|Nicosie|Andorre-la-Vieille|Rome|Athènes
+cz|Wat is de hoofdstad van het land met deze vlag?|Praag|Wenen|Minsk|Athene|Quelle est la capitale du pays dont voici le drapeau ?|Prague|Vienne|Minsk|Athènes
+de|Wat is de hoofdstad van het land met deze vlag?|Berlijn|Brussel|Parijs|Vaduz|Quelle est la capitale du pays dont voici le drapeau ?|Berlin|Bruxelles|Paris|Vaduz
+dm|Wat is de hoofdstad van het land met deze vlag?|Roseau|Port-au-Prince|Nassau|Bridgetown|Quelle est la capitale du pays dont voici le drapeau ?|Roseau|Port-au-Prince|Nassau|Bridgetown
+do|Wat is de hoofdstad van het land met deze vlag?|Santo Domingo|Roseau|Port-au-Prince|Port of Spain|Quelle est la capitale du pays dont voici le drapeau ?|Saint-Domingue|Roseau|Port-au-Prince|Port-d'Espagne
+dz|Wat is de hoofdstad van het land met deze vlag?|Algiers|Khartoem|Tripoli|Caïro|Quelle est la capitale du pays dont voici le drapeau ?|Alger|Khartoum|Tripoli|Le Caire
+eg|Wat is de hoofdstad van het land met deze vlag?|Caïro|Tripoli|Khartoem|Tunis|Quelle est la capitale du pays dont voici le drapeau ?|Le Caire|Tripoli|Khartoum|Tunis
+er|Wat is de hoofdstad van het land met deze vlag?|Asmara|Lilongwe|Lusaka|Mogadishu|Quelle est la capitale du pays dont voici le drapeau ?|Asmara|Lilongwe|Lusaka|Mogadiscio
+es|Wat is de hoofdstad van het land met deze vlag?|Madrid|Nicosia|Andorra la Vella|Rome|Quelle est la capitale du pays dont voici le drapeau ?|Madrid|Nicosie|Andorre-la-Vieille|Rome
+fj|Wat is de hoofdstad van het land met deze vlag?|Suva|Port Moresby|Honiara|Port Vila|Quelle est la capitale du pays dont voici le drapeau ?|Suva|Port Moresby|Honiara|Port-Vila
+fr|Wat is de hoofdstad van het land met deze vlag?|Parijs|Berlijn|Brussel|Amsterdam|Quelle est la capitale du pays dont voici le drapeau ?|Paris|Berlin|Bruxelles|Amsterdam
+ga|Wat is de hoofdstad van het land met deze vlag?|Libreville|Luanda|Brazzaville|Yaoundé|Quelle est la capitale du pays dont voici le drapeau ?|Libreville|Luanda|Brazzaville|Yaoundé
+gb|Wat is de hoofdstad van het land met deze vlag?|Londen|Riga|Stockholm|Andorra la Vella|Quelle est la capitale du pays dont voici le drapeau ?|Londres|Riga|Stockholm|Andorre-la-Vieille
+ge|Wat is de hoofdstad van het land met deze vlag?|Tbilisi|Jerevan|Manama|Sanaa|Quelle est la capitale du pays dont voici le drapeau ?|Tbilissi|Erevan|Manama|Sanaa
+gn|Wat is de hoofdstad van het land met deze vlag?|Conakry|Ouagadougou|Freetown|Praia|Quelle est la capitale du pays dont voici le drapeau ?|Conakry|Ouagadougou|Freetown|Praia
+gm|Wat is de hoofdstad van het land met deze vlag?|Banjul|Lomé|Nouakchott|Porto-Novo|Quelle est la capitale du pays dont voici le drapeau ?|Banjul|Lomé|Nouakchott|Porto-Novo
+gw|Wat is de hoofdstad van het land met deze vlag?|Bissau|Conakry|Porto-Novo|Niamey|Quelle est la capitale du pays dont voici le drapeau ?|Bissau|Conakry|Porto-Novo|Niamey
+gr|Wat is de hoofdstad van het land met deze vlag?|Athene|Andorra la Vella|Madrid|Nicosia|Quelle est la capitale du pays dont voici le drapeau ?|Athènes|Andorre-la-Vieille|Madrid|Nicosie
+gd|Wat is de hoofdstad van het land met deze vlag?|Saint George's|Nassau|Roseau|Castries|Quelle est la capitale du pays dont voici le drapeau ?|Saint-Georges|Nassau|Roseau|Castries
+gy|Wat is de hoofdstad van het land met deze vlag?|Georgetown|Paramaribo|Buenos Aires|Montevideo|Quelle est la capitale du pays dont voici le drapeau ?|Georgetown|Paramaribo|Buenos Aires|Montevideo
+hn|Wat is de hoofdstad van het land met deze vlag?|Tegucigalpa|San José|Managua|Belmopan|Quelle est la capitale du pays dont voici le drapeau ?|Tegucigalpa|San José|Managua|Belmopan
+ht|Wat is de hoofdstad van het land met deze vlag?|Port-au-Prince|Castries|Port of Spain|Saint George's|Quelle est la capitale du pays dont voici le drapeau ?|Port-au-Prince|Castries|Port-d'Espagne|Saint-Georges
+iq|Wat is de hoofdstad van het land met deze vlag?|Bagdad|Abu Dhabi|Bakoe|Muscat|Quelle est la capitale du pays dont voici le drapeau ?|Bagdad|Abou Dhabi|Bakou|Mascate
+it|Wat is de hoofdstad van het land met deze vlag?|Rome|Madrid|Nicosia|Athene|Quelle est la capitale du pays dont voici le drapeau ?|Rome|Madrid|Nicosie|Athènes
+jo|Wat is de hoofdstad van het land met deze vlag?|Amman|Tbilisi|Doha|Jerevan|Quelle est la capitale du pays dont voici le drapeau ?|Amman|Tbilissi|Doha|Erevan
+jp|Wat is de hoofdstad van het land met deze vlag?|Tokio|Taipei|Peking|Pyongyang|Quelle est la capitale du pays dont voici le drapeau ?|Tokyo|Taipei|Pékin|Pyongyang
+kg|Wat is de hoofdstad van het land met deze vlag?|Bisjkek|Doesjanbe|Tasjkent|Asjchabad|Quelle est la capitale du pays dont voici le drapeau ?|Bichkek|Douchanbé|Tachkent|Achgabat
+kh|Wat is de hoofdstad van het land met deze vlag?|Phnom Penh|Dili|Vientiane|Naypyidaw|Quelle est la capitale du pays dont voici le drapeau ?|Phnom Penh|Dili|Vientiane|Naypyidaw
+kp|Wat is de hoofdstad van het land met deze vlag?|Pyongyang|Tokio|Peking|Taipei|Quelle est la capitale du pays dont voici le drapeau ?|Pyongyang|Tokyo|Pékin|Taipei
+xk|Wat is de hoofdstad van het land met deze vlag?|Pristina|Sarajevo|Skopje|Podgorica|Quelle est la capitale du pays dont voici le drapeau ?|Pristina|Sarajevo|Skopje|Podgorica
+la|Wat is de hoofdstad van het land met deze vlag?|Vientiane|Dili|Phnom Penh|Kuala Lumpur|Quelle est la capitale du pays dont voici le drapeau ?|Vientiane|Dili|Phnom Penh|Kuala Lumpur
+lb|Wat is de hoofdstad van het land met deze vlag?|Beiroet|Jerevan|Tbilisi|Manama|Quelle est la capitale du pays dont voici le drapeau ?|Beyrouth|Erevan|Tbilissi|Manama
+lr|Wat is de hoofdstad van het land met deze vlag?|Monrovia|Ouagadougou|Banjul|Porto-Novo|Quelle est la capitale du pays dont voici le drapeau ?|Monrovia|Ouagadougou|Banjul|Porto-Novo
+ly|Wat is de hoofdstad van het land met deze vlag?|Tripoli|Caïro|Tunis|Khartoem|Quelle est la capitale du pays dont voici le drapeau ?|Tripoli|Le Caire|Tunis|Khartoum
+lc|Wat is de hoofdstad van het land met deze vlag?|Castries|Roseau|Bridgetown|Santo Domingo|Quelle est la capitale du pays dont voici le drapeau ?|Castries|Roseau|Bridgetown|Saint-Domingue
+li|Wat is de hoofdstad van het land met deze vlag?|Vaduz|Parijs|Brussel|Amsterdam|Quelle est la capitale du pays dont voici le drapeau ?|Vaduz|Paris|Bruxelles|Amsterdam
+ls|Wat is de hoofdstad van het land met deze vlag?|Maseru|Windhoek|Gaborone|Porto-Novo|Quelle est la capitale du pays dont voici le drapeau ?|Maseru|Windhoek|Gaborone|Porto-Novo
+lv|Wat is de hoofdstad van het land met deze vlag?|Riga|Stockholm|Londen|Skopje|Quelle est la capitale du pays dont voici le drapeau ?|Riga|Stockholm|Londres|Skopje
+md|Wat is de hoofdstad van het land met deze vlag?|Chisinau|Minsk|Moskou|Amsterdam|Quelle est la capitale du pays dont voici le drapeau ?|Chisinau|Minsk|Moscou|Amsterdam
+mg|Wat is de hoofdstad van het land met deze vlag?|Antananarivo|Mogadishu|Asmara|Harare|Quelle est la capitale du pays dont voici le drapeau ?|Antananarivo|Mogadiscio|Asmara|Harare
+mv|Wat is de hoofdstad van het land met deze vlag?|Malé|Dhaka|Thimphu|Kathmandu|Quelle est la capitale du pays dont voici le drapeau ?|Malé|Dacca|Thimphou|Katmandou
+mk|Wat is de hoofdstad van het land met deze vlag?|Skopje|Sarajevo|Podgorica|Pristina|Quelle est la capitale du pays dont voici le drapeau ?|Skopje|Sarajevo|Podgorica|Pristina
+ml|Wat is de hoofdstad van het land met deze vlag?|Bamako|Ouagadougou|Porto-Novo|Nouakchott|Quelle est la capitale du pays dont voici le drapeau ?|Bamako|Ouagadougou|Porto-Novo|Nouakchott
+mm|Wat is de hoofdstad van het land met deze vlag?|Naypyidaw|Dili|Vientiane|Phnom Penh|Quelle est la capitale du pays dont voici le drapeau ?|Naypyidaw|Dili|Vientiane|Phnom Penh
+me|Wat is de hoofdstad van het land met deze vlag?|Podgorica|Pristina|Skopje|Sarajevo|Quelle est la capitale du pays dont voici le drapeau ?|Podgorica|Pristina|Skopje|Sarajevo
+mz|Wat is de hoofdstad van het land met deze vlag?|Maputo|Lusaka|Lilongwe|Victoria|Quelle est la capitale du pays dont voici le drapeau ?|Maputo|Lusaka|Lilongwe|Victoria
+mr|Wat is de hoofdstad van het land met deze vlag?|Nouakchott|Niamey|Lomé|Banjul|Quelle est la capitale du pays dont voici le drapeau ?|Nouakchott|Niamey|Lomé|Banjul
+mu|Wat is de hoofdstad van het land met deze vlag?|Port Louis|Moroni|Victoria|Lusaka|Quelle est la capitale du pays dont voici le drapeau ?|Port Louis|Moroni|Victoria|Lusaka
+mw|Wat is de hoofdstad van het land met deze vlag?|Lilongwe|Asmara|Moroni|Harare|Quelle est la capitale du pays dont voici le drapeau ?|Lilongwe|Asmara|Moroni|Harare
+my|Wat is de hoofdstad van het land met deze vlag?|Kuala Lumpur|Bandar Seri Begawan|Phnom Penh|Dili|Quelle est la capitale du pays dont voici le drapeau ?|Kuala Lumpur|Bandar Seri Begawan|Phnom Penh|Dili
+na|Wat is de hoofdstad van het land met deze vlag?|Windhoek|Gaborone|Maseru|Victoria|Quelle est la capitale du pays dont voici le drapeau ?|Windhoek|Gaborone|Maseru|Victoria
+ne|Wat is de hoofdstad van het land met deze vlag?|Niamey|Conakry|Nouakchott|Bissau|Quelle est la capitale du pays dont voici le drapeau ?|Niamey|Conakry|Nouakchott|Bissau
+ni|Wat is de hoofdstad van het land met deze vlag?|Managua|Belmopan|San José|Tegucigalpa|Quelle est la capitale du pays dont voici le drapeau ?|Managua|Belmopan|San José|Tegucigalpa
+nl|Wat is de hoofdstad van het land met deze vlag?|Amsterdam|Vaduz|Brussel|Berlijn|Quelle est la capitale du pays dont voici le drapeau ?|Amsterdam|Vaduz|Bruxelles|Berlin
+np|Wat is de hoofdstad van het land met deze vlag?|Kathmandu|Dhaka|Thimphu|Malé|Quelle est la capitale du pays dont voici le drapeau ?|Katmandou|Dacca|Thimphou|Malé
+om|Wat is de hoofdstad van het land met deze vlag?|Muscat|Tbilisi|Jerevan|Bagdad|Quelle est la capitale du pays dont voici le drapeau ?|Mascate|Tbilissi|Erevan|Bagdad
+pe|Wat is de hoofdstad van het land met deze vlag?|Lima|Paramaribo|Buenos Aires|Georgetown|Quelle est la capitale du pays dont voici le drapeau ?|Lima|Paramaribo|Buenos Aires|Georgetown
+pg|Wat is de hoofdstad van het land met deze vlag?|Port Moresby|Suva|Honiara|Port Vila|Quelle est la capitale du pays dont voici le drapeau ?|Port Moresby|Suva|Honiara|Port-Vila
+py|Wat is de hoofdstad van het land met deze vlag?|Asunción|Paramaribo|Caracas|Montevideo|Quelle est la capitale du pays dont voici le drapeau ?|Asuncion|Paramaribo|Caracas|Montevideo
+qa|Wat is de hoofdstad van het land met deze vlag?|Doha|Jerevan|Beiroet|Bagdad|Quelle est la capitale du pays dont voici le drapeau ?|Doha|Erevan|Beyrouth|Bagdad
+ru|Wat is de hoofdstad van het land met deze vlag?|Moskou|Minsk|Chisinau|Vaduz|Quelle est la capitale du pays dont voici le drapeau ?|Moscou|Minsk|Chisinau|Vaduz
+sd|Wat is de hoofdstad van het land met deze vlag?|Khartoem|Tripoli|Tunis|Caïro|Quelle est la capitale du pays dont voici le drapeau ?|Khartoum|Tripoli|Tunis|Le Caire
+sb|Wat is de hoofdstad van het land met deze vlag?|Honiara|Port Moresby|Suva|Port Vila|Quelle est la capitale du pays dont voici le drapeau ?|Honiara|Port Moresby|Suva|Port-Vila
+sl|Wat is de hoofdstad van het land met deze vlag?|Freetown|Nouakchott|Bissau|Conakry|Quelle est la capitale du pays dont voici le drapeau ?|Freetown|Nouakchott|Bissau|Conakry
+so|Wat is de hoofdstad van het land met deze vlag?|Mogadishu|Victoria|Asmara|Harare|Quelle est la capitale du pays dont voici le drapeau ?|Mogadiscio|Victoria|Asmara|Harare
+ss|Wat is de hoofdstad van het land met deze vlag?|Juba|Yaoundé|Brazzaville|Bangui|Quelle est la capitale du pays dont voici le drapeau ?|Djouba|Yaoundé|Brazzaville|Bangui
+sr|Wat is de hoofdstad van het land met deze vlag?|Paramaribo|Asunción|Montevideo|Buenos Aires|Quelle est la capitale du pays dont voici le drapeau ?|Paramaribo|Asuncion|Montevideo|Buenos Aires
+se|Wat is de hoofdstad van het land met deze vlag?|Stockholm|Riga|Londen|Pristina|Quelle est la capitale du pays dont voici le drapeau ?|Stockholm|Riga|Londres|Pristina
+sc|Wat is de hoofdstad van het land met deze vlag?|Victoria|Antananarivo|Asmara|Lilongwe|Quelle est la capitale du pays dont voici le drapeau ?|Victoria|Antananarivo|Asmara|Lilongwe
+tg|Wat is de hoofdstad van het land met deze vlag?|Lomé|Freetown|Praia|Bamako|Quelle est la capitale du pays dont voici le drapeau ?|Lomé|Freetown|Praia|Bamako
+th|Wat is de hoofdstad van het land met deze vlag?|Bangkok|Phnom Penh|Bandar Seri Begawan|Vientiane|Quelle est la capitale du pays dont voici le drapeau ?|Bangkok|Phnom Penh|Bandar Seri Begawan|Vientiane
+tj|Wat is de hoofdstad van het land met deze vlag?|Doesjanbe|Tasjkent|Bisjkek|Asjchabad|Quelle est la capitale du pays dont voici le drapeau ?|Douchanbé|Tachkent|Bichkek|Achgabat
+tm|Wat is de hoofdstad van het land met deze vlag?|Asjchabad|Bisjkek|Tasjkent|Doesjanbe|Quelle est la capitale du pays dont voici le drapeau ?|Achgabat|Bichkek|Tachkent|Douchanbé
+tl|Wat is de hoofdstad van het land met deze vlag?|Dili|Bangkok|Bandar Seri Begawan|Naypyidaw|Quelle est la capitale du pays dont voici le drapeau ?|Dili|Bangkok|Bandar Seri Begawan|Naypyidaw
+to|Wat is de hoofdstad van het land met deze vlag?|Nuku'alofa|Apia|Port Moresby|Honiara|Quelle est la capitale du pays dont voici le drapeau ?|Nuku'alofa|Apia|Port Moresby|Honiara
+tt|Wat is de hoofdstad van het land met deze vlag?|Port of Spain|Port-au-Prince|Nassau|Bridgetown|Quelle est la capitale du pays dont voici le drapeau ?|Port-d'Espagne|Port-au-Prince|Nassau|Bridgetown
+tn|Wat is de hoofdstad van het land met deze vlag?|Tunis|Khartoem|Caïro|Tripoli|Quelle est la capitale du pays dont voici le drapeau ?|Tunis|Khartoum|Le Caire|Tripoli
+tw|Wat is de hoofdstad van het land met deze vlag?|Taipei|Peking|Tokio|Pyongyang|Quelle est la capitale du pays dont voici le drapeau ?|Taipei|Pékin|Tokyo|Pyongyang
+ug|Wat is de hoofdstad van het land met deze vlag?|Kampala|Maputo|Asmara|Lilongwe|Quelle est la capitale du pays dont voici le drapeau ?|Kampala|Maputo|Asmara|Lilongwe
+uy|Wat is de hoofdstad van het land met deze vlag?|Montevideo|Paramaribo|Caracas|Buenos Aires|Quelle est la capitale du pays dont voici le drapeau ?|Montevideo|Paramaribo|Caracas|Buenos Aires
+us|Wat is de hoofdstad van het land met deze vlag?|Washington|Montevideo|Tegucigalpa|Caracas|Quelle est la capitale du pays dont voici le drapeau ?|Washington|Montevideo|Tegucigalpa|Caracas
+uz|Wat is de hoofdstad van het land met deze vlag?|Tasjkent|Doesjanbe|Bisjkek|Asjchabad|Quelle est la capitale du pays dont voici le drapeau ?|Tachkent|Douchanbé|Bichkek|Achgabat
+ve|Wat is de hoofdstad van het land met deze vlag?|Caracas|Montevideo|Paramaribo|Asunción|Quelle est la capitale du pays dont voici le drapeau ?|Caracas|Montevideo|Paramaribo|Asuncion
+vu|Wat is de hoofdstad van het land met deze vlag?|Port Vila|Port Moresby|Honiara|Suva|Quelle est la capitale du pays dont voici le drapeau ?|Port-Vila|Port Moresby|Honiara|Suva
+ws|Wat is de hoofdstad van het land met deze vlag?|Apia|Nuku'alofa|Suva|Port Vila|Quelle est la capitale du pays dont voici le drapeau ?|Apia|Nuku'alofa|Suva|Port-Vila
+ye|Wat is de hoofdstad van het land met deze vlag?|Sanaa|Bakoe|Beiroet|Tbilisi|Quelle est la capitale du pays dont voici le drapeau ?|Sanaa|Bakou|Beyrouth|Tbilissi
+zm|Wat is de hoofdstad van het land met deze vlag?|Lusaka|Harare|Port Louis|Mogadishu|Quelle est la capitale du pays dont voici le drapeau ?|Lusaka|Harare|Port Louis|Mogadiscio
+zw|Wat is de hoofdstad van het land met deze vlag?|Harare|Antananarivo|Port Louis|Moroni|Quelle est la capitale du pays dont voici le drapeau ?|Harare|Antananarivo|Port Louis|Moroni
+ao|Welk land grenst aan het land met deze vlag?|Congo-Kinshasa|Sao Tomé en Principe|Oeganda|Tanzania|Quel pays est voisin de celui dont voici le drapeau ?|Congo-Kinshasa|Sao Tomé-et-Principe|Ouganda|Tanzanie
+al|Welk land grenst aan het land met deze vlag?|Noord-Macedonië|Malta|Bulgarije|Hongarije|Quel pays est voisin de celui dont voici le drapeau ?|Macédoine du Nord|Malte|Bulgarie|Hongrie
+ad|Welk land grenst aan het land met deze vlag?|Spanje|Verenigd Koninkrijk|Vaticaanstad|Liechtenstein|Quel pays est voisin de celui dont voici le drapeau ?|Espagne|Royaume-Uni|Vatican|Liechtenstein
+ae|Welk land grenst aan het land met deze vlag?|Oman|Armenië|Jemen|Irak|Quel pays est voisin de celui dont voici le drapeau ?|Oman|Arménie|Yémen|Irak
+ar|Welk land grenst aan het land met deze vlag?|Chili|Panama|Suriname|Saint Lucia|Quel pays est voisin de celui dont voici le drapeau ?|Chili|Panama|Surinam|Sainte-Lucie
+am|Welk land grenst aan het land met deze vlag?|Azerbeidzjan|Oezbekistan|Turkmenistan|Verenigde Arabische Emiraten|Quel pays est voisin de celui dont voici le drapeau ?|Azerbaïdjan|Ouzbékistan|Turkménistan|Émirats arabes unis
+at|Welk land grenst aan het land met deze vlag?|Slovenië|Albanië|Bosnië en Herzegovina|Polen|Quel pays est voisin de celui dont voici le drapeau ?|Slovénie|Albanie|Bosnie-Herzégovine|Pologne
+az|Welk land grenst aan het land met deze vlag?|Iran|Israël|Palestina|Bahrein|Quel pays est voisin de celui dont voici le drapeau ?|Iran|Israël|Palestine|Bahreïn
+bi|Welk land grenst aan het land met deze vlag?|Congo-Kinshasa|Zuid-Soedan|Malawi|Mozambique|Quel pays est voisin de celui dont voici le drapeau ?|Congo-Kinshasa|Soudan du Sud|Malawi|Mozambique
+be|Welk land grenst aan het land met deze vlag?|Luxemburg|Andorra|Italië|Monaco|Quel pays est voisin de celui dont voici le drapeau ?|Luxembourg|Andorre|Italie|Monaco
+bj|Welk land grenst aan het land met deze vlag?|Burkina Faso|Guinee|Equatoriaal-Guinea|Sierra Leone|Quel pays est voisin de celui dont voici le drapeau ?|Burkina Faso|Guinée|Guinée équatoriale|Sierra Leone
+bf|Welk land grenst aan het land met deze vlag?|Niger|Guinee-Bissau|Gambia|Equatoriaal-Guinea|Quel pays est voisin de celui dont voici le drapeau ?|Niger|Guinée-Bissau|Gambie|Guinée équatoriale
+bd|Welk land grenst aan het land met deze vlag?|Myanmar|Laos|Tadzjikistan|Sri Lanka|Quel pays est voisin de celui dont voici le drapeau ?|Myanmar|Laos|Tadjikistan|Sri Lanka
+bg|Welk land grenst aan het land met deze vlag?|Turkije|Oekraïne|Montenegro|Kroatië|Quel pays est voisin de celui dont voici le drapeau ?|Turquie|Ukraine|Monténégro|Croatie
+ba|Welk land grenst aan het land met deze vlag?|Servië|Italië|Hongarije|San Marino|Quel pays est voisin de celui dont voici le drapeau ?|Serbie|Italie|Hongrie|Saint-Marin
+by|Welk land grenst aan het land met deze vlag?|Rusland|Roemenië|Finland|Tsjechië|Quel pays est voisin de celui dont voici le drapeau ?|Russie|Roumanie|Finlande|Tchéquie
+bz|Welk land grenst aan het land met deze vlag?|Guatemala|Bahama's|Nicaragua|Colombia|Quel pays est voisin de celui dont voici le drapeau ?|Guatemala|Bahamas|Nicaragua|Colombie
+bo|Welk land grenst aan het land met deze vlag?|Brazilië|Barbados|Saint Lucia|Saint Vincent en de Grenadines|Quel pays est voisin de celui dont voici le drapeau ?|Brésil|Barbade|Sainte-Lucie|Saint-Vincent-et-les-Grenadines
+br|Welk land grenst aan het land met deze vlag?|Bolivia|Dominicaanse Republiek|Dominica|Ecuador|Quel pays est voisin de celui dont voici le drapeau ?|Bolivie|République dominicaine|Dominique|Équateur
+bn|Welk land grenst aan het land met deze vlag?|Maleisië|Thailand|Cambodja|Vietnam|Quel pays est voisin de celui dont voici le drapeau ?|Malaisie|Thaïlande|Cambodge|Viêt Nam
+bt|Welk land grenst aan het land met deze vlag?|China|Sri Lanka|Mongolië|Cambodja|Quel pays est voisin de celui dont voici le drapeau ?|Chine|Sri Lanka|Mongolie|Cambodge
+bw|Welk land grenst aan het land met deze vlag?|Zuid-Afrika|Congo-Brazzaville|Burundi|Rwanda|Quel pays est voisin de celui dont voici le drapeau ?|Afrique du Sud|Congo-Brazzaville|Burundi|Rwanda
+cf|Welk land grenst aan het land met deze vlag?|Soedan|Kenia|Sao Tomé en Principe|Ethiopië|Quel pays est voisin de celui dont voici le drapeau ?|Soudan|Kenya|Sao Tomé-et-Principe|Éthiopie
+ca|Welk land grenst aan het land met deze vlag?|Verenigde Staten|Belize|Cuba|Nicaragua|Quel pays est voisin de celui dont voici le drapeau ?|États-Unis|Belize|Cuba|Nicaragua
+ch|Welk land grenst aan het land met deze vlag?|Frankrijk|Tsjechië|Kroatië|Nederland|Quel pays est voisin de celui dont voici le drapeau ?|France|Tchéquie|Croatie|Pays-Bas
+cl|Welk land grenst aan het land met deze vlag?|Bolivia|Panama|Suriname|Grenada|Quel pays est voisin de celui dont voici le drapeau ?|Bolivie|Panama|Surinam|Grenade
+cn|Welk land grenst aan het land met deze vlag?|Kazachstan|Thailand|Cambodja|Zuid-Korea|Quel pays est voisin de celui dont voici le drapeau ?|Kazakhstan|Thaïlande|Cambodge|Corée du Sud
+ci|Welk land grenst aan het land met deze vlag?|Ghana|Nigeria|Niger|Senegal|Quel pays est voisin de celui dont voici le drapeau ?|Ghana|Nigéria|Niger|Sénégal
+cm|Welk land grenst aan het land met deze vlag?|Nigeria|Niger|Libië|Ivoorkust|Quel pays est voisin de celui dont voici le drapeau ?|Nigéria|Niger|Libye|Côte d'Ivoire
+cd|Welk land grenst aan het land met deze vlag?|Zuid-Soedan|Kameroen|Zimbabwe|Sao Tomé en Principe|Quel pays est voisin de celui dont voici le drapeau ?|Soudan du Sud|Cameroun|Zimbabwe|Sao Tomé-et-Principe
+cg|Welk land grenst aan het land met deze vlag?|Centraal-Afrikaanse Republiek|Tsjaad|Ghana|Rwanda|Quel pays est voisin de celui dont voici le drapeau ?|République centrafricaine|Tchad|Ghana|Rwanda
+co|Welk land grenst aan het land met deze vlag?|Peru|Saint Lucia|Costa Rica|Nicaragua|Quel pays est voisin de celui dont voici le drapeau ?|Pérou|Sainte-Lucie|Costa Rica|Nicaragua
+cr|Welk land grenst aan het land met deze vlag?|Nicaragua|Cuba|Venezuela|Belize|Quel pays est voisin de celui dont voici le drapeau ?|Nicaragua|Cuba|Venezuela|Belize
+cz|Welk land grenst aan het land met deze vlag?|Slowakije|Vaticaanstad|Bosnië en Herzegovina|Servië|Quel pays est voisin de celui dont voici le drapeau ?|Slovaquie|Vatican|Bosnie-Herzégovine|Serbie
+de|Welk land grenst aan het land met deze vlag?|Nederland|Slowakije|Andorra|Kroatië|Quel pays est voisin de celui dont voici le drapeau ?|Pays-Bas|Slovaquie|Andorre|Croatie
+dj|Welk land grenst aan het land met deze vlag?|Ethiopië|Congo-Kinshasa|Rwanda|Egypte|Quel pays est voisin de celui dont voici le drapeau ?|Éthiopie|Congo-Kinshasa|Rwanda|Égypte
+dk|Welk land grenst aan het land met deze vlag?|Duitsland|Polen|België|Zweden|Quel pays est voisin de celui dont voici le drapeau ?|Allemagne|Pologne|Belgique|Suède
+do|Welk land grenst aan het land met deze vlag?|Haïti|Venezuela|Trinidad en Tobago|Barbados|Quel pays est voisin de celui dont voici le drapeau ?|Haïti|Venezuela|Trinité-et-Tobago|Barbade
+dz|Welk land grenst aan het land met deze vlag?|Tunesië|Togo|Tsjaad|Ivoorkust|Quel pays est voisin de celui dont voici le drapeau ?|Tunisie|Togo|Tchad|Côte d'Ivoire
+ec|Welk land grenst aan het land met deze vlag?|Colombia|Nicaragua|Jamaica|Trinidad en Tobago|Quel pays est voisin de celui dont voici le drapeau ?|Colombie|Nicaragua|Jamaïque|Trinité-et-Tobago
+eg|Welk land grenst aan het land met deze vlag?|Soedan|Somalië|Ethiopië|Kenia|Quel pays est voisin de celui dont voici le drapeau ?|Soudan|Somalie|Éthiopie|Kenya
+er|Welk land grenst aan het land met deze vlag?|Ethiopië|Oeganda|Burundi|Centraal-Afrikaanse Republiek|Quel pays est voisin de celui dont voici le drapeau ?|Éthiopie|Ouganda|Burundi|République centrafricaine
+es|Welk land grenst aan het land met deze vlag?|Andorra|Italië|Duitsland|Luxemburg|Quel pays est voisin de celui dont voici le drapeau ?|Andorre|Italie|Allemagne|Luxembourg
+ee|Welk land grenst aan het land met deze vlag?|Rusland|Moldavië|Oekraïne|Tsjechië|Quel pays est voisin de celui dont voici le drapeau ?|Russie|Moldavie|Ukraine|Tchéquie
+et|Welk land grenst aan het land met deze vlag?|Eritrea|Seychellen|Comoren|Zambia|Quel pays est voisin de celui dont voici le drapeau ?|Érythrée|Seychelles|Comores|Zambie
+fi|Welk land grenst aan het land met deze vlag?|Zweden|Hongarije|Polen|Oekraïne|Quel pays est voisin de celui dont voici le drapeau ?|Suède|Hongrie|Pologne|Ukraine
+fr|Welk land grenst aan het land met deze vlag?|Italië|Ierland|Tsjechië|San Marino|Quel pays est voisin de celui dont voici le drapeau ?|Italie|Irlande|Tchéquie|Saint-Marin
+ga|Welk land grenst aan het land met deze vlag?|Kameroen|Benin|Congo-Kinshasa|Tsjaad|Quel pays est voisin de celui dont voici le drapeau ?|Cameroun|Bénin|Congo-Kinshasa|Tchad
+gb|Welk land grenst aan het land met deze vlag?|Ierland|Monaco|Noorwegen|Frankrijk|Quel pays est voisin de celui dont voici le drapeau ?|Irlande|Monaco|Norvège|France
+ge|Welk land grenst aan het land met deze vlag?|Turkije|Palestina|Koeweit|Saoedi-Arabië|Quel pays est voisin de celui dont voici le drapeau ?|Turquie|Palestine|Koweït|Arabie saoudite
+gh|Welk land grenst aan het land met deze vlag?|Burkina Faso|Guinee|Guinee-Bissau|Sierra Leone|Quel pays est voisin de celui dont voici le drapeau ?|Burkina Faso|Guinée|Guinée-Bissau|Sierra Leone
+gn|Welk land grenst aan het land met deze vlag?|Guinee-Bissau|Nigeria|Niger|Marokko|Quel pays est voisin de celui dont voici le drapeau ?|Guinée-Bissau|Nigéria|Niger|Maroc
+gm|Welk land grenst aan het land met deze vlag?|Senegal|Mali|Liberia|Ivoorkust|Quel pays est voisin de celui dont voici le drapeau ?|Sénégal|Mali|Liberia|Côte d'Ivoire
+gw|Welk land grenst aan het land met deze vlag?|Guinee|Liberia|Ivoorkust|Burkina Faso|Quel pays est voisin de celui dont voici le drapeau ?|Guinée|Liberia|Côte d'Ivoire|Burkina Faso
+gq|Welk land grenst aan het land met deze vlag?|Kameroen|Nigeria|Ghana|Burkina Faso|Quel pays est voisin de celui dont voici le drapeau ?|Cameroun|Nigéria|Ghana|Burkina Faso
+gr|Welk land grenst aan het land met deze vlag?|Albanië|Servië|Italië|Slowakije|Quel pays est voisin de celui dont voici le drapeau ?|Albanie|Serbie|Italie|Slovaquie
+gt|Welk land grenst aan het land met deze vlag?|Mexico|Dominicaanse Republiek|Cuba|Ecuador|Quel pays est voisin de celui dont voici le drapeau ?|Mexique|République dominicaine|Cuba|Équateur
+gy|Welk land grenst aan het land met deze vlag?|Brazilië|Ecuador|Barbados|Saint Lucia|Quel pays est voisin de celui dont voici le drapeau ?|Brésil|Équateur|Barbade|Sainte-Lucie
+hn|Welk land grenst aan het land met deze vlag?|Nicaragua|Colombia|Dominicaanse Republiek|Haïti|Quel pays est voisin de celui dont voici le drapeau ?|Nicaragua|Colombie|République dominicaine|Haïti
+hr|Welk land grenst aan het land met deze vlag?|Slovenië|Noord-Macedonië|Italië|Albanië|Quel pays est voisin de celui dont voici le drapeau ?|Slovénie|Macédoine du Nord|Italie|Albanie
+ht|Welk land grenst aan het land met deze vlag?|Dominicaanse Republiek|Panama|Cuba|Saint Kitts en Nevis|Quel pays est voisin de celui dont voici le drapeau ?|République dominicaine|Panama|Cuba|Saint-Christophe-et-Niévès
+hu|Welk land grenst aan het land met deze vlag?|Oekraïne|Polen|Griekenland|Montenegro|Quel pays est voisin de celui dont voici le drapeau ?|Ukraine|Pologne|Grèce|Monténégro
+in|Welk land grenst aan het land met deze vlag?|Nepal|Turkmenistan|Oman|Qatar|Quel pays est voisin de celui dont voici le drapeau ?|Népal|Turkménistan|Oman|Qatar
+ie|Welk land grenst aan het land met deze vlag?|Verenigd Koninkrijk|Spanje|Luxemburg|Portugal|Quel pays est voisin de celui dont voici le drapeau ?|Royaume-Uni|Espagne|Luxembourg|Portugal
+ir|Welk land grenst aan het land met deze vlag?|Pakistan|Verenigde Arabische Emiraten|Jemen|Oman|Quel pays est voisin de celui dont voici le drapeau ?|Pakistan|Émirats arabes unis|Yémen|Oman
+iq|Welk land grenst aan het land met deze vlag?|Saoedi-Arabië|Georgië|Palestina|Qatar|Quel pays est voisin de celui dont voici le drapeau ?|Arabie saoudite|Géorgie|Palestine|Qatar
+il|Welk land grenst aan het land met deze vlag?|Egypte|Verenigde Arabische Emiraten|Qatar|Armenië|Quel pays est voisin de celui dont voici le drapeau ?|Égypte|Émirats arabes unis|Qatar|Arménie
+it|Welk land grenst aan het land met deze vlag?|Zwitserland|Monaco|Liechtenstein|Montenegro|Quel pays est voisin de celui dont voici le drapeau ?|Suisse|Monaco|Liechtenstein|Monténégro
+jo|Welk land grenst aan het land met deze vlag?|Israël|Azerbeidzjan|Georgië|Qatar|Quel pays est voisin de celui dont voici le drapeau ?|Israël|Azerbaïdjan|Géorgie|Qatar
+kz|Welk land grenst aan het land met deze vlag?|Rusland|Qatar|Azerbeidzjan|Verenigde Arabische Emiraten|Quel pays est voisin de celui dont voici le drapeau ?|Russie|Qatar|Azerbaïdjan|Émirats arabes unis
+ke|Welk land grenst aan het land met deze vlag?|Tanzania|Eritrea|Seychellen|Centraal-Afrikaanse Republiek|Quel pays est voisin de celui dont voici le drapeau ?|Tanzanie|Érythrée|Seychelles|République centrafricaine
+kg|Welk land grenst aan het land met deze vlag?|Kazachstan|Iran|Qatar|Nepal|Quel pays est voisin de celui dont voici le drapeau ?|Kazakhstan|Iran|Qatar|Népal
+kh|Welk land grenst aan het land met deze vlag?|Laos|Bhutan|China|Bangladesh|Quel pays est voisin de celui dont voici le drapeau ?|Laos|Bhoutan|Chine|Bangladesh
+kr|Welk land grenst aan het land met deze vlag?|Noord-Korea|Vietnam|Laos|China|Quel pays est voisin de celui dont voici le drapeau ?|Corée du Nord|Viêt Nam|Laos|Chine
+xk|Welk land grenst aan het land met deze vlag?|Montenegro|Italië|Kroatië|Moldavië|Quel pays est voisin de celui dont voici le drapeau ?|Monténégro|Italie|Croatie|Moldavie
+kw|Welk land grenst aan het land met deze vlag?|Saoedi-Arabië|Jordanië|Oman|Georgië|Quel pays est voisin de celui dont voici le drapeau ?|Arabie saoudite|Jordanie|Oman|Géorgie
+la|Welk land grenst aan het land met deze vlag?|Myanmar|Filipijnen|Mongolië|Taiwan|Quel pays est voisin de celui dont voici le drapeau ?|Myanmar|Philippines|Mongolie|Taïwan
+lb|Welk land grenst aan het land met deze vlag?|Israël|Turkije|Irak|Qatar|Quel pays est voisin de celui dont voici le drapeau ?|Israël|Turquie|Irak|Qatar
+lr|Welk land grenst aan het land met deze vlag?|Guinee|Senegal|Burkina Faso|Togo|Quel pays est voisin de celui dont voici le drapeau ?|Guinée|Sénégal|Burkina Faso|Togo
+ly|Welk land grenst aan het land met deze vlag?|Soedan|Ghana|Togo|Eritrea|Quel pays est voisin de celui dont voici le drapeau ?|Soudan|Ghana|Togo|Érythrée
+li|Welk land grenst aan het land met deze vlag?|Oostenrijk|Vaticaanstad|Kroatië|Slovenië|Quel pays est voisin de celui dont voici le drapeau ?|Autriche|Vatican|Croatie|Slovénie
+ls|Welk land grenst aan het land met deze vlag?|Zuid-Afrika|Comoren|Namibië|Burundi|Quel pays est voisin de celui dont voici le drapeau ?|Afrique du Sud|Comores|Namibie|Burundi
+lt|Welk land grenst aan het land met deze vlag?|Polen|Bulgarije|Servië|Slowakije|Quel pays est voisin de celui dont voici le drapeau ?|Pologne|Bulgarie|Serbie|Slovaquie
+lu|Welk land grenst aan het land met deze vlag?|Frankrijk|Oostenrijk|Slovenië|Italië|Quel pays est voisin de celui dont voici le drapeau ?|France|Autriche|Slovénie|Italie
+lv|Welk land grenst aan het land met deze vlag?|Rusland|Hongarije|Bulgarije|Zweden|Quel pays est voisin de celui dont voici le drapeau ?|Russie|Hongrie|Bulgarie|Suède
+ma|Welk land grenst aan het land met deze vlag?|Algerije|Benin|Senegal|Burkina Faso|Quel pays est voisin de celui dont voici le drapeau ?|Algérie|Bénin|Sénégal|Burkina Faso
+md|Welk land grenst aan het land met deze vlag?|Roemenië|Hongarije|Kosovo|Servië|Quel pays est voisin de celui dont voici le drapeau ?|Roumanie|Hongrie|Kosovo|Serbie
+mx|Welk land grenst aan het land met deze vlag?|Belize|Dominicaanse Republiek|Costa Rica|Nicaragua|Quel pays est voisin de celui dont voici le drapeau ?|Belize|République dominicaine|Costa Rica|Nicaragua
+mk|Welk land grenst aan het land met deze vlag?|Servië|Slovenië|Moldavië|Italië|Quel pays est voisin de celui dont voici le drapeau ?|Serbie|Slovénie|Moldavie|Italie
+ml|Welk land grenst aan het land met deze vlag?|Senegal|Guinee-Bissau|Kameroen|Togo|Quel pays est voisin de celui dont voici le drapeau ?|Sénégal|Guinée-Bissau|Cameroun|Togo
+mm|Welk land grenst aan het land met deze vlag?|India|Sri Lanka|Brunei|Singapore|Quel pays est voisin de celui dont voici le drapeau ?|Inde|Sri Lanka|Brunei|Singapour
+me|Welk land grenst aan het land met deze vlag?|Kosovo|Italië|Roemenië|Oostenrijk|Quel pays est voisin de celui dont voici le drapeau ?|Kosovo|Italie|Roumanie|Autriche
+mn|Welk land grenst aan het land met deze vlag?|Rusland|Bangladesh|Zuid-Korea|Nepal|Quel pays est voisin de celui dont voici le drapeau ?|Russie|Bangladesh|Corée du Sud|Népal
+mz|Welk land grenst aan het land met deze vlag?|Zimbabwe|Mauritius|Oeganda|Madagaskar|Quel pays est voisin de celui dont voici le drapeau ?|Zimbabwe|Île Maurice|Ouganda|Madagascar
+mr|Welk land grenst aan het land met deze vlag?|Senegal|Kaapverdië|Sierra Leone|Ghana|Quel pays est voisin de celui dont voici le drapeau ?|Sénégal|Cap-Vert|Sierra Leone|Ghana
+mw|Welk land grenst aan het land met deze vlag?|Tanzania|Eswatini|Angola|Botswana|Quel pays est voisin de celui dont voici le drapeau ?|Tanzanie|Eswatini|Angola|Botswana
+my|Welk land grenst aan het land met deze vlag?|Brunei|Bhutan|Sri Lanka|Vietnam|Quel pays est voisin de celui dont voici le drapeau ?|Brunei|Bhoutan|Sri Lanka|Viêt Nam
+na|Welk land grenst aan het land met deze vlag?|Angola|Burundi|Malawi|Congo-Brazzaville|Quel pays est voisin de celui dont voici le drapeau ?|Angola|Burundi|Malawi|Congo-Brazzaville
+ne|Welk land grenst aan het land met deze vlag?|Mali|Liberia|Tunesië|Equatoriaal-Guinea|Quel pays est voisin de celui dont voici le drapeau ?|Mali|Liberia|Tunisie|Guinée équatoriale
+ng|Welk land grenst aan het land met deze vlag?|Benin|Gabon|Congo-Brazzaville|Ghana|Quel pays est voisin de celui dont voici le drapeau ?|Bénin|Gabon|Congo-Brazzaville|Ghana
+ni|Welk land grenst aan het land met deze vlag?|Costa Rica|Jamaica|Colombia|Bahama's|Quel pays est voisin de celui dont voici le drapeau ?|Costa Rica|Jamaïque|Colombie|Bahamas
+nl|Welk land grenst aan het land met deze vlag?|België|Verenigd Koninkrijk|Tsjechië|Monaco|Quel pays est voisin de celui dont voici le drapeau ?|Belgique|Royaume-Uni|Tchéquie|Monaco
+no|Welk land grenst aan het land met deze vlag?|Finland|Polen|Liechtenstein|België|Quel pays est voisin de celui dont voici le drapeau ?|Finlande|Pologne|Liechtenstein|Belgique
+np|Welk land grenst aan het land met deze vlag?|India|Tadzjikistan|Thailand|Laos|Quel pays est voisin de celui dont voici le drapeau ?|Inde|Tadjikistan|Thaïlande|Laos
+om|Welk land grenst aan het land met deze vlag?|Verenigde Arabische Emiraten|Koeweit|Oezbekistan|Pakistan|Quel pays est voisin de celui dont voici le drapeau ?|Émirats arabes unis|Koweït|Ouzbékistan|Pakistan
+pk|Welk land grenst aan het land met deze vlag?|China|Turkmenistan|Verenigde Arabische Emiraten|Bangladesh|Quel pays est voisin de celui dont voici le drapeau ?|Chine|Turkménistan|Émirats arabes unis|Bangladesh
+pa|Welk land grenst aan het land met deze vlag?|Colombia|Venezuela|Belize|Dominicaanse Republiek|Quel pays est voisin de celui dont voici le drapeau ?|Colombie|Venezuela|Belize|République dominicaine
+pe|Welk land grenst aan het land met deze vlag?|Ecuador|Guyana|Suriname|El Salvador|Quel pays est voisin de celui dont voici le drapeau ?|Équateur|Guyana|Surinam|Salvador
+pg|Welk land grenst aan het land met deze vlag?|Indonesië|Vanuatu|Fiji|Nauru|Quel pays est voisin de celui dont voici le drapeau ?|Indonésie|Vanuatu|Fidji|Nauru
+pl|Welk land grenst aan het land met deze vlag?|Litouwen|Bosnië en Herzegovina|Bulgarije|Slovenië|Quel pays est voisin de celui dont voici le drapeau ?|Lituanie|Bosnie-Herzégovine|Bulgarie|Slovénie
+kp|Welk land grenst aan het land met deze vlag?|China|Filipijnen|Bhutan|Mongolië|Quel pays est voisin de celui dont voici le drapeau ?|Chine|Philippines|Bhoutan|Mongolie
+pt|Welk land grenst aan het land met deze vlag?|Spanje|Verenigd Koninkrijk|Vaticaanstad|Duitsland|Quel pays est voisin de celui dont voici le drapeau ?|Espagne|Royaume-Uni|Vatican|Allemagne
+py|Welk land grenst aan het land met deze vlag?|Bolivia|Ecuador|Trinidad en Tobago|Venezuela|Quel pays est voisin de celui dont voici le drapeau ?|Bolivie|Équateur|Trinité-et-Tobago|Venezuela
+ps|Welk land grenst aan het land met deze vlag?|Egypte|Bahrein|Verenigde Arabische Emiraten|Saoedi-Arabië|Quel pays est voisin de celui dont voici le drapeau ?|Égypte|Bahreïn|Émirats arabes unis|Arabie saoudite
+qa|Welk land grenst aan het land met deze vlag?|Saoedi-Arabië|Jemen|Irak|Turkmenistan|Quel pays est voisin de celui dont voici le drapeau ?|Arabie saoudite|Yémen|Irak|Turkménistan
+ru|Welk land grenst aan het land met deze vlag?|China|Montenegro|Hongarije|Slowakije|Quel pays est voisin de celui dont voici le drapeau ?|Chine|Monténégro|Hongrie|Slovaquie
+rw|Welk land grenst aan het land met deze vlag?|Congo-Kinshasa|Soedan|Mozambique|Zambia|Quel pays est voisin de celui dont voici le drapeau ?|Congo-Kinshasa|Soudan|Mozambique|Zambie
+sa|Welk land grenst aan het land met deze vlag?|Verenigde Arabische Emiraten|Palestina|Turkmenistan|Turkije|Quel pays est voisin de celui dont voici le drapeau ?|Émirats arabes unis|Palestine|Turkménistan|Turquie
+sd|Welk land grenst aan het land met deze vlag?|Eritrea|Somalië|Nigeria|Tanzania|Quel pays est voisin de celui dont voici le drapeau ?|Érythrée|Somalie|Nigéria|Tanzanie
+sn|Welk land grenst aan het land met deze vlag?|Guinee-Bissau|Algerije|Kaapverdië|Nigeria|Quel pays est voisin de celui dont voici le drapeau ?|Guinée-Bissau|Algérie|Cap-Vert|Nigéria
+sl|Welk land grenst aan het land met deze vlag?|Liberia|Mauritanië|Kaapverdië|Ivoorkust|Quel pays est voisin de celui dont voici le drapeau ?|Liberia|Mauritanie|Cap-Vert|Côte d'Ivoire
+sv|Welk land grenst aan het land met deze vlag?|Honduras|Cuba|Ecuador|Mexico|Quel pays est voisin de celui dont voici le drapeau ?|Honduras|Cuba|Équateur|Mexique
+sm|Welk land grenst aan het land met deze vlag?|Italië|Oostenrijk|Montenegro|Duitsland|Quel pays est voisin de celui dont voici le drapeau ?|Italie|Autriche|Monténégro|Allemagne
+so|Welk land grenst aan het land met deze vlag?|Djibouti|Oeganda|Soedan|Egypte|Quel pays est voisin de celui dont voici le drapeau ?|Djibouti|Ouganda|Soudan|Égypte
+rs|Welk land grenst aan het land met deze vlag?|Roemenië|Oostenrijk|San Marino|Italië|Quel pays est voisin de celui dont voici le drapeau ?|Roumanie|Autriche|Saint-Marin|Italie
+ss|Welk land grenst aan het land met deze vlag?|Soedan|Kameroen|Somalië|Djibouti|Quel pays est voisin de celui dont voici le drapeau ?|Soudan|Cameroun|Somalie|Djibouti
+sr|Welk land grenst aan het land met deze vlag?|Guyana|Grenada|Dominicaanse Republiek|Saint Vincent en de Grenadines|Quel pays est voisin de celui dont voici le drapeau ?|Guyana|Grenade|République dominicaine|Saint-Vincent-et-les-Grenadines
+sk|Welk land grenst aan het land met deze vlag?|Hongarije|Kosovo|Roemenië|Noord-Macedonië|Quel pays est voisin de celui dont voici le drapeau ?|Hongrie|Kosovo|Roumanie|Macédoine du Nord
+si|Welk land grenst aan het land met deze vlag?|Italië|Servië|Zwitserland|Kosovo|Quel pays est voisin de celui dont voici le drapeau ?|Italie|Serbie|Suisse|Kosovo
+se|Welk land grenst aan het land met deze vlag?|Finland|Estland|België|Tsjechië|Quel pays est voisin de celui dont voici le drapeau ?|Finlande|Estonie|Belgique|Tchéquie
+sz|Welk land grenst aan het land met deze vlag?|Zuid-Afrika|Namibië|Comoren|Angola|Quel pays est voisin de celui dont voici le drapeau ?|Afrique du Sud|Namibie|Comores|Angola
+tg|Welk land grenst aan het land met deze vlag?|Burkina Faso|Niger|Sierra Leone|Sao Tomé en Principe|Quel pays est voisin de celui dont voici le drapeau ?|Burkina Faso|Niger|Sierra Leone|Sao Tomé-et-Principe
+th|Welk land grenst aan het land met deze vlag?|Cambodja|Nepal|Singapore|Brunei|Quel pays est voisin de celui dont voici le drapeau ?|Cambodge|Népal|Singapour|Brunei
+tj|Welk land grenst aan het land met deze vlag?|Oezbekistan|Bangladesh|Nepal|Bhutan|Quel pays est voisin de celui dont voici le drapeau ?|Ouzbékistan|Bangladesh|Népal|Bhoutan
+tm|Welk land grenst aan het land met deze vlag?|Kazachstan|Verenigde Arabische Emiraten|Irak|Bahrein|Quel pays est voisin de celui dont voici le drapeau ?|Kazakhstan|Émirats arabes unis|Irak|Bahreïn
+tl|Welk land grenst aan het land met deze vlag?|Indonesië|Zuid-Korea|Laos|Vietnam|Quel pays est voisin de celui dont voici le drapeau ?|Indonésie|Corée du Sud|Laos|Viêt Nam
+tn|Welk land grenst aan het land met deze vlag?|Libië|Kameroen|Burkina Faso|Ghana|Quel pays est voisin de celui dont voici le drapeau ?|Libye|Cameroun|Burkina Faso|Ghana
+tr|Welk land grenst aan het land met deze vlag?|Georgië|Bahrein|Koeweit|Turkmenistan|Quel pays est voisin de celui dont voici le drapeau ?|Géorgie|Bahreïn|Koweït|Turkménistan
+tz|Welk land grenst aan het land met deze vlag?|Congo-Kinshasa|Madagaskar|Congo-Brazzaville|Zimbabwe|Quel pays est voisin de celui dont voici le drapeau ?|Congo-Kinshasa|Madagascar|Congo-Brazzaville|Zimbabwe
+ug|Welk land grenst aan het land met deze vlag?|Zuid-Soedan|Angola|Eritrea|Soedan|Quel pays est voisin de celui dont voici le drapeau ?|Soudan du Sud|Angola|Érythrée|Soudan
+ua|Welk land grenst aan het land met deze vlag?|Wit-Rusland|Estland|Cyprus|Montenegro|Quel pays est voisin de celui dont voici le drapeau ?|Biélorussie|Estonie|Chypre|Monténégro
+uy|Welk land grenst aan het land met deze vlag?|Argentinië|Trinidad en Tobago|Peru|Barbados|Quel pays est voisin de celui dont voici le drapeau ?|Argentine|Trinité-et-Tobago|Pérou|Barbade
+us|Welk land grenst aan het land met deze vlag?|Mexico|Nicaragua|Honduras|Haïti|Quel pays est voisin de celui dont voici le drapeau ?|Mexique|Nicaragua|Honduras|Haïti
+uz|Welk land grenst aan het land met deze vlag?|Kirgizië|Azerbeidzjan|Verenigde Arabische Emiraten|Qatar|Quel pays est voisin de celui dont voici le drapeau ?|Kirghizistan|Azerbaïdjan|Émirats arabes unis|Qatar
+va|Welk land grenst aan het land met deze vlag?|Italië|Tsjechië|Oostenrijk|Bosnië en Herzegovina|Quel pays est voisin de celui dont voici le drapeau ?|Italie|Tchéquie|Autriche|Bosnie-Herzégovine
+ve|Welk land grenst aan het land met deze vlag?|Colombia|Saint Kitts en Nevis|Dominicaanse Republiek|Saint Vincent en de Grenadines|Quel pays est voisin de celui dont voici le drapeau ?|Colombie|Saint-Christophe-et-Niévès|République dominicaine|Saint-Vincent-et-les-Grenadines
+vn|Welk land grenst aan het land met deze vlag?|Cambodja|Bhutan|Singapore|Taiwan|Quel pays est voisin de celui dont voici le drapeau ?|Cambodge|Bhoutan|Singapour|Taïwan
+ye|Welk land grenst aan het land met deze vlag?|Saoedi-Arabië|Koeweit|Jordanië|Bahrein|Quel pays est voisin de celui dont voici le drapeau ?|Arabie saoudite|Koweït|Jordanie|Bahreïn
+za|Welk land grenst aan het land met deze vlag?|Mozambique|Tanzania|Burundi|Oeganda|Quel pays est voisin de celui dont voici le drapeau ?|Mozambique|Tanzanie|Burundi|Ouganda
+zm|Welk land grenst aan het land met deze vlag?|Zimbabwe|Lesotho|Congo-Brazzaville|Rwanda|Quel pays est voisin de celui dont voici le drapeau ?|Zimbabwe|Lesotho|Congo-Brazzaville|Rwanda
+zw|Welk land grenst aan het land met deze vlag?|Mozambique|Tanzania|Congo-Kinshasa|Burundi|Quel pays est voisin de celui dont voici le drapeau ?|Mozambique|Tanzanie|Congo-Kinshasa|Burundi
+ag|In welk deel van de wereld ligt het land met deze vlag?|Caribisch gebied|Noord-Europa|Middellandse Zeegebied|Polynesië|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Caraïbes|Europe du Nord|Bassin méditerranéen|Polynésie
+bs|In welk deel van de wereld ligt het land met deze vlag?|Caribisch gebied|Oost-Afrika en eilanden|Middellandse Zeegebied|Polynesië|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Caraïbes|Afrique de l'Est et ses îles|Bassin méditerranéen|Polynésie
+bb|In welk deel van de wereld ligt het land met deze vlag?|Caribisch gebied|Centraal-Azië|Oost-Afrika en eilanden|Polynesië|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Caraïbes|Asie centrale|Afrique de l'Est et ses îles|Polynésie
+cu|In welk deel van de wereld ligt het land met deze vlag?|Caribisch gebied|Middellandse Zeegebied|Centraal-Azië|Polynesië|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Caraïbes|Bassin méditerranéen|Asie centrale|Polynésie
+dm|In welk deel van de wereld ligt het land met deze vlag?|Caribisch gebied|Noord-Europa|Middellandse Zeegebied|Polynesië|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Caraïbes|Europe du Nord|Bassin méditerranéen|Polynésie
+fm|In welk deel van de wereld ligt het land met deze vlag?|Micronesië|Oost-Afrika en eilanden|Centraal-Azië|Caribisch gebied|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Micronésie|Afrique de l'Est et ses îles|Asie centrale|Caraïbes
+gd|In welk deel van de wereld ligt het land met deze vlag?|Caribisch gebied|Middellandse Zeegebied|Noord-Europa|Polynesië|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Caraïbes|Bassin méditerranéen|Europe du Nord|Polynésie
+jm|In welk deel van de wereld ligt het land met deze vlag?|Caribisch gebied|Middellandse Zeegebied|Centraal-Azië|Polynesië|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Caraïbes|Bassin méditerranéen|Asie centrale|Polynésie
+ki|In welk deel van de wereld ligt het land met deze vlag?|Micronesië|Middellandse Zeegebied|Oost-Afrika en eilanden|Caribisch gebied|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Micronésie|Bassin méditerranéen|Afrique de l'Est et ses îles|Caraïbes
+kn|In welk deel van de wereld ligt het land met deze vlag?|Caribisch gebied|Noord-Europa|Middellandse Zeegebied|Polynesië|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Caraïbes|Europe du Nord|Bassin méditerranéen|Polynésie
+lc|In welk deel van de wereld ligt het land met deze vlag?|Caribisch gebied|Noord-Europa|Centraal-Azië|Polynesië|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Caraïbes|Europe du Nord|Asie centrale|Polynésie
+mh|In welk deel van de wereld ligt het land met deze vlag?|Micronesië|Centraal-Azië|Oost-Afrika en eilanden|Caribisch gebied|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Micronésie|Asie centrale|Afrique de l'Est et ses îles|Caraïbes
+nr|In welk deel van de wereld ligt het land met deze vlag?|Micronesië|Middellandse Zeegebied|Oost-Afrika en eilanden|Caribisch gebied|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Micronésie|Bassin méditerranéen|Afrique de l'Est et ses îles|Caraïbes
+pw|In welk deel van de wereld ligt het land met deze vlag?|Micronesië|Noord-Europa|Middellandse Zeegebied|Caribisch gebied|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Micronésie|Europe du Nord|Bassin méditerranéen|Caraïbes
+sb|In welk deel van de wereld ligt het land met deze vlag?|Melanesië|Oost-Afrika en eilanden|Noord-Europa|Caribisch gebied|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Mélanésie|Afrique de l'Est et ses îles|Europe du Nord|Caraïbes
+to|In welk deel van de wereld ligt het land met deze vlag?|Polynesië|Centraal-Azië|Oost-Afrika en eilanden|Caribisch gebied|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Polynésie|Asie centrale|Afrique de l'Est et ses îles|Caraïbes
+tt|In welk deel van de wereld ligt het land met deze vlag?|Caribisch gebied|Oost-Afrika en eilanden|Centraal-Azië|Polynesië|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Caraïbes|Afrique de l'Est et ses îles|Asie centrale|Polynésie
+tv|In welk deel van de wereld ligt het land met deze vlag?|Polynesië|Centraal-Azië|Oost-Afrika en eilanden|Caribisch gebied|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Polynésie|Asie centrale|Afrique de l'Est et ses îles|Caraïbes
+vc|In welk deel van de wereld ligt het land met deze vlag?|Caribisch gebied|Middellandse Zeegebied|Noord-Europa|Polynesië|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Caraïbes|Bassin méditerranéen|Europe du Nord|Polynésie
+vu|In welk deel van de wereld ligt het land met deze vlag?|Melanesië|Oost-Afrika en eilanden|Centraal-Azië|Caribisch gebied|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Mélanésie|Afrique de l'Est et ses îles|Asie centrale|Caraïbes
+ws|In welk deel van de wereld ligt het land met deze vlag?|Polynesië|Middellandse Zeegebied|Oost-Afrika en eilanden|Caribisch gebied|Dans quelle partie du monde se trouve le pays dont voici le drapeau ?|Polynésie|Bassin méditerranéen|Afrique de l'Est et ses îles|Caraïbes
